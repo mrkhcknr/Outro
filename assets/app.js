@@ -147,6 +147,9 @@ function renderBoard(s) {
   const artistsOf = (p) => [...new Set([...refs, ...s.tracks].filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
   const markArtists = artistsOf("mark"), robertArtists = artistsOf("robert");
   const must = s.tracks.filter((t) => t.stars >= 2);
+  // After party leads with Robert's artists; other boards lead with Mark's.
+  const MARK = `<div><p class="label"><i class="who m">M</i> Artists Mark loves</p><p class="artists">${markArtists.length ? markArtists.map(h).join(" · ") : `<span class="soon">Coming soon.</span>`}</p></div>`;
+  const ROBERT = `<div><p class="label"><i class="who r">R</i> Artists Robert loves</p><p class="artists">${robertArtists.length ? robertArtists.map(h).join(" · ") : `<span class="soon">Robert's picks coming soon.</span>`}</p></div>`;
   const v = s.vibe;
   const vibe = v
     ? vibeBlock(v)
@@ -161,8 +164,7 @@ function renderBoard(s) {
     ${must.length ? `<p class="label">Must-play ★★</p><p class="mustlist">${must.map((t) => `${h(t.title)} <small>${h(t.artist)}</small>`).join(" · ")}</p>` : ""}
     <details class="more"><summary>Artists we love</summary>
     <div class="loves">
-      <div><p class="label"><i class="who m">M</i> Artists Mark loves</p><p class="artists">${markArtists.length ? markArtists.map(h).join(" · ") : `<span class="soon">Coming soon.</span>`}</p></div>
-      <div><p class="label"><i class="who r">R</i> Artists Robert loves</p><p class="artists">${robertArtists.length ? robertArtists.map(h).join(" · ") : `<span class="soon">Robert's picks coming soon.</span>`}</p></div>
+      ${(s.id === "up" ? [ROBERT, MARK] : [MARK, ROBERT]).join("")}
     </div></details>
     ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: String(i + 1).padStart(2, "0"), len: t.cue, color: s.color })).join("")}</ol>` : ""}
     ${playlistBlock(s, "Tracks we love")}`;
