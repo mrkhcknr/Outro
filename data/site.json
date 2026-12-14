@@ -206,6 +206,15 @@
    "zh": "晚宴",
    "en": "Dinner reception",
    "nav": "Dinner reception",
+   "extraPlaylists": [
+    {
+     "key": "mandopop",
+     "en": "Mandopop",
+     "zh": "華語流行",
+     "label": "Robert's Mandopop picks",
+     "note": "Some of these could work in the after party too. Your call."
+    }
+   ],
    "kind": "board",
    "when": "18:00–20:00",
    "where": "Brick Yard + EXPO",

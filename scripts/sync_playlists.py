@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pull the track lists of Mark's public Apple Music playlists into data/playlists.json.
+"""Pull the track lists of the public Apple Music (and Spotify-only) playlists into data/playlists.json.
 
 No API keys: it reads the public playlist page (the same HTML a browser gets) and
 pulls the track data Apple embeds in it. Run by .github/workflows/sync.yml.
@@ -155,6 +155,48 @@ def read_playlist(url):
     return (html.unescape(m.group(1)) if m else None), tracks
 
 
+SPOTIFY_PL_RE = re.compile(r"open\.spotify\.com/(?:[a-z-]+/)?playlist/([A-Za-z0-9]+)")
+
+
+def read_spotify_playlist(url):
+    """Spotify's public embed page (no API key) carries the playlist's track list
+    in its __NEXT_DATA__ JSON: title, artists, duration and a 30-second preview."""
+    m = SPOTIFY_PL_RE.search(url or "")
+    if not m:
+        raise ValueError("not a Spotify playlist link")
+    page = fetch(f"https://open.spotify.com/embed/playlist/{m.group(1)}")
+    nd = re.search(r'<script[^>]+id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    if not nd:
+        raise ValueError("Spotify embed page had no track data")
+    data = json.loads(nd.group(1))
+    name, tracks, seen = None, [], set()
+    for d in walk(data):
+        if name is None and d.get("type") == "playlist" and isinstance(d.get("name") or d.get("title"), str):
+            name = d.get("name") or d.get("title")
+        uri = d.get("uri")
+        if not (isinstance(uri, str) and uri.startswith("spotify:track:") and d.get("title")):
+            continue
+        tid = uri.rsplit(":", 1)[1]
+        if tid in seen:
+            continue
+        seen.add(tid)
+        artist = d.get("subtitle")
+        if not artist and isinstance(d.get("artists"), list):
+            artist = ", ".join(a.get("name", "") for a in d["artists"] if isinstance(a, dict))
+        prev = d.get("audioPreview") or {}
+        tracks.append({
+            "id": "sp:" + tid,
+            "title": d.get("title"),
+            "artist": artist,
+            "album": None,
+            "durationMs": d.get("duration"),
+            "url": None,
+            "spotify": f"https://open.spotify.com/track/{tid}",
+            "preview": prev.get("url") if isinstance(prev, dict) else None,
+        })
+    return name, tracks
+
+
 def fixed_moment_ids():
     """Song ids of the fixed-moment tracks in data/site.json (not all are on a playlist)."""
     site = json.loads((ROOT / "data" / "site.json").read_text())
@@ -171,7 +213,7 @@ def fixed_moment_ids():
 def add_previews(playlists, extra_ids=()):
     """Fill missing preview clips from Apple's public iTunes Lookup API (no key).
     Returns previews for extra_ids (fixed moments) as {id: url}."""
-    ids = sorted({t["id"] for p in playlists.values() for t in p["tracks"] if not t.get("preview")} | set(extra_ids))
+    ids = sorted({t["id"] for p in playlists.values() for t in p["tracks"] if not t.get("preview") and t["id"].isdigit()} | set(extra_ids))
     found = {}
     for i in range(0, len(ids), 150):
         url = "https://itunes.apple.com/lookup?country=us&entity=song&id=" + ",".join(ids[i:i + 150])
@@ -198,9 +240,10 @@ def main():
     failures = 0
     for key, src in sources.items():
         prev = previous.get("playlists", {}).get(key, {})
-        entry = {"url": src["url"], "spotify": src.get("spotify"), "soundcloud": src.get("soundcloud"), "from": src.get("from"), "name": prev.get("name"), "tracks": prev.get("tracks", []), "error": None}
+        entry = {"url": src.get("url"), "spotify": src.get("spotify"), "soundcloud": src.get("soundcloud"), "from": src.get("from"), "name": prev.get("name"), "tracks": prev.get("tracks", []), "error": None}
         try:
-            name, tracks = read_playlist(src["url"])
+            # Apple Music playlists by default; a source with only a Spotify link is read from Spotify.
+            name, tracks = read_playlist(src["url"]) if src.get("url") else read_spotify_playlist(src["spotify"])
             if not tracks:
                 raise ValueError("no tracks found on the public page (is the playlist still public?)")
             entry.update(name=name, tracks=tracks, readAt=out["syncedAt"])

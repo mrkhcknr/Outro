@@ -304,3 +304,7 @@ body.np-on footer { padding-bottom: 80px; }
 .row .chev { width: 8px; height: 8px; border-right: 2px solid var(--dim); border-bottom: 2px solid var(--dim); transform: rotate(45deg); margin-top: -4px; transition: transform .2s, border-color .2s; }
 .row[aria-expanded="true"] .chev { transform: rotate(-135deg); margin-top: 4px; border-color: var(--c); }
 .p-dinner h2, .p-dinner .corner.bl, .p-dinner .corner.br { color: #fff4e6; }
+
+/* Extra lists inside a section (e.g. Robert's Mandopop picks at dinner) */
+.extra { margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.12); }
+.xnote { margin: 4px 0 10px; font-size: 13px; color: var(--dim); }

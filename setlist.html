@@ -154,11 +154,12 @@ for (const s of site.sections) {
     const must = s.tracks.filter((t) => t.stars >= 2);
     if (must.length) out += `<p class="lbl">Must-play ★★</p><div class="must">${must.map((t) => `<b>${h(t.title)}</b> · ${h(t.artist)}`).join("<br>")}</div>`;
     for (const [p, name] of (s.id === "up" ? [["robert", "Robert"], ["mark", "Mark"]] : [["mark", "Mark"], ["robert", "Robert"]])) {
-      const a = [...new Set([...(s.references || []), ...s.tracks].filter((t) => t.from === p).map((t) => t.artist))];
+      const a = [...new Set([...(s.references || []), ...s.tracks, ...(s.extras || []).flatMap((x) => x.tracks)].filter((t) => t.from === p).map((t) => t.artist))];
       out += `<p class="lbl">Artists ${name} loves</p><p class="artists">${a.length ? a.map(h).join(" · ") : "Coming soon."}</p>`;
     }
     if (s.references?.length) out += `<p class="lbl">Robert's reference sets (SoundCloud)</p><ul class="refs">${s.references.map((r) => `<li><b>${h(r.artist)}</b> · ${h(r.title)} · ${h(r.cue)}<br><small>${h(r.soundcloud)}</small></li>`).join("")}</ul>`;
     out += `<p class="lbl">Tracks we love · inspiration, not a set list</p>${listRows(s.tracks)}`;
+    for (const x of s.extras || []) out += `<p class="lbl">${x.from === "robert" ? `<span class="who">R</span>` : `<span class="who m">M</span>`}${h(x.label || x.en)} · ${h(x.zh || "")}</p>${x.note ? `<p class="brief">${h(x.note)}</p>` : ""}${x.tracks.length ? listRows(x.tracks) : `<p>Track list syncing from Spotify.</p>`}`;
   }
   out += `</section>`;
 }

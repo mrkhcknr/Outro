@@ -36,6 +36,11 @@ export async function loadModel() {
       s.playlistError = p.error || null;
       s.tracks = playlistTracks(s.playlist);
     }
+    // Extra lists inside a section (e.g. Robert's Mandopop picks in the dinner reception).
+    s.extras = (s.extraPlaylists || []).map((x) => {
+      const p = pls[x.key] || {};
+      return { ...x, from: p.from || "mark", playlistUrl: p.url || null, spotifyUrl: p.spotify || null, soundcloudUrl: p.soundcloud || null, playlistError: p.error || null, tracks: playlistTracks(x.key) };
+    });
     if (s.ideasPlaylist) {
       s.ideasUrl = (pls[s.ideasPlaylist] || {}).url || null;
       s.ideasSpotify = (pls[s.ideasPlaylist] || {}).spotify || null;
@@ -66,6 +71,8 @@ export async function loadModel() {
 // Apple's official embed: same path on embed.music.apple.com.
 export function embedUrl(url) {
   if (!url) return null;
+  const sp = /^https:\/\/open\.spotify\.com\/track\/([A-Za-z0-9]+)/.exec(url);
+  if (sp) return `https://open.spotify.com/embed/track/${sp[1]}?utm_source=generator&theme=0`;
   try {
     const u = new URL(url);
     if (u.hostname !== "music.apple.com") return null;
@@ -110,8 +117,8 @@ export function toCsv(model) {
     for (const t of s.references || []) {
       rows.push([t.artist, t.title, "", "", "", "", "", `${s.no} ${s.en}`, s.when, "Reference set", "", who(t), "", t.cue || "", t.note || "", "", "", t.soundcloud || ""]);
     }
-    for (const t of s.tracks || []) {
-      rows.push([t.artist, t.title, versionOf(t.title), t.album || "", mmss(t.durationMs), t.bpm || "", t.key || "", `${s.no} ${s.en}`, s.when, s.kind === "board" ? "Inspiration" : "Fixed list: DJ sequences, remix OK", "", who(t), star(t.stars), t.cue || "", [t.note, scOnly(t)].filter(Boolean).join(" "), t.url || "", t.spotify || "", t.soundcloud || ""]);
+    for (const t of [...(s.tracks || []), ...(s.extras || []).flatMap((x) => x.tracks.map((t) => ({ ...t, list: x.en })))]) {
+      rows.push([t.artist, t.title, versionOf(t.title), t.album || "", mmss(t.durationMs), t.bpm || "", t.key || "", `${s.no} ${s.en}`, s.when, t.list ? `Inspiration · ${t.list}` : s.kind === "board" ? "Inspiration" : "Fixed list: DJ sequences, remix OK", "", who(t), star(t.stars), t.cue || "", [t.note, scOnly(t)].filter(Boolean).join(" "), t.url || "", t.spotify || "", t.soundcloud || ""]);
     }
   }
   const esc = (v) => {

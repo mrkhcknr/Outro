@@ -29,7 +29,8 @@ function seekOnFirstPlay(iframe, ms) {
 }
 
 function trackRow(t, { tag, len, color }) {
-  const embed = embedUrl(t.apple || t.url) || scEmbed(t.soundcloud, color);
+  const spOnly = !t.apple && !t.url && t.spotify;
+  const embed = embedUrl(t.apple || t.url) || (spOnly ? embedUrl(t.spotify) : null) || scEmbed(t.soundcloud, color);
   const chips = [
     t.cue ? `<span class="cue">LISTEN FOR · ${h(t.cue)}</span>` : "",
     t.status ? `<span class="status">${h(t.status)}</span>` : "",
@@ -49,11 +50,11 @@ function trackRow(t, { tag, len, color }) {
       ${chips ? `<div class="chipline">${chips}</div>` : ""}
       ${t.album ? `<p class="album">${h(t.album)}</p>` : ""}
       ${t.note ? `<p class="note">${h(t.note)}</p>` : ""}
-      <p class="fullhint">${t.apple || t.url ? "Full track (Apple Music, signed-in listeners hear it all):" : ""}</p>
+      <p class="fullhint">${t.apple || t.url ? "Full track (Apple Music, signed-in listeners hear it all):" : spOnly ? "Full track (Spotify, signed-in listeners hear it all):" : ""}</p>
       <div class="player"></div>
       <p class="links">
-        ${t.apple || t.url ? `<a href="${h(t.apple || t.url)}" target="_blank" rel="noopener">Open in Apple Music ↗</a>` : t.soundcloud ? "" : `<span class="warn">No streaming link yet</span>`}
-        ${t.spotify ? ` · <a href="${h(t.spotify)}" target="_blank" rel="noopener">Spotify ↗</a>` : ""}
+        ${t.apple || t.url ? `<a href="${h(t.apple || t.url)}" target="_blank" rel="noopener">Open in Apple Music ↗</a>` : t.soundcloud || t.spotify ? "" : `<span class="warn">No streaming link yet</span>`}
+        ${t.spotify ? `${t.apple || t.url ? " · " : ""}<a href="${h(t.spotify)}" target="_blank" rel="noopener">${spOnly ? "Open in Spotify" : "Spotify"} ↗</a>` : ""}
         ${t.soundcloud ? `${t.apple || t.url ? " · " : ""}<a href="${h(t.soundcloud)}" target="_blank" rel="noopener">SoundCloud ↗</a>` : ""}
       </p>
     </div>
@@ -148,21 +149,21 @@ function renderMoments(s) {
   return vibes + moments + ideas;
 }
 
-function playlistBlock(s, label) {
+function playlistBlock(s, label, note) {
   const list = s.tracks.length
     ? `<ol class="tracks">${s.tracks.map((t) => trackRow(t, { tag: "", len: mmss(t.durationMs), color: s.color })).join("")}</ol>`
-    : `<p class="empty">Track list not synced yet. <a href="${h(s.playlistUrl)}" target="_blank" rel="noopener">Open the playlist ↗</a></p>`;
+    : `<p class="empty">Track list not synced yet. <a href="${h(s.playlistUrl || s.spotifyUrl)}" target="_blank" rel="noopener">Open the playlist ↗</a></p>`;
   const err = s.playlistError && s.tracks.length ? `<p class="warn">Last sync couldn't read this playlist; showing the previous copy.</p>` : "";
   return `
     <div class="plhead">
-      <p class="label">${h(label)} · ${s.tracks.length || "?"} tracks</p>
+      <p class="label">${label}${h(` · ${s.tracks.length || "?"} tracks`)}</p>
       <span class="pls">${s.playlistUrl ? `<a class="pl" href="${h(s.playlistUrl)}" target="_blank" rel="noopener">Apple Music ↗</a>` : ""}${s.spotifyUrl ? ` <a class="pl" href="${h(s.spotifyUrl)}" target="_blank" rel="noopener">Spotify ↗</a>` : ""}${s.soundcloudUrl ? ` <a class="pl" href="${h(s.soundcloudUrl)}" target="_blank" rel="noopener">SoundCloud ↗</a>` : ""}</span>
     </div>
-    ${err}${list}`;
+    ${note ? `<p class="xnote">${h(note)}</p>` : ""}${err}${list}`;
 }
 
 function renderPlaylist(s) {
-  return `${s.vibe ? vibeBlock(s.vibe) : ""}<p class="brief">${h(s.brief)}</p>${playlistBlock(s, "The songs · your sequence, remix freely")}`;
+  return `${s.vibe ? vibeBlock(s.vibe) : ""}<p class="brief">${h(s.brief)}</p>${playlistBlock(s, h("The songs · your sequence, remix freely"))}`;
 }
 
 // Vibes: tags + one line up front, the fuller brief behind "+".
@@ -186,7 +187,7 @@ function vibeBlock(v) {
 
 function renderBoard(s) {
   const refs = s.references || [];
-  const artistsOf = (p) => [...new Set([...refs, ...s.tracks].filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
+  const artistsOf = (p) => [...new Set([...refs, ...s.tracks, ...(s.extras || []).flatMap((x) => x.tracks)].filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
   const markArtists = artistsOf("mark"), robertArtists = artistsOf("robert");
   const must = s.tracks.filter((t) => t.stars >= 2);
   // After party leads with Robert's artists; other boards lead with Mark's.
@@ -209,7 +210,8 @@ function renderBoard(s) {
       ${(s.id === "up" ? [ROBERT, MARK] : [MARK, ROBERT]).join("")}
     </div></details>
     ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: "", len: t.cue, color: s.color })).join("")}</ol>` : ""}
-    ${playlistBlock(s, "Tracks we love")}`;
+    ${playlistBlock(s, "Tracks we love")}
+    ${(s.extras || []).map((x) => `<div class="extra">${playlistBlock(x, `${x.from === "robert" ? `<i class="who r">R</i>` : `<i class="who m">M</i>`} ${h(x.label || x.en)}`, x.note)}</div>`).join("")}`;
 }
 
 // Top-level brief for the DJ (and the planner): how to read the site, what's
