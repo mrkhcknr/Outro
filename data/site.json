@@ -18,21 +18,19 @@
    "where": "Courtyard · Mirror Pool",
    "color": "#2fd4c4",
    "playlist": "welcome",
-   "brief": "Radiohead by string quartet, at background level while guests arrive.",
+   "brief": "Radiohead by string quartet, low, while guests arrive.",
    "vibe": {
     "tags": [
      "Chamber strings",
      "Radiohead in quartet",
      "Warm, low"
     ],
-    "line": "Familiar songs in disguise: Radiohead by string quartet while guests find their seats.",
-    "energy": "2 / 10. Background.",
-    "when": "16:30–17:00, guests arriving",
-    "texture": "Strings only. No drums, no vocals.",
+    "line": "Radiohead in strings, background.",
+    "energy": "2 / 10",
+    "when": "16:30–17:00",
+    "texture": "Strings only",
     "notes": [
-     "Guests half-recognise Weird Fishes, No Surprises, Let Down",
-     "Kid A-era cuts (Idioteque, Everything In Its Right Place) add a soft pulse",
-     "Motion Picture Soundtrack is held back as the line-up cue"
+     "Motion Picture Soundtrack is held for the line-up cue"
     ]
    }
   },
@@ -60,7 +58,7 @@
        "album": "Strung Out On Kid A: VSQ Performs Radiohead",
        "apple": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022",
        "cue": "Right before the ceremony starts",
-       "note": "Cue for the wedding party to get ready and line up for the processional.",
+       "note": "Wedding party lines up.",
        "from": "mark"
       },
       {
@@ -72,7 +70,7 @@
        "status": "Song not final",
        "from": "mark",
        "cue": "Wedding party starts walking",
-       "note": "The processional: the wedding party walks in to this."
+       "note": "Wedding party walks in."
       }
      ]
     },
@@ -86,7 +84,7 @@
        "title": "The Luckiest",
        "artist": "Vitamin String Quartet (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest/635113396?i=635113785",
-       "note": "Primary. The VSQ version runs 4:51, longer than the walk.",
+       "note": "Runs 4:51, longer than the walk.",
        "from": "mark"
       },
       {
@@ -95,7 +93,7 @@
        "artist": "Benny Martin Piano (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest-piano-instrumental/563692538?i=563692541",
        "soundcloud": "https://on.soundcloud.com/CIavDQjWs9sQUhefo8",
-       "note": "Backup. Also on SoundCloud.",
+       "note": "Backup.",
        "from": "mark"
       }
      ]
@@ -130,7 +128,7 @@
         "title": "Kiss"
        },
        "cue": "Right after the kiss, from 0:00",
-       "note": "Play from the very top: the opening pops. Last song of the ceremony, leading into cocktails.",
+       "note": "From the very top: the opening pops.",
        "from": "mark"
       }
      ]
@@ -142,9 +140,9 @@
      "Solo cello",
      "Hushed, cinematic"
     ],
-    "line": "Still and intimate. Every track is a cue: the music frames the vows and never competes.",
-    "energy": "1–3 / 10. Swells for the walks and exit.",
-    "when": "17:00–17:30, around sunset",
+    "line": "Still and intimate. Every track is a cue.",
+    "energy": "1–3 / 10",
+    "when": "17:00–17:30, sunset",
     "texture": "String quartet, solo cello",
     "arc": [
      [
@@ -180,21 +178,19 @@
    "where": "Courtyard",
    "color": "#ff5fa2",
    "playlist": "cocktails",
-   "brief": "The same quartet, a notch brighter: vows done, glasses up.",
+   "brief": "Same quartet, brighter. Sequence, sample or remix freely.",
    "vibe": {
     "tags": [
      "Strings",
      "Prince in quartet",
      "Pop covers"
     ],
-    "line": "Glasses up. Brighter covers people can hum: mostly Prince, plus Madonna, Gaga, Michael Jackson, Bon Iver, The Cure.",
+    "line": "Glasses up: Prince, Madonna, Gaga, MJ in strings.",
     "energy": "3–4 / 10",
-    "when": "17:30 to the entrance (~18:15)",
-    "texture": "Same quartet, more rhythm",
+    "when": "17:30–18:15",
+    "texture": "Strings, more rhythm",
     "notes": [
-     "Half the list is Prince: Raspberry Beret, When Doves Cry, Purple Rain",
-     "Softer turns: Holocene, Pictures of You, Nothing Compares 2 U",
-     "Idea: biggest singalongs (Purple Rain, Like a Prayer, The Edge of Glory) last"
+     "Biggest singalongs last, maybe: Purple Rain, Like a Prayer"
     ]
    }
   },
@@ -210,7 +206,7 @@
      "en": "Mandopop",
      "zh": "華語流行",
      "label": "Robert's picks · Mandopop + J-pop",
-     "note": "Some could work in the after party too. Your call."
+     "note": "Some could work in the after party too."
     }
    ],
    "kind": "board",
@@ -226,35 +222,31 @@
      "Post-punk classics",
      "Mandopop + J-pop"
     ],
-    "texture": "Film-score strings and piano, widescreen synths (M83), 80s post-punk (New Order, Joy Division), singalong pop, Mandopop and J-pop (Robert's picks)",
-    "energy": "3 → 5 / 10, under conversation",
+    "texture": "Film scores, synth-pop, post-punk, Mandopop",
+    "energy": "3 → 5 / 10",
     "when": "18:00–20:00",
-    "line": "Warm and relaxed, made for dinner: melodic enough to sit under conversation, still our sound.",
+    "line": "Relaxed, melodic, under conversation.",
     "arc": [
      [
       "~18:15",
-      "Wedding party entrance: Tonight, Tonight from 0:00 on the planner's cue"
+      "Entrance: Tonight, Tonight from 0:00"
      ],
      [
-      "After",
-      "Guests seated, grooms' welcome, then the scores: Max Richter, Cloud Atlas, RADWIMPS"
+      "Start",
+      "Scores: Max Richter, Cloud Atlas, RADWIMPS"
      ],
      [
       "Main course",
-      "Warm and melodic: Twin Shadow, Years & Years, M83, Utada, Fleetwood Mac"
+      "Twin Shadow, M83, Utada, Fleetwood Mac"
      ],
      [
-      "19:00–19:40",
-      "Speeches: instrumental or near silent between toasts"
+      "Speeches",
+      "Low or silent"
      ],
      [
-      "19:40–20:00",
-      "Lift toward the after party: MGMT, HAIM, CHVRCHES, New Order, Midnight City"
+      "19:40",
+      "Lift: MGMT, HAIM, CHVRCHES, New Order"
      ]
-    ],
-    "notes": [
-     "Singalong favourites: Landslide, Castle on the Hill, Shallow, Cherish",
-     "Robert's picks: Jay Chou, Leehom Wang, Mayday, Jolin, Stefanie Sun, David Tao, plus Utada"
     ]
    },
    "moments": [
@@ -270,7 +262,7 @@
        "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)",
        "apple": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947",
        "cue": "Wedding party walks in, from 0:00",
-       "note": "The dramatic opening strings are the entrance, so it's important to play it from the very start.",
+       "note": "Play from the start: the opening strings are the entrance.",
        "from": "mark"
       }
      ]
@@ -297,33 +289,32 @@
      "Pop samples",
      "Slow-dance breaks"
     ],
-    "line": "Electro in the spirit of Zero Chill and Honcho, with familiar pop sampled in. Accessible early, more underground late, with a few slow dances along the way.",
-    "energy": "6 → 9 / 10, with slow-dance dips",
+    "line": "Zero Chill and Honcho electro, with pop sampled in. Accessible early, underground late.",
+    "energy": "6 → 9 / 10",
     "when": "20:00–23:30",
-    "texture": "Electro, house and techno, cut with samples of familiar pop",
+    "texture": "Electro, house, techno, pop samples",
     "arc": [
      [
-      "20:00–21:00",
-      "Accessible: house and pop edits"
+      "20:00",
+      "Accessible: house, pop edits"
      ],
      [
       "21:00",
-      "Cake, a natural reset"
+      "Cake"
      ],
      [
-      "21:15–22:30",
-      "Deeper electro and house"
+      "21:15",
+      "Deeper electro, house"
      ],
      [
-      "22:30–23:30",
-      "Underground techno"
+      "22:30",
+      "Techno"
      ]
     ],
     "notes": [
-     "Early, Mark's world: Jamie xx and xx remixes, female pop icons (Robyn, Whitney, Madonna, Gaga), synth-pop, Utada × Yaeji",
-     "Late, Robert's world: Zero Chill and Honcho electro, NYC's Public Records and Signal",
-     "Robert's pop to sample: Gaga, Britney, Beyoncé, Rihanna, Doechii",
-     "2–3 slow-dance breaks, 1–3 songs each (Slow board)"
+     "Early: Jamie xx, Robyn, Madonna, La Roux, Utada × Yaeji",
+     "Late: Zero Chill, Honcho, Public Records, Signal",
+     "2–3 slow-dance breaks (Slow board)"
     ]
    },
    "references": [
@@ -379,7 +370,7 @@
     }
    ],
    "listLabel": "Tracks to sample and mix from",
-   "listNote": "Ideas to sample and mix from, not to play in full.",
+   "listNote": "To sample and mix, not play in full.",
    "csvRole": "Inspiration · sample and mix, not full plays",
    "extraPlaylists": [
     {
@@ -387,7 +378,7 @@
      "en": "Robert's sampling picks",
      "zh": "取樣",
      "label": "Robert's sampling picks",
-     "note": "Familiar pop to cut into electro, Zero Chill and Honcho style."
+     "note": "Pop to cut into electro."
     }
    ]
   },
@@ -409,22 +400,19 @@
      "Soft synth"
     ],
     "bpm": "Mostly under 100",
-    "texture": "Ballads, then cool indie",
-    "energy": "2–4 / 10. A pause, not the end.",
-    "when": "2–3 short breaks, or to close before 23:30",
-    "line": "Intimate, romantic slow dances. A few short breaks in the party.",
+    "texture": "Ballads, cool indie",
+    "energy": "2–4 / 10",
+    "when": "2–3 breaks, or to close",
+    "line": "Slow dances, a few short breaks.",
     "arc": [
      [
       "Ballads",
-      "Ed Sheeran, Lady Gaga, Joni Mitchell: arms-around moments"
+      "Ed Sheeran, Gaga, Joni Mitchell"
      ],
      [
       "Indie",
-      "Joy Division, LCD, The xx, Twin Shadow: late, cool"
+      "Joy Division, LCD, The xx"
      ]
-    ],
-    "notes": [
-     "One lane per break works well; the indie side bridges back up more easily"
     ]
    }
   }
@@ -443,16 +431,16 @@
   "zh": "簡報",
   "en": "Read me first",
   "color": "#f1efe8",
-  "intro": "Thanks for taking this on. A few moments are fixed; the rest is yours to shape.",
-  "crowd": "Mostly US guests, plus family and friends from Taiwan. Many will recognise the originals behind the quartet covers.",
+  "intro": "A few moments are fixed. The rest is yours.",
+  "crowd": "Mostly US guests, plus family and friends from Taiwan.",
   "howto": [
    [
     "Fixed",
-    "00–05 and the dinner entrance: exact tracks and cues. Cocktail lists: sequence, sample or remix freely."
+    "00–05 and the dinner entrance: exact tracks and cues."
    ],
    [
     "Inspiration",
-    "06–08: our taste, your set."
+    "Cocktails onward: our taste, your set."
    ],
    [
     "★ / ★★",
@@ -460,17 +448,17 @@
    ],
    [
     "M / R",
-    "Mark's pick / Robert's pick."
+    "Mark / Robert's pick."
    ],
    [
-    "▶",
-    "30-second preview. Tap a track (⌄) for cues and the full song."
+    "▶ / ⌄",
+    "Preview / open for cues and the full track."
    ]
   ],
   "asks": [
-   "We'd love to share the night's set with guests afterwards, so please keep history recording on and send us the export.",
-   "If something won't work, tell us. We'd love your ideas."
+   "Keep history recording on and send us the export, so we can share the set with guests.",
+   "If something won't work, tell us."
   ],
-  "balance": "A real club feel that still feels like a wedding: relaxed through dinner, more underground as the night goes, with a few slow dances."
+  "balance": "Club feel, still a wedding. Relaxed dinner, deeper as the night goes, a few slow dances."
  }
 }
