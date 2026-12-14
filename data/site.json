@@ -225,7 +225,7 @@
     "arc": [
      [
       "~18:15",
-      "Entrance: Tonight, Tonight from 0:00 on the planner's cue"
+      "Wedding party entrance: Tonight, Tonight from 0:00 on the planner's cue"
      ],
      [
       "After",
@@ -254,7 +254,7 @@
     {
      "no": "★",
      "zh": "婚禮派對進場",
-     "en": "Entrance · ~18:15",
+     "en": "Wedding party entrance · ~18:15",
      "tracks": [
       {
        "tag": "1",
@@ -262,7 +262,7 @@
        "artist": "The Smashing Pumpkins",
        "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)",
        "apple": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947",
-       "cue": "Play from 0:00",
+       "cue": "Wedding party walks in, from 0:00",
        "note": "The dramatic opening strings are the entrance, so it's important to play it from the very start.",
        "from": "mark"
       }

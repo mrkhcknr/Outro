@@ -101,7 +101,7 @@ for (const s of site.sections) {
   } else if (s.kind === "playlist") {
     out += `<p class="brief">${h(s.brief)}</p>${listRows(s.tracks)}`;
   } else {
-    for (const m of s.moments || []) out += `<h3>Fixed: ${h(m.en)}</h3>${fixedRows(m.tracks)}`;
+    for (const m of s.moments || []) out += `<h3>Fixed · ${h(m.en)}</h3>${fixedRows(m.tracks)}`;
     const must = s.tracks.filter((t) => t.stars >= 2);
     if (must.length) out += `<p class="lbl">Must-play</p><p>${must.map((t) => `${h(t.title)} · ${h(t.artist)}`).join("; ")}</p>`;
     for (const [p, name] of (s.id === "up" ? [["robert", "Robert"], ["mark", "Mark"]] : [["mark", "Mark"], ["robert", "Robert"]])) {
