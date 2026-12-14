@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T14:49:47Z",
+ "syncedAt": "2026-12-14T15:09:03Z",
  "playlists": {
   "welcome": {
    "url": "https://music.apple.com/us/playlist/wedding-welcome-cocktails/pl.u-MDojTe6Nr21",
@@ -172,7 +172,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T14:49:47Z"
+   "readAt": "2026-12-14T15:09:03Z"
   },
   "ceremony": {
    "url": "https://music.apple.com/us/playlist/wedding-ceremony-ideas/pl.u-MDeWFe6Nr21",
@@ -237,7 +237,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T14:49:47Z"
+   "readAt": "2026-12-14T15:09:03Z"
   },
   "cocktails": {
    "url": "https://music.apple.com/us/playlist/wedding-cocktails-post-ceremony/pl.u-06lWCJK4b2k",
@@ -374,7 +374,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T14:49:47Z"
+   "readAt": "2026-12-14T15:09:03Z"
   },
   "dinner": {
    "url": "https://music.apple.com/us/playlist/wedding-reception-dinner/pl.u-EdMdCv4Vx9k",
@@ -691,7 +691,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T14:49:47Z"
+   "readAt": "2026-12-14T15:09:03Z"
   },
   "up": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-tracks-to-sample/pl.u-Edv4Tv4Vx9k",
@@ -963,7 +963,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T14:49:47Z"
+   "readAt": "2026-12-14T15:09:03Z"
   },
   "down": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-slow-tracks/pl.u-XkYrTB5XqoM",
@@ -1070,10 +1070,37 @@
      "durationMs": 233280,
      "url": "https://music.apple.com/us/album/i-dare-you/1247684994?i=1247685004",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/25/be/8225be12-a204-0ca9-01b5-e2092439cbae/mzaf_14918725541929490127.plus.aac.p.m4a"
+    },
+    {
+     "id": "6782034655",
+     "title": "Hazel Eyes",
+     "artist": "Sam Smith",
+     "album": "Hazel Eyes",
+     "durationMs": 233374,
+     "url": "https://music.apple.com/us/album/hazel-eyes/6782034491?i=6782034655",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/05/33/3705336f-c88f-3357-4ccd-e361a40d481c/mzaf_9569213286838861995.plus.aac.p.m4a"
+    },
+    {
+     "id": "6782034661",
+     "title": "My Guy",
+     "artist": "Sam Smith",
+     "album": "Hazel Eyes",
+     "durationMs": 230604,
+     "url": "https://music.apple.com/us/album/my-guy/6782034491?i=6782034661",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/f3/28/83f328eb-fd5d-cc06-12ab-9cdff24b84b4/mzaf_9274902311172951142.plus.aac.p.m4a"
+    },
+    {
+     "id": "6762232889",
+     "title": "Focu 'Ranni",
+     "artist": "ROSALÍA",
+     "album": "LUX (Complete Works)",
+     "durationMs": 170533,
+     "url": "https://music.apple.com/us/album/focu-ranni/1893474283?i=6762232889",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/de/84/38de84e3-2a70-39b9-e189-4d6556bf4ac4/mzaf_14138252601337021101.plus.aac.p.m4a"
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T14:49:47Z"
+   "readAt": "2026-12-14T15:09:03Z"
   },
   "mandopop": {
    "url": "https://music.apple.com/us/playlist/wedding-dinner-music/pl.u-yZ7ltB8bxDL",
@@ -1552,7 +1579,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T14:49:47Z"
+   "readAt": "2026-12-14T15:09:03Z"
   },
   "upRobert": {
    "url": "https://music.apple.com/us/playlist/wedding-party-music/pl.u-XkJEFB5XqoM",
@@ -1860,15 +1887,15 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T14:49:47Z"
+   "readAt": "2026-12-14T15:09:03Z"
   }
  },
  "previews": {
   "628093501": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/21/20/96212010-2fd8-f478-0f22-b45a81bcdb69/mzaf_8144608079540587771.plus.aac.p.m4a",
+  "1455510947": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/72/fe/a572fe5c-ff52-118b-aa7c-38420995e132/mzaf_770525153220062015.plus.aac.p.m4a",
   "635113785": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/07/a1/b207a1df-62df-3258-9fd7-3fd9f8b67b19/mzaf_5593728652865244852.plus.aac.p.m4a",
-  "563692541": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/50/49/855049dc-0439-9ec9-e2ca-1b16a455555d/mzaf_13042352118122449301.plus.aac.p.m4a",
   "381515553": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/5e/0a/925e0a0d-f33d-a493-f50a-2fa9bcbdd746/mzaf_352011344661116690.plus.aac.p.m4a",
   "988084022": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/e2/72/bee272a9-eb2d-eddb-d4d5-93e10052172c/mzaf_17132327554722254804.plus.aac.p.m4a",
-  "1455510947": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/72/fe/a572fe5c-ff52-118b-aa7c-38420995e132/mzaf_770525153220062015.plus.aac.p.m4a"
+  "563692541": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/50/49/855049dc-0439-9ec9-e2ca-1b16a455555d/mzaf_13042352118122449301.plus.aac.p.m4a"
  }
 }
