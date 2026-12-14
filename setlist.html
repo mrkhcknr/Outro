@@ -101,13 +101,14 @@ for (const s of site.sections) {
   } else if (s.kind === "playlist") {
     out += `<p class="brief">${h(s.brief)}</p>${listRows(s.tracks)}`;
   } else {
+    for (const m of s.moments || []) out += `<h3>Fixed: ${h(m.en)}</h3>${fixedRows(m.tracks)}`;
     const must = s.tracks.filter((t) => t.stars >= 2);
     if (must.length) out += `<p class="lbl">Must-play</p><p>${must.map((t) => `${h(t.title)} · ${h(t.artist)}`).join("; ")}</p>`;
     for (const [p, name] of [["mark", "Mark"], ["robert", "Robert"]]) {
       const a = [...new Set([...(s.references || []), ...s.tracks].filter((t) => t.from === p).map((t) => t.artist))];
       out += `<p class="lbl">Artists ${name} loves</p><p>${a.length ? a.map(h).join(" · ") : "Coming soon."}</p>`;
     }
-    if (s.references?.length) out += `<p class="lbl">Robert's reference sets (SoundCloud) · for the sound, not to play</p><ol>${s.references.map((r) => `<li>${h(r.artist)} · ${h(r.title)} · ${h(r.cue)}<br><small>${h(r.soundcloud)}</small></li>`).join("")}</ol>`;
+    if (s.references?.length) out += `<p class="lbl">Robert's reference sets (SoundCloud)</p><ol>${s.references.map((r) => `<li>${h(r.artist)} · ${h(r.title)} · ${h(r.cue)}<br><small>${h(r.soundcloud)}</small></li>`).join("")}</ol>`;
     out += `<p class="lbl">Tracks we love · inspiration, not a set list</p>${listRows(s.tracks)}`;
   }
   out += `</section>`;

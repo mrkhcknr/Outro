@@ -197,54 +197,8 @@
    }
   },
   {
-   "id": "entrance",
-   "no": "06",
-   "zh": "進場",
-   "en": "Wedding party entrance",
-   "nav": "Entrance",
-   "kind": "moments",
-   "when": "~18:15",
-   "where": "Dinner · Brick Yard + EXPO",
-   "color": "#ffb000",
-   "moments": [
-    {
-     "no": "06",
-     "zh": "婚禮派對進場",
-     "en": "Wedding party entrance",
-     "tracks": [
-      {
-       "tag": "1",
-       "title": "Tonight, Tonight (Strings Alone Mix)",
-       "artist": "The Smashing Pumpkins",
-       "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)",
-       "apple": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947",
-       "cue": "Play from 0:00",
-       "note": "The dramatic opening strings are the entrance, so it's important to play it from the very start.",
-       "from": "mark"
-      }
-     ]
-    }
-   ],
-   "vibe": {
-    "tags": [
-     "Orchestral rock",
-     "Big strings",
-     "Grand entrance"
-    ],
-    "line": "One song, from the very first note: the wedding party arrives.",
-    "energy": "Jumps to 7 / 10",
-    "when": "~18:15, start of dinner",
-    "texture": "Sweeping strings, no band",
-    "notes": [
-     "From 0:00 on the planner's cue: the opening is the entrance",
-     "Six pairs walk in, then the grooms' welcome",
-     "Fade into dinner once everyone is seated"
-    ]
-   }
-  },
-  {
    "id": "dinner",
-   "no": "07",
+   "no": "06",
    "zh": "晚宴",
    "en": "Dinner",
    "nav": "Dinner",
@@ -267,8 +221,12 @@
     "line": "The friendliest music of the night, for every table from grandparents to kids, still sounding like our party.",
     "arc": [
      [
-      "18:15",
-      "Stay in the entrance's widescreen mood"
+      "~18:15",
+      "Entrance: Tonight, Tonight from 0:00 on the planner's cue"
+     ],
+     [
+      "After",
+      "Six pairs seated, grooms' welcome, then ease into dinner"
      ],
      [
       "Main course",
@@ -289,14 +247,33 @@
      "Tonight, Tonight is for the entrance only",
      "Board = colour swatch; your crate does the rest"
     ]
-   }
+   },
+   "moments": [
+    {
+     "no": "★",
+     "zh": "婚禮派對進場",
+     "en": "Entrance · ~18:15",
+     "tracks": [
+      {
+       "tag": "1",
+       "title": "Tonight, Tonight (Strings Alone Mix)",
+       "artist": "The Smashing Pumpkins",
+       "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)",
+       "apple": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947",
+       "cue": "Play from 0:00",
+       "note": "The dramatic opening strings are the entrance, so it's important to play it from the very start.",
+       "from": "mark"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "up",
-   "no": "08",
+   "no": "07",
    "zh": "派對",
-   "en": "After party · up",
-   "nav": "Party up",
+   "en": "After party",
+   "nav": "After party",
    "kind": "board",
    "when": "20:00–23:30",
    "where": "Bravo + courtyard",
@@ -346,7 +323,7 @@
      "startMs": 4320000,
      "cue": "from 1:12:00",
      "from": "robert",
-     "note": "A reference for the late-night sound, not a track to play. Pressing play jumps to Robert's start point.",
+     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
      "ref": true
     },
     {
@@ -356,7 +333,7 @@
      "startMs": 0,
      "cue": "from 0:00",
      "from": "robert",
-     "note": "A reference for the late-night sound, not a track to play. Pressing play jumps to Robert's start point.",
+     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
      "ref": true
     },
     {
@@ -366,7 +343,7 @@
      "startMs": 5580000,
      "cue": "from 1:33:00",
      "from": "robert",
-     "note": "A reference for the late-night sound, not a track to play. Pressing play jumps to Robert's start point.",
+     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
      "ref": true
     },
     {
@@ -376,7 +353,7 @@
      "startMs": 3000000,
      "cue": "from 50:00",
      "from": "robert",
-     "note": "A reference for the late-night sound, not a track to play. Pressing play jumps to Robert's start point.",
+     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
      "ref": true
     },
     {
@@ -386,16 +363,16 @@
      "startMs": 1800000,
      "cue": "from 30:00",
      "from": "robert",
-     "note": "A reference for the late-night sound, not a track to play. Pressing play jumps to Robert's start point.",
+     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
      "ref": true
     }
    ]
   },
   {
    "id": "down",
-   "no": "09",
+   "no": "08",
    "zh": "慢歌",
-   "en": "After party · down / slow",
+   "en": "After party · slow",
    "nav": "Slow",
    "kind": "board",
    "when": "2–3 short breaks",
@@ -449,11 +426,11 @@
   "howto": [
    [
     "Fixed",
-    "00–06. Ceremony and entrance: exact tracks and cues. Cocktail lists: the songs we'd love to hear, sequenced, sampled or remixed however inspires you."
+    "00–05, plus the dinner entrance. Ceremony and entrance: exact tracks and cues. Cocktail lists: the songs we'd love to hear, sequenced, sampled or remixed however inspires you."
    ],
    [
     "Inspiration",
-    "07–09. Your set. The boards show our taste, not a set list."
+    "06–08. Your set. The boards show our taste, not a set list."
    ],
    [
     "★ / ★★",

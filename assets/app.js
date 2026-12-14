@@ -153,13 +153,18 @@ function renderBoard(s) {
     : `<div class="vibe pending"><p class="label">Vibes</p><p>${h(s.direction || "Vibe brief coming once the tracks are in.")}</p></div>`;
   return `
     ${vibe}
+    ${(s.moments || []).map((m) => `
+    <article class="moment fixed-in-board">
+      <h3><span class="mno">${h(m.no)}</span> ${h(m.en)} <span class="zh-inline">${h(m.zh)}</span></h3>
+      <ol class="tracks">${m.tracks.map((t) => trackRow(t, { tag: t.tag, color: s.color })).join("")}</ol>
+    </article>`).join("")}
     ${must.length ? `<p class="label">Must-play ★★</p><p class="mustlist">${must.map((t) => `${h(t.title)} <small>${h(t.artist)}</small>`).join(" · ")}</p>` : ""}
     <details class="more"><summary>Artists we love</summary>
     <div class="loves">
       <div><p class="label"><i class="who m">M</i> Artists Mark loves</p><p class="artists">${markArtists.length ? markArtists.map(h).join(" · ") : `<span class="soon">Coming soon.</span>`}</p></div>
       <div><p class="label"><i class="who r">R</i> Artists Robert loves</p><p class="artists">${robertArtists.length ? robertArtists.map(h).join(" · ") : `<span class="soon">Robert's picks coming soon.</span>`}</p></div>
     </div></details>
-    ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets · for the sound, not to play</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: String(i + 1).padStart(2, "0"), len: t.cue, color: s.color })).join("")}</ol>` : ""}
+    ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: String(i + 1).padStart(2, "0"), len: t.cue, color: s.color })).join("")}</ol>` : ""}
     ${playlistBlock(s, "Tracks we love")}`;
 }
 

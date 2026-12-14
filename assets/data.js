@@ -107,7 +107,7 @@ export function toCsv(model) {
       }
     }
     for (const t of s.references || []) {
-      rows.push([t.artist, t.title, "", "", "", "", "", `${s.no} ${s.en}`, s.when, "Reference set (listen, don't play)", "", who(t), "", t.cue || "", t.note || "", "", "", t.soundcloud || ""]);
+      rows.push([t.artist, t.title, "", "", "", "", "", `${s.no} ${s.en}`, s.when, "Reference set", "", who(t), "", t.cue || "", t.note || "", "", "", t.soundcloud || ""]);
     }
     for (const t of s.tracks || []) {
       rows.push([t.artist, t.title, versionOf(t.title), t.album || "", mmss(t.durationMs), t.bpm || "", t.key || "", `${s.no} ${s.en}`, s.when, s.kind === "board" ? "Inspiration" : "Fixed list: DJ sequences, remix OK", t.pos, who(t), star(t.stars), t.cue || "", [t.note, scOnly(t)].filter(Boolean).join(" "), t.url || "", t.spotify || "", t.soundcloud || ""]);

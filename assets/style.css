@@ -284,3 +284,4 @@ button.play.loading { animation: pl-pulse .8s ease-in-out infinite alternate; }
 .vibe ul.vnotes { margin: 0; padding-left: 16px; font-size: 14px; line-height: 1.5; }
 .vibe ul.vnotes li { margin: 2px 0; }
 .vibe ul.vnotes li::marker { color: var(--c); }
+.moment.fixed-in-board { margin: 18px 0 26px; padding: 12px 12px 4px; border: 1px solid var(--c); }
