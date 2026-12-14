@@ -270,3 +270,8 @@ details.more[open] > summary { margin-bottom: 8px; }
   .sbody { padding: 18px 0 0; margin: 0; max-width: 680px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Preview loading pulse, shown until the clip actually starts. */
+button.play.loading { animation: pl-pulse .8s ease-in-out infinite alternate; }
+@keyframes pl-pulse { from { opacity: 1; } to { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { button.play.loading { animation: none; opacity: .6; } }

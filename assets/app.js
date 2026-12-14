@@ -243,10 +243,18 @@ function render(model) {
   });
 
   // One-tap previews: a single shared <audio>, so only one clip plays at a time.
+  // Speed-ups: the connection to Apple's preview server is opened up front
+  // (preconnect in index.html), the clip starts loading on touch-down rather
+  // than on release, and the button shows a loading pulse until sound starts.
   const audio = new Audio();
-  audio.preload = "none";
+  audio.preload = "auto";
   let current = null;
-  const stopUI = () => { if (current) { current.classList.remove("on"); current.style.setProperty("--p", 0); } };
+  const stopUI = () => { if (current) { current.classList.remove("on", "loading"); current.style.setProperty("--p", 0); } };
+  document.getElementById("main").addEventListener("pointerdown", (e) => {
+    const btn = e.target.closest("button.play");
+    if (!btn || (current === btn && !audio.paused) || audio.src === btn.dataset.src) return;
+    if (audio.paused) { audio.src = btn.dataset.src; audio.load(); }
+  }, { passive: true });
   document.getElementById("main").addEventListener("click", (e) => {
     const btn = e.target.closest("button.play");
     if (!btn) return;
@@ -256,11 +264,12 @@ function render(model) {
     // Stop any open Apple player so two things never play at once.
     document.querySelectorAll(".player iframe").forEach((f) => f.remove());
     current = btn;
-    btn.classList.add("on");
-    audio.src = btn.dataset.src;
+    btn.classList.add("on", "loading");
+    if (audio.src !== btn.dataset.src) audio.src = btn.dataset.src;
     audio.play().catch(() => { stopUI(); current = null; });
   }, true);
   audio.addEventListener("timeupdate", () => { if (current && audio.duration) current.style.setProperty("--p", audio.currentTime / audio.duration); });
+  audio.addEventListener("playing", () => current?.classList.remove("loading"));
   audio.addEventListener("ended", () => { stopUI(); current = null; });
 
   // Navigation. One smooth page scroll per tap, offset under the sticky bar.
