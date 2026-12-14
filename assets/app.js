@@ -85,12 +85,18 @@ function motif(s) {
     case "entrance": return `<span class="diag">${(word + " 進場 ").repeat(6)}</span>`;
     case "up": return `<span class="lasers"></span>`;
     case "dinner": return `<span class="plate"></span>`;
-    case "cocktails": return `<svg class="coupe" viewBox="0 0 200 220" fill="none" stroke="#0b0b0c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M20 60 Q100 64 180 60 Q170 128 100 132 Q30 128 20 60 Z" fill="rgba(255,240,245,.35)"/>
-      <path d="M26 74 Q100 80 174 74 Q164 124 100 127 Q36 124 26 74 Z" fill="#ff3d6e" stroke="none" opacity=".85"/>
-      <path d="M100 132 L100 196 M64 204 Q100 194 136 204"/>
-      <path d="M128 70 Q140 40 156 30" /><circle cx="160" cy="27" r="11" fill="#c8102e"/>
-      <circle class="b" cx="70" cy="100" r="3.5" fill="#fff" stroke="none"/><circle class="b" cx="96" cy="108" r="2.5" fill="#fff" stroke="none"/><circle class="b" cx="122" cy="98" r="3" fill="#fff" stroke="none"/>
+    // Taiwan's old iron window grilles (鐵窗花): a quiet line lattice with a few lit cells.
+    case "cocktails": return `<svg class="grille" viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+        <rect width="40" height="40" fill="none" stroke="#0b0b0c" stroke-width="1.6"/>
+        <circle cx="20" cy="20" r="12" fill="none" stroke="#0b0b0c" stroke-width="1.6"/>
+        <path d="M20 0 V8 M20 32 V40 M0 20 H8 M32 20 H40" stroke="#0b0b0c" stroke-width="1.6"/>
+        <path d="M20 12 L28 20 L20 28 L12 20 Z" fill="none" stroke="#0b0b0c" stroke-width="1.2"/>
+      </pattern></defs>
+      <g transform="translate(0,44)">
+        <rect x="0" y="0" width="240" height="160" fill="url(#g)" opacity=".55"/>
+        <circle cx="60" cy="60" r="12" fill="#ffd23c"/><circle cx="180" cy="100" r="12" fill="#2fd4c4"/><circle cx="100" cy="140" r="12" fill="#0b0b0c"/><circle cx="140" cy="20" r="12" fill="#fff4ea"/>
+      </g>
     </svg>`;
     case "down": return `<span class="moon"></span>`;
     default: return "";

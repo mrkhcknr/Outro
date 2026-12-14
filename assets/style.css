@@ -117,14 +117,9 @@ main { max-width: none; }
 .p-ceremony .pno { font-weight: 400; opacity: .85; }
 .p-ceremony .corner { color: #5d4f73; }
 .p-ceremony .vsign { background: rgba(255, 250, 243, .7); color: #7a5c86; font-weight: 500; }
-/* 05 Cocktails: collage slices */
-/* 05 Cocktails: one big coupe glass in line, a cherry, bubbles rising (Kanso + a little Rènao). */
+/* 05 Cocktails: Taiwan's iron window grilles (鐵窗花) as an abstract lattice, a few cells lit like a night street (Rènao). */
 .p-cocktails { background: linear-gradient(165deg, #ff5fa2 0%, #ff8fc3 45%, #ffb36b 85%, #ffd23c 100%); }
-.p-cocktails .coupe { position: absolute; left: 46%; top: 8%; width: 66%; transform: translateX(-50%) rotate(-8deg); overflow: visible; }
-.p-cocktails .coupe .b { animation: rise 6s linear infinite; }
-.p-cocktails .coupe .b:nth-of-type(2) { animation-delay: -2s; } .p-cocktails .coupe .b:nth-of-type(3) { animation-delay: -4s; }
-@keyframes rise { from { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } to { transform: translateY(-60px); opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .p-cocktails .coupe .b { animation: none; } }
+.p-cocktails .grille { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* 06 Entrance: one diagonal black signage band */
 .p-entrance { background: linear-gradient(200deg, #ffd23c 0%, #ffb000 55%, #ff7a00 100%); }
 .p-entrance .diag {
