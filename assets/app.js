@@ -297,7 +297,6 @@ function render(model) {
     clearTimeout(jumpTimer);
     setOn(id);
     window.scrollTo({ top, behavior: smooth && !reduce ? "smooth" : "instant" });
-    history.replaceState(null, "", `#${id}`);
     jumpTimer = setTimeout(() => (jumping = false), 900); // let the scroll finish before the observer takes over
   };
 
@@ -315,8 +314,13 @@ function render(model) {
   );
   document.querySelectorAll("section.sec").forEach((s) => io.observe(s));
 
-  // Content arrives after load, so honour a #section link once it exists.
+  // Always open at the top. Chip taps no longer write #section into the URL
+  // (that made a reopened or shared link land on the brief), and the browser
+  // is told not to restore an old scroll position. A hand-made #section link
+  // still works.
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   if (location.hash) goTo(decodeURIComponent(location.hash.slice(1)), false);
+  else window.scrollTo(0, 0);
 }
 
 loadModel()
