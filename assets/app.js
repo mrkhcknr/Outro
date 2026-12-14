@@ -231,6 +231,7 @@ function renderBriefing(b) {
     </header>
     <div class="sbody">
       <p class="brief lead">${h(b.intro)}</p>
+      ${b.theme ? `<p class="brief room"><b>The thread:</b> ${h(b.theme)}</p>` : ""}
       <p class="brief room"><b>The room:</b> ${h(b.crowd)}</p>
       ${b.balance ? `<p class="brief room"><b>The balance:</b> ${h(b.balance)}</p>` : ""}
       <p class="label">How to read this site</p>

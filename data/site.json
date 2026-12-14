@@ -18,16 +18,18 @@
    "where": "Courtyard · Mirror Pool",
    "color": "#2fd4c4",
    "playlist": "welcome",
-   "brief": "Radiohead in string quartet, low, while guests arrive.",
+   "brief": "Radiohead in disguise: string quartet, low, while guests arrive.",
    "vibe": {
     "tags": [
      "String quartet",
-     "Art rock covers"
+     "Alt rock",
+     "Electronica",
+     "Art rock"
     ],
-    "line": "Radiohead's art rock in string quartet, background.",
+    "line": "Familiar in disguise: Radiohead's alt rock and Kid A-era electronica, recast for string quartet.",
     "energy": "2 / 10",
     "when": "16:30–17:00",
-    "texture": "String quartet, art rock covers",
+    "texture": "String quartet covers of alt rock, art rock and glitchy electronica (Idioteque, 15 Step)",
     "notes": [
      "Motion Picture Soundtrack is held for the line-up cue"
     ]
@@ -139,7 +141,7 @@
      "Baroque cello",
      "Post-rock covers"
     ],
-    "line": "Still and intimate. Every track is a cue.",
+    "line": "Still and intimate: familiar songs in strings, every track a cue.",
     "energy": "1–3 / 10",
     "when": "17:00–17:30, sunset",
     "texture": "String quartet (Sigur Rós, Ben Folds covers), Bach solo cello",
@@ -185,7 +187,7 @@
      "80s dance-pop",
      "Indie folk"
     ],
-    "line": "Prince's funk-pop, 80s dance-pop (Madonna, MJ), indie folk (Bon Iver), new wave (The Cure), all in strings.",
+    "line": "Still in disguise, brighter: Prince's funk-pop, 80s dance-pop, indie folk and new wave, all in strings.",
     "energy": "3–4 / 10",
     "when": "17:30–18:15",
     "texture": "String quartet, funk-pop and dance-pop covers",
@@ -290,7 +292,7 @@
      "Electropop",
      "Dance-pop samples"
     ],
-    "line": "Electro and techno (Zero Chill, Honcho) cut with dance-pop samples. House early, techno late.",
+    "line": "Familiar pop disguised in electro: Zero Chill and Honcho-style electro and techno, cut with dance-pop samples.",
     "energy": "6 → 9 / 10",
     "when": "20:00–23:30",
     "texture": "Electro, techno, house, UK garage, electropop",
@@ -372,7 +374,7 @@
     }
    ],
    "listLabel": "Tracks to sample and mix from",
-   "listNote": "To sample and mix, not play in full.",
+   "listNote": "To sample and disguise in the mix, not play in full.",
    "csvRole": "Inspiration · sample and mix, not full plays",
    "extraPlaylists": [
     {
@@ -380,7 +382,7 @@
      "en": "Robert's sampling picks",
      "zh": "取樣",
      "label": "Robert's sampling picks",
-     "note": "Pop to cut into electro."
+     "note": "Familiar pop to disguise in electro."
     }
    ]
   },
@@ -462,6 +464,7 @@
    "Keep history recording on and send us the export, so we can share the set with guests.",
    "If something won't work, tell us."
   ],
-  "balance": "Club feel, still a wedding. Relaxed dinner, deeper as the night goes, a few slow dances."
+  "balance": "Club feel, still a wedding. Relaxed dinner, deeper as the night goes, a few slow dances.",
+  "theme": "Familiar sounds in disguise: Radiohead and Prince in string quartet, pop hits cut into electro."
  }
 }
