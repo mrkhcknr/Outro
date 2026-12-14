@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T10:56:13Z",
+ "syncedAt": "2026-12-14T10:58:56Z",
  "playlists": {
   "welcome": {
    "url": "https://music.apple.com/us/playlist/wedding-welcome-cocktails/pl.u-MDojTe6Nr21",
@@ -172,7 +172,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:56:13Z"
+   "readAt": "2026-12-14T10:58:56Z"
   },
   "ceremony": {
    "url": "https://music.apple.com/us/playlist/wedding-ceremony-ideas/pl.u-MDeWFe6Nr21",
@@ -237,7 +237,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:56:13Z"
+   "readAt": "2026-12-14T10:58:56Z"
   },
   "cocktails": {
    "url": "https://music.apple.com/us/playlist/wedding-cocktails-post-ceremony/pl.u-06lWCJK4b2k",
@@ -374,7 +374,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:56:13Z"
+   "readAt": "2026-12-14T10:58:56Z"
   },
   "dinner": {
    "url": "https://music.apple.com/us/playlist/wedding-reception-dinner/pl.u-EdMdCv4Vx9k",
@@ -691,7 +691,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:56:13Z"
+   "readAt": "2026-12-14T10:58:56Z"
   },
   "up": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-tracks-to-sample/pl.u-Edv4Tv4Vx9k",
@@ -963,7 +963,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:56:13Z"
+   "readAt": "2026-12-14T10:58:56Z"
   },
   "down": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-slow-tracks/pl.u-XkYrTB5XqoM",
@@ -1073,7 +1073,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:56:13Z"
+   "readAt": "2026-12-14T10:58:56Z"
   },
   "mandopop": {
    "url": null,
@@ -1165,7 +1165,7 @@
     {
      "id": "sp:1kEbEoz2MJqapQSGXefXhc",
      "title": "今天妳要嫁給我",
-     "artist": "JOLIN, David Tao",
+     "artist": "JOLIN, David Tao",
      "album": null,
      "durationMs": 272066,
      "url": null,
@@ -1215,7 +1215,7 @@
     {
      "id": "sp:66JiXkry8h9HHpTZEXlnia",
      "title": "屋頂",
-     "artist": "Landy Wen, Jay Chou",
+     "artist": "Landy Wen, Jay Chou",
      "album": null,
      "durationMs": 319040,
      "url": null,
@@ -1305,7 +1305,7 @@
     {
      "id": "sp:1E1dS9ycIHRN9MlWG7jovn",
      "title": "今天妳要嫁給我",
-     "artist": "JOLIN, 陶喆",
+     "artist": "JOLIN, 陶喆",
      "album": null,
      "durationMs": 272026,
      "url": null,
@@ -1315,7 +1315,7 @@
     {
      "id": "sp:3Qj9Fy8BPbWmICTiNkuqB7",
      "title": "珊瑚海",
-     "artist": "Jay Chou, Lara Liang",
+     "artist": "Jay Chou, Lara Liang",
      "album": null,
      "durationMs": 256333,
      "url": null,
@@ -1614,15 +1614,15 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:56:13Z"
+   "readAt": "2026-12-14T10:58:56Z"
   }
  },
  "previews": {
-  "1455510947": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/72/fe/a572fe5c-ff52-118b-aa7c-38420995e132/mzaf_770525153220062015.plus.aac.p.m4a",
-  "988084022": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/e2/72/bee272a9-eb2d-eddb-d4d5-93e10052172c/mzaf_17132327554722254804.plus.aac.p.m4a",
   "635113785": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/07/a1/b207a1df-62df-3258-9fd7-3fd9f8b67b19/mzaf_5593728652865244852.plus.aac.p.m4a",
   "381515553": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/5e/0a/925e0a0d-f33d-a493-f50a-2fa9bcbdd746/mzaf_352011344661116690.plus.aac.p.m4a",
+  "563692541": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/50/49/855049dc-0439-9ec9-e2ca-1b16a455555d/mzaf_13042352118122449301.plus.aac.p.m4a",
   "628093501": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/21/20/96212010-2fd8-f478-0f22-b45a81bcdb69/mzaf_8144608079540587771.plus.aac.p.m4a",
-  "563692541": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/50/49/855049dc-0439-9ec9-e2ca-1b16a455555d/mzaf_13042352118122449301.plus.aac.p.m4a"
+  "988084022": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/e2/72/bee272a9-eb2d-eddb-d4d5-93e10052172c/mzaf_17132327554722254804.plus.aac.p.m4a",
+  "1455510947": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/72/fe/a572fe5c-ff52-118b-aa7c-38420995e132/mzaf_770525153220062015.plus.aac.p.m4a"
  }
 }
