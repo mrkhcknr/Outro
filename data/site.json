@@ -18,22 +18,18 @@
    "where": "Courtyard · Mirror Pool",
    "color": "#2fd4c4",
    "playlist": "welcome",
-   "brief": "Sequence these however you like, and sample, remix or edit if inspired. VSQ plays Radiohead, at background level while guests arrive.",
+   "brief": "Radiohead in string quartet, low, while guests arrive.",
    "vibe": {
     "tags": [
-     "Chamber strings",
-     "Radiohead in quartet",
-     "Warm, low"
+     "String quartet",
+     "Art rock covers"
     ],
-    "line": "Familiar songs in disguise: Radiohead by string quartet while guests find their seats.",
-    "energy": "2 / 10. Background.",
-    "when": "16:30–17:00, guests arriving",
-    "texture": "Strings only. No drums, no vocals.",
+    "line": "Radiohead's art rock in string quartet, background.",
+    "energy": "2 / 10",
+    "when": "16:30–17:00",
+    "texture": "String quartet, art rock covers",
     "notes": [
-     "Guests half-recognise Weird Fishes, No Surprises, Let Down",
-     "Kid A-era cuts (Idioteque, Everything In Its Right Place) add a soft pulse",
-     "Low and continuous",
-     "Motion Picture Soundtrack is held back as the line-up cue"
+     "Motion Picture Soundtrack is held for the line-up cue"
     ]
    }
   },
@@ -61,7 +57,7 @@
        "album": "Strung Out On Kid A: VSQ Performs Radiohead",
        "apple": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022",
        "cue": "Right before the ceremony starts",
-       "note": "Cue for the wedding party to get ready and line up for the processional.",
+       "note": "Wedding party lines up.",
        "from": "mark"
       },
       {
@@ -73,7 +69,7 @@
        "status": "Song not final",
        "from": "mark",
        "cue": "Wedding party starts walking",
-       "note": "The processional: the wedding party walks in to this."
+       "note": "Wedding party walks in."
       }
      ]
     },
@@ -87,7 +83,7 @@
        "title": "The Luckiest",
        "artist": "Vitamin String Quartet (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest/635113396?i=635113785",
-       "note": "Primary. The VSQ version runs 4:51, longer than the walk.",
+       "note": "Runs 4:51, longer than the walk.",
        "from": "mark"
       },
       {
@@ -96,7 +92,7 @@
        "artist": "Benny Martin Piano (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest-piano-instrumental/563692538?i=563692541",
        "soundcloud": "https://on.soundcloud.com/CIavDQjWs9sQUhefo8",
-       "note": "Backup. Also on SoundCloud.",
+       "note": "Backup.",
        "from": "mark"
       }
      ]
@@ -131,7 +127,7 @@
         "title": "Kiss"
        },
        "cue": "Right after the kiss, from 0:00",
-       "note": "Play from the very top: the opening pops. Last song of the ceremony, leading into cocktails.",
+       "note": "From the very top: the opening pops.",
        "from": "mark"
       }
      ]
@@ -139,14 +135,14 @@
    ],
    "vibe": {
     "tags": [
-     "Strings",
-     "Solo cello",
-     "Hushed, cinematic"
+     "String quartet",
+     "Baroque cello",
+     "Post-rock covers"
     ],
-    "line": "Still and intimate. Every track is a cue: the music frames the vows and never competes.",
-    "energy": "1–3 / 10. Swells for the walks and exit.",
-    "when": "17:00–17:30, around sunset",
-    "texture": "String quartet, solo cello",
+    "line": "Still and intimate. Every track is a cue.",
+    "energy": "1–3 / 10",
+    "when": "17:00–17:30, sunset",
+    "texture": "String quartet (Sigur Rós, Ben Folds covers), Bach solo cello",
     "arc": [
      [
       "Processional",
@@ -181,22 +177,20 @@
    "where": "Courtyard",
    "color": "#ff5fa2",
    "playlist": "cocktails",
-   "brief": "Sequence these however you like, and sample, remix or edit if inspired. VSQ covers, a notch brighter: the vows are done, glasses up.",
+   "brief": "Same quartet, brighter. Sequence, sample or remix freely.",
    "vibe": {
     "tags": [
-     "Strings",
-     "Prince in quartet",
-     "Pop covers"
+     "String quartet",
+     "Funk-pop covers",
+     "80s dance-pop",
+     "Indie folk"
     ],
-    "line": "Glasses up. Brighter covers people can hum: mostly Prince, plus Madonna, Gaga, Michael Jackson, Bon Iver, The Cure.",
+    "line": "Prince's funk-pop, 80s dance-pop (Madonna, MJ), indie folk (Bon Iver), new wave (The Cure), all in strings.",
     "energy": "3–4 / 10",
-    "when": "17:30 to the entrance (~18:15)",
-    "texture": "Same quartet, more rhythm",
+    "when": "17:30–18:15",
+    "texture": "String quartet, funk-pop and dance-pop covers",
     "notes": [
-     "Half the list is Prince: Raspberry Beret, When Doves Cry, Purple Rain",
-     "Softer turns: Holocene, Pictures of You, Nothing Compares 2 U",
-     "Your sequence; sample or remix freely",
-     "Idea: biggest singalongs (Purple Rain, Like a Prayer, The Edge of Glory) last"
+     "Biggest singalongs last, maybe: Purple Rain, Like a Prayer"
     ]
    }
   },
@@ -206,6 +200,15 @@
    "zh": "晚宴",
    "en": "Dinner reception",
    "nav": "Dinner reception",
+   "extraPlaylists": [
+    {
+     "key": "mandopop",
+     "en": "Mandopop",
+     "zh": "華語流行",
+     "label": "Robert's picks · Mandopop + J-pop",
+     "note": "Some could work in the after party too."
+    }
+   ],
    "kind": "board",
    "when": "18:00–20:00",
    "where": "Brick Yard + EXPO",
@@ -213,41 +216,37 @@
    "playlist": "dinner",
    "vibe": {
     "tags": [
-     "Most accessible",
-     "Film scores",
-     "Cinematic synth-pop",
-     "Post-punk classics"
+     "Neo-classical",
+     "Synth-pop",
+     "Indie pop",
+     "Post-punk",
+     "Mandopop + J-pop"
     ],
-    "texture": "Film-score strings and piano, widescreen synths (M83), 80s post-punk (New Order, Joy Division), singalong pop",
-    "energy": "3 → 5 / 10, under conversation",
+    "texture": "Neo-classical film scores, synth-pop, indie pop, 70s soft rock, post-punk, Mandopop ballads, J-pop",
+    "energy": "3 → 5 / 10",
     "when": "18:00–20:00",
-    "line": "The friendliest stretch of the night, for every table from grandparents to kids, still sounding like our party.",
+    "line": "Relaxed, melodic, under conversation.",
     "arc": [
      [
       "~18:15",
-      "Wedding party entrance: Tonight, Tonight from 0:00 on the planner's cue"
+      "Entrance: Tonight, Tonight from 0:00"
      ],
      [
-      "After",
-      "Six pairs seated, grooms' welcome, then ease in with the scores: Max Richter, Cloud Atlas, RADWIMPS"
+      "Start",
+      "Neo-classical scores: Max Richter, Cloud Atlas, RADWIMPS"
      ],
      [
       "Main course",
-      "Warm and melodic: Twin Shadow, Years & Years, M83, Utada, Fleetwood Mac"
+      "Synth-pop and soft rock: Twin Shadow, M83, Utada, Fleetwood Mac"
      ],
      [
-      "19:00–19:40",
-      "Speeches: instrumental or near silent between toasts"
+      "Speeches",
+      "Low or silent"
      ],
      [
-      "19:40–20:00",
-      "Lift toward the after party: MGMT, HAIM, CHVRCHES, New Order, Midnight City"
+      "19:40",
+      "Lift with indie pop and post-punk: MGMT, HAIM, CHVRCHES, New Order"
      ]
-    ],
-    "notes": [
-     "Family favourites to lean on: Landslide, Castle on the Hill, Shallow, Cherish",
-     "Still sounds like our party, not background music",
-     "Tonight, Tonight is for the entrance only"
     ]
    },
    "moments": [
@@ -263,7 +262,7 @@
        "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)",
        "apple": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947",
        "cue": "Wedding party walks in, from 0:00",
-       "note": "The dramatic opening strings are the entrance, so it's important to play it from the very start.",
+       "note": "Play from the start: the opening strings are the entrance.",
        "from": "mark"
       }
      ]
@@ -281,40 +280,43 @@
    "where": "Bravo + courtyard",
    "color": "#b45cff",
    "playlist": "up",
-   "direction": "House · electro · techno (Robert), with Mark's Jamie xx world, euphoric synth-pop and female pop icons early",
+   "direction": "Electro in the spirit of Zero Chill and Honcho (Robert), with familiar pop sampled in and Mark's Jamie xx world early",
    "vibe": {
     "tags": [
-     "House",
      "Electro",
      "Techno",
-     "Slow-dance breaks"
+     "House",
+     "UK garage",
+     "Electropop",
+     "Dance-pop samples"
     ],
-    "line": "Accessible early, more underground late. Stop for a few slow dances along the way.",
-    "energy": "6 → 9 / 10, with slow-dance dips",
+    "line": "Electro and techno (Zero Chill, Honcho) cut with dance-pop samples. House early, techno late.",
+    "energy": "6 → 9 / 10",
     "when": "20:00–23:30",
-    "texture": "House, electro, techno",
+    "texture": "Electro, techno, house, UK garage, electropop",
     "arc": [
      [
-      "20:00–21:00",
-      "Accessible: house and pop edits"
+      "20:00",
+      "House, electropop, pop edits"
      ],
      [
       "21:00",
-      "Cake, a natural reset"
+      "Cake"
      ],
      [
-      "21:15–22:30",
-      "Deeper electro and house"
+      "21:15",
+      "Electro, deep house"
      ],
      [
-      "22:30–23:30",
-      "Underground techno"
+      "22:30",
+      "Techno"
      ]
     ],
     "notes": [
-     "2–3 slow-dance breaks, 1–3 songs each (Slow board)",
-     "Early, Mark's world: Jamie xx and xx remixes (Four Tet, John Talabot), female pop icons (Robyn, Whitney, Madonna, Gaga, Charli xcx), synth-pop (La Roux, New Order), Utada × Yaeji",
-     "Late, Robert's world: his sets below; NYC's Zero Chill, Public Records, Signal"
+     "Early: house and UK garage (Jamie xx, Four Tet), electropop (Robyn, Charli xcx), synth-pop (La Roux), Utada × Yaeji",
+     "Late: electro and techno (Zero Chill, Honcho, Public Records, Signal)",
+     "Pop to sample: 2000s dance-pop and R&B (Gaga, Britney, Beyoncé, Rihanna)",
+     "2–3 slow-dance breaks (Slow board)"
     ]
    },
    "references": [
@@ -325,7 +327,7 @@
      "startMs": 4320000,
      "cue": "from 1:12:00",
      "from": "robert",
-     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
+     "note": "Plays from Robert's start point.",
      "ref": true
     },
     {
@@ -335,7 +337,7 @@
      "startMs": 0,
      "cue": "from 0:00",
      "from": "robert",
-     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
+     "note": "Plays from Robert's start point.",
      "ref": true
     },
     {
@@ -345,7 +347,7 @@
      "startMs": 5580000,
      "cue": "from 1:33:00",
      "from": "robert",
-     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
+     "note": "Plays from Robert's start point.",
      "ref": true
     },
     {
@@ -355,7 +357,7 @@
      "startMs": 3000000,
      "cue": "from 50:00",
      "from": "robert",
-     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
+     "note": "Plays from Robert's start point.",
      "ref": true
     },
     {
@@ -365,8 +367,20 @@
      "startMs": 1800000,
      "cue": "from 30:00",
      "from": "robert",
-     "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
+     "note": "Plays from Robert's start point.",
      "ref": true
+    }
+   ],
+   "listLabel": "Tracks to sample and mix from",
+   "listNote": "To sample and mix, not play in full.",
+   "csvRole": "Inspiration · sample and mix, not full plays",
+   "extraPlaylists": [
+    {
+     "key": "upRobert",
+     "en": "Robert's sampling picks",
+     "zh": "取樣",
+     "label": "Robert's sampling picks",
+     "note": "Pop to cut into electro."
     }
    ]
   },
@@ -383,28 +397,25 @@
    "playlist": "down",
    "vibe": {
     "tags": [
-     "Ballads",
-     "Indie slow-burn",
-     "Soft synth"
+     "Pop ballads",
+     "Folk",
+     "Indie",
+     "Post-punk"
     ],
     "bpm": "Mostly under 100",
-    "texture": "Ballads, then cool indie",
-    "energy": "2–4 / 10. A pause, not the end.",
-    "when": "2–3 short breaks, or to close before 23:30",
-    "line": "Intimate, romantic slow dances. A few short breaks in the party.",
+    "texture": "Pop ballads, folk, indie, post-punk",
+    "energy": "2–4 / 10",
+    "when": "2–3 breaks, or to close",
+    "line": "Slow dances, a few short breaks.",
     "arc": [
      [
       "Ballads",
-      "Ed Sheeran, Lady Gaga, Joni Mitchell: arms-around moments"
+      "Pop ballads and folk: Ed Sheeran, Gaga, Joni Mitchell"
      ],
      [
       "Indie",
-      "Joy Division, LCD, The xx, Twin Shadow: late, cool"
+      "Indie, post-punk, synth-pop: Joy Division, LCD, The xx"
      ]
-    ],
-    "notes": [
-     "Idea: one lane per break",
-     "The indie side bridges back up more easily"
     ]
    }
   }
@@ -423,45 +434,34 @@
   "zh": "簡報",
   "en": "Read me first",
   "color": "#f1efe8",
-  "intro": "Thanks for taking this on. A few moments are set in stone, and the rest is yours to shape. Here's what we love, so we can dig into it together.",
-  "crowd": "Mostly US guests flying in, plus family and friends from Taiwan. All ages, including a few kids. Many will recognise the originals behind the string quartet covers, which is part of the fun.",
+  "intro": "A few moments are fixed. The rest is yours.",
+  "crowd": "Mostly US guests, plus family and friends from Taiwan.",
   "howto": [
    [
     "Fixed",
-    "00–05, plus the dinner entrance. Ceremony and entrance: exact tracks and cues. Cocktail lists: the songs we'd love to hear, sequenced, sampled or remixed however inspires you."
+    "00–05 and the dinner entrance: exact tracks and cues."
    ],
    [
     "Inspiration",
-    "06–08. Your set. The boards show our taste, not a set list."
+    "Cocktails onward: our taste, your set."
    ],
    [
     "★ / ★★",
-    "Favourite / must-play (just a handful)."
+    "Favourite / must-play."
    ],
    [
     "M / R",
-    "Mark's pick / Robert's pick."
+    "Mark / Robert's pick."
    ],
    [
-    "▶",
-    "30-second preview. Anything with a ⌄ opens: tap a track for cues and the full song, or a pill for more detail."
+    "▶ / ⌄",
+    "Preview / open for cues and the full track."
    ]
   ],
   "asks": [
-   "Shape dinner and the after party your way. Our rough picture: a family-friendly dinner that still feels like us, an accessible first hour of the after party, deeper after the cake, techno to close, and two or three slow dances.",
-   "The floor: Robert loves electro, house and techno (NYC's Zero Chill, Public Records, Signal). Mark's playlists lean Jamie xx and The xx remixes, euphoric synth-pop and female pop icons, which could carry the earlier part of the night.",
-   "We'd love to share the night's set with guests afterwards, so if you could keep history recording on and send us the export, that would be amazing.",
-   "You know the floor better than we do. If something won't work, tell us. We'd love your ideas."
+   "Keep history recording on and send us the export, so we can share the set with guests.",
+   "If something won't work, tell us."
   ],
-  "talk": [
-   "Ceremony playback: who runs it, and who gives the cue for the processional and for Kiss right after the kiss?",
-   "Entrance around 18:15: six pairs walk in to Tonight, Tonight. How do you time the handover into dinner?",
-   "Dinner, 18:00–20:00: the most family-friendly stretch, with kids at the tables. How would you keep it accessible but still on-vibe, and at what volume?",
-   "Speeches 19:00–19:40 (to be confirmed): mics, and music under or between them?",
-   "The move from dinner to the after party, 19:50–20:15: what plays while people walk over, and when does the after party properly start?",
-   "Cake at 21:00: a moment to mark, or keep the floor going?",
-   "Shuttles board at 23:30: what's the last song, and how do we end the night?"
-  ],
-  "balance": "The fun part is the balance: a real club feel that still feels like a wedding. Dinner is the most accessible stretch, for family and the kids, while still sounding like us. From the after party on it can get more underground as the night goes, with a few slow dances along the way."
+  "balance": "Club feel, still a wedding. Relaxed dinner, deeper as the night goes, a few slow dances."
  }
 }
