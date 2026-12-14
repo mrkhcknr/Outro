@@ -129,8 +129,8 @@
         "playlist": "ceremony",
         "title": "Kiss"
        },
-       "cue": "Right after the kiss",
-       "note": "Last song of the ceremony. Leads into 17:30 cocktails.",
+       "cue": "Right after the kiss, from 0:00",
+       "note": "Play from the very top: the opening pops. Last song of the ceremony, leading into cocktails.",
        "from": "mark"
       }
      ]
