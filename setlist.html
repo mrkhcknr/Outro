@@ -77,7 +77,7 @@ const model = await loadModel();
 const { site } = model;
 let out = `<div class="top"><p class="kick">Set list · for the DJ</p><h1>${h(site.event.couple)}</h1>
   <p class="meta">${h(site.event.date)} · ${h(site.event.venue)}</p><p class="sched">${h(site.event.schedule)}</p>
-  <p class="legend">Fixed moments: play exactly as listed. Dinner and after party: inspiration only, you build the set. ★ Favourite · ★★ Must-play. Download local copies of everything.</p></div>`;
+  <p class="legend">Fixed moments: play exactly as listed. Dinner and after party: inspiration only, you build the set. ★ Favourite · ★★ Must-play. Download local copies of everything.</p>${site.event.djAsk ? `<p class="legend"><b>One ask:</b> ${h(site.event.djAsk)}</p>` : ""}</div>`;
 for (const s of site.sections) {
   out += `<section>${head(s)}`;
   if (s.kind === "moments") {

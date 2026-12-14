@@ -183,6 +183,7 @@ main { max-width: none; }
 
 .foot { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; color: var(--dim); font-size: 13px; border-top: 1px solid var(--line); }
 .foot-dl a { color: var(--ink); }
+.ask { color: var(--ink); border-left: 3px solid #ff3d2e; padding-left: 12px; }
 
 /* ---------- Desktop ---------- */
 @media (min-width: 760px) {

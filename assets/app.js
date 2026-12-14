@@ -145,6 +145,7 @@ function render(model) {
   document.getElementById("couple").textContent = site.event.couple;
   document.getElementById("h-date").innerHTML = h(site.event.date).replace(" ", "<br>");
   document.getElementById("h-venue").textContent = site.event.venue;
+  if (site.event.djAsk) document.getElementById("djask").textContent = `One ask: ${site.event.djAsk}`;
   document.getElementById("lineup").innerHTML = site.sections
     .map((s) => `<a href="#${s.id}" style="--c:${s.color}"><small>${h(s.when)}</small>${h(s.en)}</a>`)
     .join("");
