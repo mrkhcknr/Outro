@@ -1,8 +1,10 @@
 {
- "syncedAt": "2026-12-14T03:01:20Z",
+ "syncedAt": "2026-12-14T03:06:27Z",
  "playlists": {
   "welcome": {
    "url": "https://music.apple.com/us/playlist/wedding-welcome-cocktails/pl.u-MDojTe6Nr21",
+   "spotify": null,
+   "soundcloud": null,
    "name": "Wedding Welcome Cocktails by Mark on Apple Music",
    "tracks": [
     {
@@ -151,10 +153,12 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T03:01:20Z"
+   "readAt": "2026-12-14T03:06:27Z"
   },
   "ceremony": {
    "url": "https://music.apple.com/us/playlist/wedding-ceremony-ideas/pl.u-MDeWFe6Nr21",
+   "spotify": null,
+   "soundcloud": null,
    "name": "Wedding Ceremony Ideas by Mark on Apple Music",
    "tracks": [
     {
@@ -255,10 +259,12 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T03:01:20Z"
+   "readAt": "2026-12-14T03:06:27Z"
   },
   "cocktails": {
    "url": "https://music.apple.com/us/playlist/wedding-cocktails-post-ceremony/pl.u-06lWCJK4b2k",
+   "spotify": null,
+   "soundcloud": null,
    "name": "Wedding Cocktails Post-Ceremony by Mark on Apple Music",
    "tracks": [
     {
@@ -375,10 +381,12 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T03:01:20Z"
+   "readAt": "2026-12-14T03:06:27Z"
   },
   "dinner": {
    "url": "https://music.apple.com/us/playlist/wedding-reception-dinner/pl.u-EdMdCv4Vx9k",
+   "spotify": null,
+   "soundcloud": null,
    "name": "Wedding Reception Dinner by Mark on Apple Music",
    "tracks": [
     {
@@ -423,10 +431,12 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T03:01:20Z"
+   "readAt": "2026-12-14T03:06:27Z"
   },
   "up": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-tracks-to-sample/pl.u-Edv4Tv4Vx9k",
+   "spotify": null,
+   "soundcloud": null,
    "name": "Wedding After Party - Tracks to Sample by Mark on Apple Music",
    "tracks": [
     {
@@ -783,10 +793,12 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T03:01:20Z"
+   "readAt": "2026-12-14T03:06:27Z"
   },
   "down": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-slow-tracks/pl.u-XkYrTB5XqoM",
+   "spotify": null,
+   "soundcloud": null,
    "name": "Wedding After Party - Slow Tracks by Mark on Apple Music",
    "tracks": [
     {
@@ -879,7 +891,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T03:01:20Z"
+   "readAt": "2026-12-14T03:06:27Z"
   }
  }
 }
