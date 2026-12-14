@@ -53,7 +53,7 @@ function trackRow(t, { tag, len, color }) {
       <p class="links">
         ${t.apple || t.url ? `<a href="${h(t.apple || t.url)}" target="_blank" rel="noopener">Open in Apple Music ↗</a>` : t.soundcloud ? "" : `<span class="warn">No streaming link yet</span>`}
         ${t.spotify ? ` · <a href="${h(t.spotify)}" target="_blank" rel="noopener">Spotify ↗</a>` : ""}
-        ${t.soundcloud ? `${t.apple || t.url ? " · " : ""}<a href="${h(t.soundcloud)}" target="_blank" rel="noopener">SoundCloud ↗</a>${!t.apple && !t.url && !t.ref ? ` <span class="warn">SoundCloud only: download a local copy, it can vanish</span>` : ""}` : ""}
+        ${t.soundcloud ? `${t.apple || t.url ? " · " : ""}<a href="${h(t.soundcloud)}" target="_blank" rel="noopener">SoundCloud ↗</a>${!t.apple && !t.url && !t.ref ? ` <span class="warn">SoundCloud only, so a local copy is safest</span>` : ""}` : ""}
       </p>
     </div>
   </li>`;

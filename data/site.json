@@ -18,7 +18,7 @@
    "where": "Courtyard · Mirror Pool",
    "color": "#2fd4c4",
    "playlist": "welcome",
-   "brief": "Your sequence. Sample, remix or edit freely. VSQ plays Radiohead, at background level while guests arrive.",
+   "brief": "Sequence these however you like, and sample, remix or edit if inspired. VSQ plays Radiohead, at background level while guests arrive.",
    "vibe": {
     "tags": [
      "Chamber strings",
@@ -29,7 +29,7 @@
     "energy": "2 of 10. Background, under conversation.",
     "when": "16:30–17:00, Courtyard by the Mirror Pool, as guests arrive.",
     "texture": "Bowed and plucked strings. No drums, no vocals.",
-    "text": "A knowing opener: guests half-recognise Weird Fishes or No Surprises without the band. Keep it low and continuous. Motion Picture Soundtrack is saved as the cue to line up for the processional, so it isn't in this list."
+    "text": "A knowing opener: guests half-recognise Weird Fishes or No Surprises without the band. Low and continuous works best here. Motion Picture Soundtrack is saved as the cue to line up for the processional, so it isn't in this list."
    }
   },
   {
@@ -80,7 +80,7 @@
        "title": "The Luckiest",
        "artist": "Vitamin String Quartet (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest/635113396?i=635113785",
-       "note": "Primary. The VSQ version runs 4:51, longer than the walk: fade it out gently once Mark reaches the front.",
+       "note": "Primary. The VSQ version runs 4:51, longer than the walk, so a gentle fade once Mark reaches the front would be perfect.",
        "from": "mark"
       },
       {
@@ -89,7 +89,7 @@
        "artist": "Benny Martin Piano (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest-piano-instrumental/563692538?i=563692541",
        "soundcloud": "https://on.soundcloud.com/CIavDQjWs9sQUhefo8",
-       "note": "Backup. Also on SoundCloud: download a local copy, don't stream it on the night.",
+       "note": "Backup. Also on SoundCloud, so a local copy is safest for the night.",
        "from": "mark"
       }
      ]
@@ -154,7 +154,7 @@
    "where": "Courtyard",
    "color": "#ff5fa2",
    "playlist": "cocktails",
-   "brief": "Your sequence. Sample, remix or edit freely. VSQ covers, a notch brighter: the vows are done, glasses up.",
+   "brief": "Sequence these however you like, and sample, remix or edit if inspired. VSQ covers, a notch brighter: the vows are done, glasses up.",
    "vibe": {
     "tags": [
      "Strings",
@@ -165,7 +165,7 @@
     "energy": "3 to 4 of 10, a step up from the welcome.",
     "when": "17:30 until the entrance (~18:15), Courtyard.",
     "texture": "The same quartet with more rhythm and bite, and hooks everyone knows.",
-    "text": "The vows are done and the mood lifts. These are the songs guests will name out loud. Sequence it your way, and sample or remix if you're inspired. Saving the biggest singalongs (Purple Rain, Like a Prayer) for the last stretch before the entrance builds nicely."
+    "text": "The vows are done and the mood lifts. These are the songs guests will name out loud. The order is up to you; we think saving the biggest singalongs (Purple Rain, Like a Prayer) for the last stretch before the entrance could build nicely."
    }
   },
   {
@@ -191,7 +191,7 @@
        "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)",
        "apple": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947",
        "cue": "Play from 0:00",
-       "note": "Don't skip the opening: the dramatic strings melody is the entrance.",
+       "note": "The dramatic opening strings are the entrance, so it's important to play it from the very start.",
        "from": "mark"
       }
      ]
@@ -207,7 +207,7 @@
     "energy": "Jumps to 7 of 10: the first big moment of the night.",
     "when": "Around 18:15 in the dinner room: six pairs walk in, then the grooms' welcome.",
     "texture": "Sweeping strings without the band (the Strings Alone Mix).",
-    "text": "Start at 0:00 on the planner's cue: the opening melody is the entrance. Let it carry the walk-in, then fade into the dinner set once everyone reaches their places."
+    "text": "From 0:00 on the planner's cue: the opening melody carries the walk-in. Once everyone reaches their places, it can fade into the dinner set."
    }
   },
   {
@@ -228,11 +228,11 @@
      "Synth-pop",
      "Strings"
     ],
-    "bpm": "Roughly 90–120 (approx., check in your library)",
+    "bpm": "Roughly 90–120 (approximate, worth checking in your library)",
     "texture": "String swells, glossy 80s synths, chorused guitars, big gated drums kept low, warm male vocals.",
     "energy": "3 of 10, easing up to 5 by dessert. Vocals sit under conversation, never on top of it.",
     "when": "18:00–20:00, through dinner and the 19:00–19:40 speeches.",
-    "text": "Dinner is where the whole family sits together, kids included, so it's the most accessible stretch of the night: familiar melodies, clean lyrics, nothing abrasive. It should still sound like our party, not generic background music, so keep the night's palette (cinematic indie, glossy 80s-tinged synth-pop, strings) but softer. A rough arc: 18:15 after the entrance, stay in the widescreen lane the Strings Alone Mix sets up, with no replay of Tonight, Tonight. Main course: warm and melodic, at conversation volume. 19:00–19:40 speeches: instrumental or near silent between toasts. 19:40–20:00 dessert: lift the tempo and hint at the party, still with clean lyrics, so the walk to Bravo feels like a handover. The board is the colour swatch; build the two hours from your own crate.",
+    "text": "Dinner is where the whole family sits together, kids included, so it's the most accessible stretch of the night: familiar melodies, clean lyrics, nothing abrasive. It should still sound like our party, not generic background music, so keep the night's palette (cinematic indie, glossy 80s-tinged synth-pop, strings) but softer. A rough arc: 18:15 after the entrance, stay in the widescreen lane the Strings Alone Mix sets up, and we'd save Tonight, Tonight for the entrance only. Main course: warm and melodic, at conversation volume. 19:00–19:40 speeches: instrumental or near silent between toasts. 19:40–20:00 dessert: lift the tempo and hint at the party, still with clean lyrics, so the walk to Bravo feels like a handover. The board is a colour swatch; we'd love to hear what you bring from your own crate.",
     "line": "The friendliest music of the night, for every table from grandparents to kids, still sounding like our party."
    }
   },
@@ -259,7 +259,7 @@
     "energy": "6 rising to 9, with two or three deliberate dips for slow dances.",
     "when": "20:00–23:30, Bravo and the courtyard. Family and a few kids are around early.",
     "texture": "Early: warm house and edits of the singalongs on this board. Late: Robert's world of electro, driving house and techno, in the spirit of NYC's Zero Chill, Public Records and Signal.",
-    "text": "20:00–21:00: accessible and warm. House grooves and edits of the pop favourites here, clean lyrics while the kids are up. 21:00: cake, a natural reset. 21:15–22:30: deeper electro and house, fewer vocals, more drive. 22:30–23:30: the underground party Robert wants, proper techno. Slow dances: two or three short, intimate windows of 1–3 songs from the Slow board (for example after the cake and one near the end), then build back up. His reference sets below show the late sound; each starts where he marked it."
+    "text": "20:00–21:00: accessible and warm. House grooves and edits of the pop favourites here, clean lyrics while the kids are up. 21:00: cake, a natural reset. 21:15–22:30: deeper electro and house, fewer vocals, more drive. 22:30–23:30: the underground party Robert wants, proper techno. Slow dances: we'd love two or three short, intimate windows of 1–3 songs from the Slow board (for example after the cake and one near the end), then build back up. Robert's reference sets below give a feel for the late sound; each starts where he marked it."
    },
    "references": [
     {
@@ -331,12 +331,12 @@
      "Indie slow-burn",
      "Soft synth"
     ],
-    "bpm": "Mostly under 100, with a few slow-burners that sit higher (approx., check in your library)",
+    "bpm": "Mostly under 100, with a few slow-burners that sit higher (approximate, worth checking in your library)",
     "texture": "Piano and acoustic guitar, big singable choruses, then cooler indie tones: Joy Division's drone, LCD Soundsystem's slow build, The xx's sparse guitar.",
     "energy": "2 to 4. A pause in the party, not the end of it.",
     "when": "Two or three short slow-dance windows inside the after party (for example after the cake and one near the end), and/or to close the night before the 23:30 shuttles.",
-    "text": "Two moods in one crate. The singalong ballads (Ed Sheeran, Lady Gaga, Joni Mitchell) are for arms-around-each-other moments; the indie side (Joy Division, LCD Soundsystem, The xx, Twin Shadow, Years & Years) is for a cooler, late-night comedown. Pick one lane per slow block rather than mixing them, and come back up out of the indie side, which bridges more easily.",
-    "line": "Intimate, romantic slow dances. A few short breaks in the party, one lane each."
+    "text": "Two moods in one crate. The singalong ballads (Ed Sheeran, Lady Gaga, Joni Mitchell) are for arms-around-each-other moments; the indie side (Joy Division, LCD Soundsystem, The xx, Twin Shadow, Years & Years) is for a cooler, late-night comedown. We think one lane per slow block works better than mixing them, and the indie side bridges back up more easily. Your call on the night.",
+    "line": "Intimate, romantic slow dances. A few short breaks in the party."
    }
   }
  ],
@@ -354,20 +354,20 @@
   "zh": "簡報",
   "en": "Read me first",
   "color": "#f1efe8",
-  "intro": "The brief: a few locked moments, lots of room for you. Read, listen, then let's talk.",
-  "crowd": "Mostly US guests flying in, plus Taiwan family and friends. All ages, a few kids. Many will recognise the originals behind the string quartet covers, and that recognition is part of the fun.",
+  "intro": "Thanks for taking this on. A few moments are set in stone, and the rest is yours to shape. Here's what we love, so we can dig into it together.",
+  "crowd": "Mostly US guests flying in, plus family and friends from Taiwan. All ages, including a few kids. Many will recognise the originals behind the string quartet covers, which is part of the fun.",
   "howto": [
    [
     "Fixed",
-    "00–06. Ceremony and entrance: exact tracks and cues. Cocktail lists: the songs to use. You sequence them, and sample or remix if inspired."
+    "00–06. Ceremony and entrance: exact tracks and cues. Cocktail lists: the songs we'd love to hear, sequenced, sampled or remixed however inspires you."
    ],
    [
     "Inspiration",
-    "07–09. Your set. The boards are a starting point, not a set list."
+    "07–09. Your set. The boards show our taste, not a set list."
    ],
    [
     "★ / ★★",
-    "Favourite / must-play (only a handful)."
+    "Favourite / must-play (just a handful)."
    ],
    [
     "M / R",
@@ -379,21 +379,21 @@
    ]
   ],
   "asks": [
-   "Build dinner and the after party your way: a family-friendly dinner that still feels like us, an accessible first hour in Bravo, deeper after the cake, techno to close, with two or three slow-dance moments.",
-   "Floor direction: Robert's electro, house and techno (think NYC's Zero Chill, Public Records, Signal), with Mark's melodic, Afro and soul hooks early on.",
-   "Local copies of everything. Nothing streamed on the night.",
-   "Keep history recording on and send us the export after. We'll share the set with guests.",
-   "Push back if something won't work on the floor."
+   "Shape dinner and the after party your way. Our rough picture: a family-friendly dinner that still feels like us, an accessible first hour in Bravo, deeper after the cake, techno to close, and two or three slow dances.",
+   "The floor: Robert loves electro, house and techno (NYC's Zero Chill, Public Records, Signal). Mark loves melodic, Afro and soul hooks, which could work well earlier on.",
+   "If you can, play from local copies rather than streaming, so nothing depends on the venue wifi.",
+   "We'd love to share the night's set with guests afterwards, so if you could keep history recording on and send us the export, that would be amazing.",
+   "You know the floor better than we do. If something won't work, tell us. We'd love your ideas."
   ],
   "talk": [
    "Ceremony playback in the courtyard: who runs it, and who gives the cue for the processional and for Kiss right after the kiss?",
    "Entrance around 18:15: six pairs walk in to Tonight, Tonight. How do you time the handover into dinner?",
-   "Dinner, 18:00–20:00: the most family-friendly stretch, kids at the tables. How do we keep it accessible but still on-vibe, and how loud?",
+   "Dinner, 18:00–20:00: the most family-friendly stretch, with kids at the tables. How would you keep it accessible but still on-vibe, and at what volume?",
    "Speeches 19:00–19:40 (to be confirmed): mics, and music under or between them?",
    "The move to Bravo, 19:50–20:15: what plays while people walk over, and when does the after party properly start?",
    "Cake at 21:00: a moment to mark, or keep the floor going?",
    "Shuttles board at 23:30: what's the last song, and how do we end the night?"
   ],
-  "balance": "The trick is the balance: set a real club vibe while remembering it's a wedding. Dinner is the most accessible part of the night, for family and the few kids there, while still sounding like our party. From Bravo it gets more underground as the night goes on, with a few intimate slow dances along the way."
+  "balance": "The fun part is the balance: a real club feel that still feels like a wedding. Dinner is the most accessible stretch, for family and the kids, while still sounding like us. From Bravo on it can get more underground as the night goes, with a few slow dances along the way."
  }
 }
