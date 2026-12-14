@@ -292,18 +292,19 @@
    "where": "Bravo + courtyard",
    "color": "#b45cff",
    "playlist": "up",
-   "direction": "House · electro · techno (Robert), with Mark's Jamie xx world, euphoric synth-pop and female pop icons early",
+   "direction": "Electro in the spirit of Zero Chill and Honcho (Robert), with familiar pop sampled in and Mark's Jamie xx world early",
    "vibe": {
     "tags": [
-     "House",
      "Electro",
+     "House",
      "Techno",
+     "Pop samples",
      "Slow-dance breaks"
     ],
-    "line": "Accessible early, more underground late. Stop for a few slow dances along the way.",
+    "line": "Electro in the spirit of Zero Chill and Honcho, with familiar pop sampled in. Accessible early, more underground late, with a few slow dances along the way.",
     "energy": "6 → 9 / 10, with slow-dance dips",
     "when": "20:00–23:30",
-    "texture": "House, electro, techno",
+    "texture": "Electro, house and techno, cut with samples of familiar pop",
     "arc": [
      [
       "20:00–21:00",
@@ -326,7 +327,7 @@
      "The tracks below are ideas to sample and mix from, not full plays",
      "2–3 slow-dance breaks, 1–3 songs each (Slow board)",
      "Early, Mark's world: Jamie xx and xx remixes (Four Tet, John Talabot), female pop icons (Robyn, Whitney, Madonna, Gaga, Charli xcx), synth-pop (La Roux, New Order), Utada × Yaeji",
-     "Late, Robert's world: his sets below; NYC's Zero Chill, Public Records, Signal"
+     "Late, Robert's world: Zero Chill and Honcho electro (his reference sets and sampling picks below), NYC's Public Records and Signal"
     ]
    },
    "references": [
@@ -383,7 +384,16 @@
    ],
    "listLabel": "Tracks to sample and mix from",
    "listNote": "Ideas to sample, edit and mix from, not songs to play in full.",
-   "csvRole": "Inspiration · sample and mix, not full plays"
+   "csvRole": "Inspiration · sample and mix, not full plays",
+   "extraPlaylists": [
+    {
+     "key": "upRobert",
+     "en": "Robert's sampling picks",
+     "zh": "取樣",
+     "label": "Robert's sampling picks",
+     "note": "Familiar pop to sample into electro, the way the Zero Chill and Honcho sets do. Ideas to cut up, not songs to play in full."
+    }
+   ]
   },
   {
    "id": "down",
