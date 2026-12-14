@@ -1,0 +1,885 @@
+{
+ "syncedAt": "2026-12-14T03:01:20Z",
+ "playlists": {
+  "welcome": {
+   "url": "https://music.apple.com/us/playlist/wedding-welcome-cocktails/pl.u-MDojTe6Nr21",
+   "name": "Wedding Welcome Cocktails by Mark on Apple Music",
+   "tracks": [
+    {
+     "id": "317258340",
+     "title": "Bodysnatchers",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Radiohead's In Rainbows",
+     "durationMs": 243293,
+     "url": "https://music.apple.com/us/album/bodysnatchers/317258286?i=317258340"
+    },
+    {
+     "id": "317258379",
+     "title": "Weird Fishes / Arpeggi",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Radiohead's In Rainbows",
+     "durationMs": 265973,
+     "url": "https://music.apple.com/us/album/weird-fishes-arpeggi/317258286?i=317258379"
+    },
+    {
+     "id": "317258488",
+     "title": "Reckoner",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Radiohead's In Rainbows",
+     "durationMs": 283947,
+     "url": "https://music.apple.com/us/album/reckoner/317258286?i=317258488"
+    },
+    {
+     "id": "317258490",
+     "title": "House of Cards",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Radiohead's In Rainbows",
+     "durationMs": 291560,
+     "url": "https://music.apple.com/us/album/house-of-cards/317258286?i=317258490"
+    },
+    {
+     "id": "317258328",
+     "title": "15 Step",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Radiohead's In Rainbows",
+     "durationMs": 226880,
+     "url": "https://music.apple.com/us/album/15-step/317258286?i=317258328"
+    },
+    {
+     "id": "1000072518",
+     "title": "My Iron Lung",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Radiohead: Enigmatic",
+     "durationMs": 257693,
+     "url": "https://music.apple.com/us/album/my-iron-lung/1000072514?i=1000072518"
+    },
+    {
+     "id": "1000072521",
+     "title": "The National Anthem",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Radiohead: Enigmatic",
+     "durationMs": 307000,
+     "url": "https://music.apple.com/us/album/the-national-anthem/1000072514?i=1000072521"
+    },
+    {
+     "id": "1000072526",
+     "title": "Palo Alto",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Radiohead: Enigmatic",
+     "durationMs": 209907,
+     "url": "https://music.apple.com/us/album/palo-alto/1000072514?i=1000072526"
+    },
+    {
+     "id": "982051369",
+     "title": "Airbag",
+     "artist": "Vitamin String Quartet",
+     "album": "Strung Out On OK Computer: VSQ Performs Radiohead",
+     "durationMs": 278027,
+     "url": "https://music.apple.com/us/album/airbag/982051368?i=982051369"
+    },
+    {
+     "id": "982051373",
+     "title": "Let Down",
+     "artist": "Vitamin String Quartet",
+     "album": "Strung Out On OK Computer: VSQ Performs Radiohead",
+     "durationMs": 260960,
+     "url": "https://music.apple.com/us/album/let-down/982051368?i=982051373"
+    },
+    {
+     "id": "982051378",
+     "title": "No Surprises",
+     "artist": "Vitamin String Quartet",
+     "album": "Strung Out On OK Computer: VSQ Performs Radiohead",
+     "durationMs": 237413,
+     "url": "https://music.apple.com/us/album/no-surprises/982051368?i=982051378"
+    },
+    {
+     "id": "1179100738",
+     "title": "Burn the Witch",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Radiohead's \"True Love Waits\" and \"Burn the Witch\" - Single",
+     "durationMs": 222789,
+     "url": "https://music.apple.com/us/album/burn-the-witch/1179100622?i=1179100738"
+    },
+    {
+     "id": "1179100737",
+     "title": "True Love Waits",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Radiohead's \"True Love Waits\" and \"Burn the Witch\" - Single",
+     "durationMs": 275510,
+     "url": "https://music.apple.com/us/album/true-love-waits/1179100622?i=1179100737"
+    },
+    {
+     "id": "988084013",
+     "title": "Everything In It's Right Place",
+     "artist": "Vitamin String Quartet",
+     "album": "Strung Out On Kid A: VSQ Performs Radiohead",
+     "durationMs": 241147,
+     "url": "https://music.apple.com/us/album/everything-in-its-right-place/988084012?i=988084013"
+    },
+    {
+     "id": "988084019",
+     "title": "In Limbo",
+     "artist": "Vitamin String Quartet",
+     "album": "Strung Out On Kid A: VSQ Performs Radiohead",
+     "durationMs": 212507,
+     "url": "https://music.apple.com/us/album/in-limbo/988084012?i=988084019"
+    },
+    {
+     "id": "988084018",
+     "title": "Optimistic",
+     "artist": "Vitamin String Quartet",
+     "album": "Strung Out On Kid A: VSQ Performs Radiohead",
+     "durationMs": 312640,
+     "url": "https://music.apple.com/us/album/optimistic/988084012?i=988084018"
+    },
+    {
+     "id": "988084015",
+     "title": "The National Anthem",
+     "artist": "Vitamin String Quartet",
+     "album": "Strung Out On Kid A: VSQ Performs Radiohead",
+     "durationMs": 346773,
+     "url": "https://music.apple.com/us/album/the-national-anthem/988084012?i=988084015"
+    },
+    {
+     "id": "988084020",
+     "title": "Idioteque",
+     "artist": "Vitamin String Quartet",
+     "album": "Strung Out On Kid A: VSQ Performs Radiohead",
+     "durationMs": 318160,
+     "url": "https://music.apple.com/us/album/idioteque/988084012?i=988084020"
+    }
+   ],
+   "error": null,
+   "readAt": "2026-12-14T03:01:20Z"
+  },
+  "ceremony": {
+   "url": "https://music.apple.com/us/playlist/wedding-ceremony-ideas/pl.u-MDeWFe6Nr21",
+   "name": "Wedding Ceremony Ideas by Mark on Apple Music",
+   "tracks": [
+    {
+     "id": "988084022",
+     "title": "Motion Picture Soundtrack",
+     "artist": "Vitamin String Quartet",
+     "album": "Strung Out On Kid A: VSQ Performs Radiohead",
+     "durationMs": 179653,
+     "url": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022"
+    },
+    {
+     "id": "628093501",
+     "title": "Hoppípolla",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Sigur Rós",
+     "durationMs": 251560,
+     "url": "https://music.apple.com/us/album/hopp%C3%ADpolla/628093491?i=628093501"
+    },
+    {
+     "id": "635113785",
+     "title": "The Luckiest",
+     "artist": "Vitamin String Quartet",
+     "album": "The Modern Wedding Collection, Vol. 2",
+     "durationMs": 290653,
+     "url": "https://music.apple.com/us/album/the-luckiest/635113396?i=635113785"
+    },
+    {
+     "id": "381515553",
+     "title": "Cello Suite No. 1 in G Major, BWV 1007: I. Prélude",
+     "artist": "Yo-Yo Ma",
+     "album": "Bach: Cello Suites Nos. 1-6, BWV 1007-1012 (2009 Remaster)",
+     "durationMs": 151480,
+     "url": "https://music.apple.com/us/album/cello-suite-no-1-in-g-major-bwv-1007-i-pr%C3%A9lude/381515547?i=381515553"
+    },
+    {
+     "id": "1434005924",
+     "title": "Sparkle - Movie Ver.",
+     "artist": "RADWIMPS",
+     "album": "Your Name.",
+     "durationMs": 537653,
+     "url": "https://music.apple.com/us/album/sparkle-movie-ver/1434005560?i=1434005924"
+    },
+    {
+     "id": "1368090483",
+     "title": "On The Nature Of Daylight",
+     "artist": "Max Richter, Louisa Fuller, Natalia Bonner, John Metcalfe, Philip Sheppard & Chris Worsey",
+     "album": "The Blue Notebooks (15 Years)",
+     "durationMs": 371747,
+     "url": "https://music.apple.com/us/album/on-the-nature-of-daylight/1368089903?i=1368090483"
+    },
+    {
+     "id": "1434371887",
+     "title": "Shallow",
+     "artist": "Lady Gaga & Bradley Cooper",
+     "album": "A Star Is Born Soundtrack",
+     "durationMs": 215737,
+     "url": "https://music.apple.com/us/album/shallow/1434371867?i=1434371887"
+    },
+    {
+     "id": "1523038169",
+     "title": "Sparkle (English Version)",
+     "artist": "RADWIMPS",
+     "album": "Your Name. (Deluxe Edition / Original Motion Picture Soundtrack)",
+     "durationMs": 411493,
+     "url": "https://music.apple.com/us/album/sparkle-english-version/1523037769?i=1523038169"
+    },
+    {
+     "id": "1454323096",
+     "title": "Prelude: The Atlas March",
+     "artist": "Tom Tykwer, Johnny Klimek & Reinhold Heil",
+     "album": "Cloud Atlas (Original Motion Picture Soundtrack)",
+     "durationMs": 74993,
+     "url": "https://music.apple.com/us/album/prelude-the-atlas-march/1454323095?i=1454323096"
+    },
+    {
+     "id": "1678809982",
+     "title": "Nothing Compares 2 U",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Prince",
+     "durationMs": 263120,
+     "url": "https://music.apple.com/us/album/nothing-compares-2-u/1678809640?i=1678809982"
+    },
+    {
+     "id": "628093502",
+     "title": "Starálfur",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Sigur Rós",
+     "durationMs": 183880,
+     "url": "https://music.apple.com/us/album/star%C3%A1lfur/628093491?i=628093502"
+    },
+    {
+     "id": "1678809641",
+     "title": "Kiss",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Prince",
+     "durationMs": 221467,
+     "url": "https://music.apple.com/us/album/kiss/1678809640?i=1678809641"
+    }
+   ],
+   "error": null,
+   "readAt": "2026-12-14T03:01:20Z"
+  },
+  "cocktails": {
+   "url": "https://music.apple.com/us/playlist/wedding-cocktails-post-ceremony/pl.u-06lWCJK4b2k",
+   "name": "Wedding Cocktails Post-Ceremony by Mark on Apple Music",
+   "tracks": [
+    {
+     "id": "1678809642",
+     "title": "I Wanna Be Your Lover",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Prince",
+     "durationMs": 177493,
+     "url": "https://music.apple.com/us/album/i-wanna-be-your-lover/1678809640?i=1678809642"
+    },
+    {
+     "id": "1678809645",
+     "title": "Raspberry Beret",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Prince",
+     "durationMs": 213547,
+     "url": "https://music.apple.com/us/album/raspberry-beret/1678809640?i=1678809645"
+    },
+    {
+     "id": "1678809978",
+     "title": "When Doves Cry",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Prince",
+     "durationMs": 204787,
+     "url": "https://music.apple.com/us/album/when-doves-cry/1678809640?i=1678809978"
+    },
+    {
+     "id": "1678809980",
+     "title": "Little Red Corvette",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Prince",
+     "durationMs": 190453,
+     "url": "https://music.apple.com/us/album/little-red-corvette/1678809640?i=1678809980"
+    },
+    {
+     "id": "1678809982",
+     "title": "Nothing Compares 2 U",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Prince",
+     "durationMs": 263120,
+     "url": "https://music.apple.com/us/album/nothing-compares-2-u/1678809640?i=1678809982"
+    },
+    {
+     "id": "1678809983",
+     "title": "I Would Die 4 U",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Prince",
+     "durationMs": 163080,
+     "url": "https://music.apple.com/us/album/i-would-die-4-u/1678809640?i=1678809983"
+    },
+    {
+     "id": "1678809984",
+     "title": "Purple Rain",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Prince",
+     "durationMs": 246533,
+     "url": "https://music.apple.com/us/album/purple-rain/1678809640?i=1678809984"
+    },
+    {
+     "id": "652354032",
+     "title": "Regret",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs New Order",
+     "durationMs": 251440,
+     "url": "https://music.apple.com/us/album/regret/652353203?i=652354032"
+    },
+    {
+     "id": "1848199646",
+     "title": "Golden",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs KPOP Demon Hunters",
+     "durationMs": 177053,
+     "url": "https://music.apple.com/us/album/golden/1848199645?i=1848199646"
+    },
+    {
+     "id": "492104680",
+     "title": "Holocene",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Bon Iver",
+     "durationMs": 333573,
+     "url": "https://music.apple.com/us/album/holocene/492104679?i=492104680"
+    },
+    {
+     "id": "448485449",
+     "title": "The Edge of Glory",
+     "artist": "Vitamin String Quartet",
+     "album": "Vitamin String Quartet Performs Lady Gaga's Born This Way",
+     "durationMs": 284533,
+     "url": "https://music.apple.com/us/album/the-edge-of-glory/448485135?i=448485449"
+    },
+    {
+     "id": "344710796",
+     "title": "Man In the Mirror",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs the Hits of Michael Jackson",
+     "durationMs": 222808,
+     "url": "https://music.apple.com/us/album/man-in-the-mirror/344710760?i=344710796"
+    },
+    {
+     "id": "265912331",
+     "title": "Pictures of You",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs The Cure",
+     "durationMs": 248093,
+     "url": "https://music.apple.com/us/album/pictures-of-you/265912181?i=265912331"
+    },
+    {
+     "id": "1013482059",
+     "title": "Like a Prayer",
+     "artist": "Vitamin String Quartet",
+     "album": "VSQ Performs Madonna",
+     "durationMs": 313813,
+     "url": "https://music.apple.com/us/album/like-a-prayer/1013481481?i=1013482059"
+    }
+   ],
+   "error": null,
+   "readAt": "2026-12-14T03:01:20Z"
+  },
+  "dinner": {
+   "url": "https://music.apple.com/us/playlist/wedding-reception-dinner/pl.u-EdMdCv4Vx9k",
+   "name": "Wedding Reception Dinner by Mark on Apple Music",
+   "tracks": [
+    {
+     "id": "1455510947",
+     "title": "Tonight, Tonight (Strings Alone Mix)",
+     "artist": "The Smashing Pumpkins",
+     "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)",
+     "durationMs": 161040,
+     "url": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947"
+    },
+    {
+     "id": "1355665309",
+     "title": "Brace (feat. Rainsford)",
+     "artist": "Twin Shadow",
+     "album": "Caer",
+     "durationMs": 206561,
+     "url": "https://music.apple.com/us/album/brace-feat-rainsford/1355665302?i=1355665309"
+    },
+    {
+     "id": "1840006522",
+     "title": "Dominoes",
+     "artist": "Twin Shadow",
+     "album": "Cadet",
+     "durationMs": 213543,
+     "url": "https://music.apple.com/us/album/dominoes/1840006270?i=1840006522"
+    },
+    {
+     "id": "1840006678",
+     "title": "Awkward Backward",
+     "artist": "Twin Shadow",
+     "album": "Cadet",
+     "durationMs": 267755,
+     "url": "https://music.apple.com/us/album/awkward-backward/1840006270?i=1840006678"
+    },
+    {
+     "id": "1440842652",
+     "title": "Eyes Shut",
+     "artist": "Years & Years",
+     "album": "Communion (Deluxe)",
+     "durationMs": 198227,
+     "url": "https://music.apple.com/us/album/eyes-shut/1440842080?i=1440842652"
+    }
+   ],
+   "error": null,
+   "readAt": "2026-12-14T03:01:20Z"
+  },
+  "up": {
+   "url": "https://music.apple.com/us/playlist/wedding-after-party-tracks-to-sample/pl.u-Edv4Tv4Vx9k",
+   "name": "Wedding After Party - Tracks to Sample by Mark on Apple Music",
+   "tracks": [
+    {
+     "id": "1839131869",
+     "title": "Mine or Yours (Yaeji Remix)",
+     "artist": "Hikaru Utada & Yaeji",
+     "album": "Mine or Yours (Yaeji Remix) - Single",
+     "durationMs": 255583,
+     "url": "https://music.apple.com/us/album/mine-or-yours-yaeji-remix/1839131867?i=1839131869"
+    },
+    {
+     "id": "1604335165",
+     "title": "One Last Kiss",
+     "artist": "Hikaru Utada",
+     "album": "BAD MODE",
+     "durationMs": 249904,
+     "url": "https://music.apple.com/us/album/one-last-kiss/1604335159?i=1604335165"
+    },
+    {
+     "id": "912323300",
+     "title": "Landslide",
+     "artist": "Fleetwood Mac",
+     "album": "Fleetwood Mac",
+     "durationMs": 198823,
+     "url": "https://music.apple.com/us/album/landslide/912323292?i=912323300"
+    },
+    {
+     "id": "324199732",
+     "title": "Us",
+     "artist": "Regina Spektor",
+     "album": "(500) Days of Summer (Music from the Motion Picture) [Bonus Track Version]",
+     "durationMs": 288773,
+     "url": "https://music.apple.com/us/album/us/324199526?i=324199732"
+    },
+    {
+     "id": "1835574377",
+     "title": "Dotsanddashes",
+     "artist": "Bearcubs",
+     "album": "Breathin'",
+     "durationMs": 213103,
+     "url": "https://music.apple.com/us/album/dotsanddashes/1835574371?i=1835574377"
+    },
+    {
+     "id": "1442949238",
+     "title": "Dancing On My Own",
+     "artist": "Robyn",
+     "album": "Body Talk, Pt. 1",
+     "durationMs": 285973,
+     "url": "https://music.apple.com/us/album/dancing-on-my-own/1442949015?i=1442949238"
+    },
+    {
+     "id": "329064741",
+     "title": "Cherish",
+     "artist": "Madonna",
+     "album": "Celebration (Deluxe Video Edition)",
+     "durationMs": 229600,
+     "url": "https://music.apple.com/us/album/cherish/329064696?i=329064741"
+    },
+    {
+     "id": "1234315159",
+     "title": "Want You Back",
+     "artist": "HAIM",
+     "album": "Something To Tell You",
+     "durationMs": 232120,
+     "url": "https://music.apple.com/us/album/want-you-back/1234314555?i=1234315159"
+    },
+    {
+     "id": "1500952424",
+     "title": "Rain On Me",
+     "artist": "Lady Gaga & Ariana Grande",
+     "album": "Chromatica",
+     "durationMs": 182203,
+     "url": "https://music.apple.com/us/album/rain-on-me/1500951604?i=1500952424"
+    },
+    {
+     "id": "1798245647",
+     "title": "Different",
+     "artist": "Barry Can't Swim",
+     "album": "Loner",
+     "durationMs": 206694,
+     "url": "https://music.apple.com/us/album/different/1798245645?i=1798245647"
+    },
+    {
+     "id": "1491377532",
+     "title": "Remember When",
+     "artist": "Blue Hawaii",
+     "album": "Remember When - Single",
+     "durationMs": 198850,
+     "url": "https://music.apple.com/us/album/remember-when/1491377313?i=1491377532"
+    },
+    {
+     "id": "1332012475",
+     "title": "Tilted",
+     "artist": "Christine and the Queens",
+     "album": "Christine and the Queens",
+     "durationMs": 233247,
+     "url": "https://music.apple.com/us/album/tilted/1332012044?i=1332012475"
+    },
+    {
+     "id": "1776903154",
+     "title": "Here With Me (feat. CHVRCHES)",
+     "artist": "Marshmello",
+     "album": "Here With Me (feat. CHVRCHES) - Single",
+     "durationMs": 156313,
+     "url": "https://music.apple.com/us/album/here-with-me-feat-chvrches/1776903150?i=1776903154"
+    },
+    {
+     "id": "1771718488",
+     "title": "Bury It (feat. Hayley Williams)",
+     "artist": "CHVRCHES",
+     "album": "Every Open Eye (Extended Edition)",
+     "durationMs": 188214,
+     "url": "https://music.apple.com/us/album/bury-it-feat-hayley-williams/1771718231?i=1771718488"
+    },
+    {
+     "id": "1771718236",
+     "title": "Clearest Blue",
+     "artist": "CHVRCHES",
+     "album": "Every Open Eye (Extended Edition)",
+     "durationMs": 233770,
+     "url": "https://music.apple.com/us/album/clearest-blue/1771718231?i=1771718236"
+    },
+    {
+     "id": "1193701328",
+     "title": "Castle on the Hill",
+     "artist": "Ed Sheeran",
+     "album": "÷ (Deluxe)",
+     "durationMs": 261154,
+     "url": "https://music.apple.com/us/album/castle-on-the-hill/1193701079?i=1193701328"
+    },
+    {
+     "id": "80814985",
+     "title": "Human Nature",
+     "artist": "Madonna",
+     "album": "Bedtime Stories",
+     "durationMs": 293933,
+     "url": "https://music.apple.com/us/album/human-nature/80814997?i=80814985"
+    },
+    {
+     "id": "821408859",
+     "title": "I Love It (feat. Charli XCX)",
+     "artist": "Icona Pop",
+     "album": "This Is... Icona Pop",
+     "durationMs": 157153,
+     "url": "https://music.apple.com/us/album/i-love-it-feat-charli-xcx/821408753?i=821408859"
+    },
+    {
+     "id": "1428767651",
+     "title": "Michi",
+     "artist": "Hikaru Utada",
+     "album": "Fantôme",
+     "durationMs": 216019,
+     "url": "https://music.apple.com/us/album/michi/1428766398?i=1428767651"
+    },
+    {
+     "id": "1525506990",
+     "title": "Loud Places (feat. Romy)",
+     "artist": "Jamie xx",
+     "album": "In Colour",
+     "durationMs": 283173,
+     "url": "https://music.apple.com/us/album/loud-places-feat-romy/1525506447?i=1525506990"
+    },
+    {
+     "id": "1746751572",
+     "title": "Life",
+     "artist": "Jamie xx & Robyn",
+     "album": "In Waves",
+     "durationMs": 202649,
+     "url": "https://music.apple.com/us/album/life/1746750796?i=1746751572"
+    },
+    {
+     "id": "1504978883",
+     "title": "Idontknow",
+     "artist": "Jamie xx",
+     "album": "Idontknow - Single",
+     "durationMs": 321503,
+     "url": "https://music.apple.com/us/album/idontknow/1504978878?i=1504978883"
+    },
+    {
+     "id": "1525506452",
+     "title": "Gosh",
+     "artist": "Jamie xx",
+     "album": "In Colour",
+     "durationMs": 290973,
+     "url": "https://music.apple.com/us/album/gosh/1525506447?i=1525506452"
+    },
+    {
+     "id": "1746751182",
+     "title": "Baddy On the Floor (feat. Honey Dijon)",
+     "artist": "Jamie xx",
+     "album": "In Waves",
+     "durationMs": 222316,
+     "url": "https://music.apple.com/us/album/baddy-on-the-floor-feat-honey-dijon/1746750796?i=1746751182"
+    },
+    {
+     "id": "1746751176",
+     "title": "Waited All Night",
+     "artist": "Jamie xx, Romy & Oliver Sim",
+     "album": "In Waves",
+     "durationMs": 208334,
+     "url": "https://music.apple.com/us/album/waited-all-night/1746750796?i=1746751176"
+    },
+    {
+     "id": "1822950984",
+     "title": "Dream Night",
+     "artist": "Jamie xx",
+     "album": "Dream Night - Single",
+     "durationMs": 267693,
+     "url": "https://music.apple.com/us/album/dream-night/1822950983?i=1822950984"
+    },
+    {
+     "id": "1641743700",
+     "title": "KILL DEM",
+     "artist": "Jamie xx",
+     "album": "KILL DEM - Single",
+     "durationMs": 223537,
+     "url": "https://music.apple.com/us/album/kill-dem/1641743699?i=1641743700"
+    },
+    {
+     "id": "1782188955",
+     "title": "LET'S DO IT AGAIN",
+     "artist": "Jamie xx",
+     "album": "In Waves (Deluxe)",
+     "durationMs": 439442,
+     "url": "https://music.apple.com/us/album/lets-do-it-again/1782188661?i=1782188955"
+    },
+    {
+     "id": "439807774",
+     "title": "Ceremony",
+     "artist": "New Order",
+     "album": "Total (Deluxe Version)",
+     "durationMs": 277813,
+     "url": "https://music.apple.com/us/album/ceremony/439807768?i=439807774"
+    },
+    {
+     "id": "1320854333",
+     "title": "Porsche (feat. MØ)",
+     "artist": "Charli xcx",
+     "album": "Pop 2",
+     "durationMs": 206787,
+     "url": "https://music.apple.com/us/album/porsche-feat-m%C3%B8/1320853683?i=1320854333"
+    },
+    {
+     "id": "1513224633",
+     "title": "Higher Love",
+     "artist": "Kygo & Whitney Houston",
+     "album": "Golden Hour",
+     "durationMs": 228267,
+     "url": "https://music.apple.com/us/album/higher-love/1513224620?i=1513224633"
+    },
+    {
+     "id": "1356572435",
+     "title": "Remind Me to Forget",
+     "artist": "Kygo & Miguel",
+     "album": "Remind Me to Forget - Single",
+     "durationMs": 217287,
+     "url": "https://music.apple.com/us/album/remind-me-to-forget/1356572424?i=1356572435"
+    },
+    {
+     "id": "6762474489",
+     "title": "Cabin Fever",
+     "artist": "La Roux",
+     "album": "Old Flames",
+     "durationMs": 209855,
+     "url": "https://music.apple.com/us/album/cabin-fever/1894292696?i=6762474489"
+    },
+    {
+     "id": "840431935",
+     "title": "I Wanna Dance with Somebody (Who Loves Me)",
+     "artist": "Whitney Houston",
+     "album": "Whitney",
+     "durationMs": 292875,
+     "url": "https://music.apple.com/us/album/i-wanna-dance-with-somebody-who-loves-me/840431884?i=840431935"
+    },
+    {
+     "id": "1632088495",
+     "title": "I Wanna Dance with Somebody (Who Loves Me) [David Solomon Remix]",
+     "artist": "Whitney Houston & David Solomon",
+     "album": "I Wanna Dance with Somebody (Who Loves Me) [David Solomon Remix] - Single",
+     "durationMs": 201712,
+     "url": "https://music.apple.com/us/album/i-wanna-dance-with-somebody-who-loves-me-david-solomon-remix/1632088490?i=1632088495"
+    },
+    {
+     "id": "281242430",
+     "title": "South Side",
+     "artist": "Moby",
+     "album": "Play & Play: B Sides",
+     "durationMs": 229733,
+     "url": "https://music.apple.com/us/album/south-side/281242279?i=281242430"
+    },
+    {
+     "id": "1701059536",
+     "title": "Taking Me Higher",
+     "artist": "ILLENIUM",
+     "album": "Awake",
+     "durationMs": 164888,
+     "url": "https://music.apple.com/us/album/taking-me-higher/1701059375?i=1701059536"
+    },
+    {
+     "id": "1330551547",
+     "title": "Tilted",
+     "artist": "Christine and the Queens",
+     "album": "Chaleur Humaine (Deluxe Edition)",
+     "durationMs": 233247,
+     "url": "https://music.apple.com/us/album/tilted/1330551542?i=1330551547"
+    },
+    {
+     "id": "1840006522",
+     "title": "Dominoes",
+     "artist": "Twin Shadow",
+     "album": "Cadet",
+     "durationMs": 213543,
+     "url": "https://music.apple.com/us/album/dominoes/1840006270?i=1840006522"
+    },
+    {
+     "id": "957091362",
+     "title": "When the Lights Turn Out",
+     "artist": "Twin Shadow",
+     "album": "Eclipse",
+     "durationMs": 210373,
+     "url": "https://music.apple.com/us/album/when-the-lights-turn-out/957091359?i=957091362"
+    },
+    {
+     "id": "1874630299",
+     "title": "Lost You (feat. Twin Shadow & D'Angelo Lacy)",
+     "artist": "Zeds Dead",
+     "album": "Somewhere Else",
+     "durationMs": 218312,
+     "url": "https://music.apple.com/us/album/lost-you-feat-twin-shadow-dangelo-lacy/1874629962?i=1874630299"
+    },
+    {
+     "id": "1851230272",
+     "title": "VCR (Four Tet Remix)",
+     "artist": "The xx",
+     "album": "VCR EP",
+     "durationMs": 520920,
+     "url": "https://music.apple.com/us/album/vcr-four-tet-remix/1851230269?i=1851230272"
+    },
+    {
+     "id": "1851230278",
+     "title": "Shelter (John Talabot Feel It Too Remix)",
+     "artist": "The xx",
+     "album": "VCR EP",
+     "durationMs": 409840,
+     "url": "https://music.apple.com/us/album/shelter-john-talabot-feel-it-too-remix/1851230269?i=1851230278"
+    },
+    {
+     "id": "1851305194",
+     "title": "On Hold (Jamie xx Remix)",
+     "artist": "The xx",
+     "album": "I See You (Remixes) - Single",
+     "durationMs": 371533,
+     "url": "https://music.apple.com/us/album/on-hold-jamie-xx-remix/1851305193?i=1851305194"
+    }
+   ],
+   "error": null,
+   "readAt": "2026-12-14T03:01:20Z"
+  },
+  "down": {
+   "url": "https://music.apple.com/us/playlist/wedding-after-party-slow-tracks/pl.u-XkYrTB5XqoM",
+   "name": "Wedding After Party - Slow Tracks by Mark on Apple Music",
+   "tracks": [
+    {
+     "id": "1747957555",
+     "title": "Thinking out Loud",
+     "artist": "Ed Sheeran",
+     "album": "x (10th Anniversary Edition)",
+     "durationMs": 281560,
+     "url": "https://music.apple.com/us/album/thinking-out-loud/1747957359?i=1747957555"
+    },
+    {
+     "id": "74769301",
+     "title": "Both Sides, Now",
+     "artist": "Joni Mitchell",
+     "album": "Clouds",
+     "durationMs": 273573,
+     "url": "https://music.apple.com/us/album/both-sides-now/74769392?i=74769301"
+    },
+    {
+     "id": "1434372043",
+     "title": "Always Remember Us This Way",
+     "artist": "Lady Gaga",
+     "album": "A Star Is Born Soundtrack",
+     "durationMs": 210198,
+     "url": "https://music.apple.com/us/album/always-remember-us-this-way/1434371867?i=1434372043"
+    },
+    {
+     "id": "1434371887",
+     "title": "Shallow",
+     "artist": "Lady Gaga & Bradley Cooper",
+     "album": "A Star Is Born Soundtrack",
+     "durationMs": 215737,
+     "url": "https://music.apple.com/us/album/shallow/1434371867?i=1434371887"
+    },
+    {
+     "id": "1193701400",
+     "title": "Perfect",
+     "artist": "Ed Sheeran",
+     "album": "÷ (Deluxe)",
+     "durationMs": 263400,
+     "url": "https://music.apple.com/us/album/perfect/1193701079?i=1193701400"
+    },
+    {
+     "id": "439807773",
+     "title": "Atmosphere",
+     "artist": "Joy Division",
+     "album": "Total (Deluxe Version)",
+     "durationMs": 251867,
+     "url": "https://music.apple.com/us/album/atmosphere/439807768?i=439807773"
+    },
+    {
+     "id": "1825994649",
+     "title": "DAISIES",
+     "artist": "Justin Bieber",
+     "album": "SWAG",
+     "durationMs": 176453,
+     "url": "https://music.apple.com/us/album/daisies/1825994646?i=1825994649"
+    },
+    {
+     "id": "1258823631",
+     "title": "oh baby",
+     "artist": "LCD Soundsystem",
+     "album": "american dream",
+     "durationMs": 349453,
+     "url": "https://music.apple.com/us/album/oh-baby/1258822744?i=1258823631"
+    },
+    {
+     "id": "1783029155",
+     "title": "Totally Blue",
+     "artist": "Twin Shadow",
+     "album": "Georgie",
+     "durationMs": 183780,
+     "url": "https://music.apple.com/us/album/totally-blue/1783029153?i=1783029155"
+    },
+    {
+     "id": "1440842652",
+     "title": "Eyes Shut",
+     "artist": "Years & Years",
+     "album": "Communion (Deluxe)",
+     "durationMs": 198227,
+     "url": "https://music.apple.com/us/album/eyes-shut/1440842080?i=1440842652"
+    },
+    {
+     "id": "1247685004",
+     "title": "I Dare You",
+     "artist": "The xx",
+     "album": "I See You (Deluxe)",
+     "durationMs": 233280,
+     "url": "https://music.apple.com/us/album/i-dare-you/1247684994?i=1247685004"
+    }
+   ],
+   "error": null,
+   "readAt": "2026-12-14T03:01:20Z"
+  }
+ }
+}
