@@ -1,0 +1,4 @@
+{
+ "_about": "Per-track extras keyed by Apple Music song id. stars: 1 = Favourite, 2 = Must-play (keep must-plays to about 3). cue: a short 'listen for' chip. note: anything the DJ should know. Mark asks for changes in Claude; they are not edited on the page. from: 'mark' or 'robert' overrides who picked a track (default: the playlist's owner).",
+ "tracks": {}
+}

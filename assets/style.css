@@ -1,0 +1,306 @@
+/* Outro · club-poster redesign.
+   Ma: black space between posters. Kanso: one motif per poster, nothing else.
+   Fukinsei: titles sit off-centre, corners carry the small print.
+   Rènao: one loud saturated field per section. Zhāopái: vertical bilingual signs. */
+:root {
+  --bg: #0b0b0c;
+  --ink: #f1efe8;
+  --dim: #8f8c85;
+  --line: #232325;
+  --c: #f1efe8;
+  --title: "Archivo", "Noto Sans TC", sans-serif;   /* set with font-stretch 125% + heavy weight */
+  --body: "JetBrains Mono", "Noto Sans TC", ui-monospace, monospace;
+  --serif: "Times New Roman", Times, "Noto Serif TC", serif; /* poster small print */
+  --zh: "Noto Sans TC", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 58px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 14px/1.6 var(--body); }
+/* Every title face: Archivo Expanded Black */
+h1, h2, h3, .lineup a, .dl, .chips a, .tag, .len, .cue, .status, .tags span, .pl, .pno { font-stretch: 125%; font-weight: 900; }
+a { color: inherit; }
+small { color: var(--dim); }
+
+/* Shared poster furniture */
+.corner { position: absolute; z-index: 2; font: 400 13px/1.15 var(--serif); letter-spacing: .01em; max-width: 46%; }
+.poster .corner.tr { right: 66px; max-width: 34%; } /* keep clear of the vertical sign */
+.corner.tl { top: 14px; left: 14px; }
+.corner.tr { top: 14px; right: 14px; text-align: right; }
+.corner.bl { bottom: 14px; left: 14px; }
+.corner.br { bottom: 14px; right: 14px; text-align: right; }
+
+/* ---------- HERO: lineup poster ---------- */
+.hero {
+  position: relative; overflow: hidden; min-height: 100svh; padding: 76px 18px 96px; color: #0b0b0c;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+  background:
+    linear-gradient(180deg, #2a7bff 0%, #8fd3ff 34%, #ffd6f0 50%, #ff3d2e 58%, #ff9a3c 64%, #3aa7ff 100%);
+}
+.hero-sign {
+  position: absolute; z-index: 2; right: 14px; top: 64px; writing-mode: vertical-rl;
+  font: 900 15px/1 var(--zh); letter-spacing: .4em; color: var(--ink); background: #0b0b0c; padding: 12px 7px;
+}
+.hero h1 {
+  position: relative; z-index: 1; margin: 0 0 22px; font: 900 clamp(48px, 15vw, 170px)/.86 var(--title);
+  text-transform: uppercase; letter-spacing: -.02em; padding: 10px 40px;
+}
+.lineup { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 2px; margin: 0 0 26px; }
+.lineup a {
+  text-decoration: none; font: 900 clamp(17px, 4.8vw, 30px)/1.05 var(--title); text-transform: uppercase;
+  letter-spacing: -.01em;
+}
+.lineup a small { display: block; font: 400 11px/1 var(--serif); color: rgba(11,11,12,.7); letter-spacing: .02em; margin: 8px 0 2px; text-transform: none; }
+.lineup a:hover, .lineup a:focus-visible { color: var(--ink); text-shadow: 0 0 0 #000; }
+.hero-dl { position: relative; z-index: 1; display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.dl {
+  font: 900 15px/1 var(--title); letter-spacing: .02em; text-transform: uppercase; text-decoration: none;
+  background: #0b0b0c; color: var(--ink); padding: 12px 16px;
+}
+.dl.alt { background: transparent; color: #0b0b0c; box-shadow: inset 0 0 0 2px #0b0b0c; }
+
+/* ---------- Sticky chips ---------- */
+.chips {
+  position: sticky; top: 0; z-index: 10; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  padding: 9px 12px; background: rgba(11, 11, 12, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+.chips::-webkit-scrollbar { display: none; }
+.chips a {
+  flex: none; text-decoration: none; font: 900 12px/1 var(--title); letter-spacing: .02em; text-transform: uppercase;
+  padding: 9px 11px; color: var(--dim); white-space: nowrap; border-bottom: 3px solid transparent;
+}
+.chips a span { color: var(--c); margin-right: 4px; }
+.chips a.on { color: #0b0b0c; background: var(--c); }
+.chips a.on span { color: #0b0b0c; }
+
+/* ---------- Section posters ---------- */
+main { max-width: none; }
+.loading { padding: 80px 22px; color: var(--dim); }
+.sec { padding: 22px 0 64px; }
+.poster {
+  position: relative; overflow: hidden; color: #0b0b0c; margin: 0 12px 30px;
+  aspect-ratio: 4 / 5; max-height: 82svh; min-height: 380px;
+  display: flex; flex-direction: column; justify-content: flex-end; padding: 0 18px 72px;
+}
+.poster h2 {
+  position: relative; z-index: 1; margin: 0; max-width: 100%; overflow-wrap: anywhere;
+  font: 900 clamp(34px, 10.5vw, 120px)/.88 var(--title); text-transform: uppercase; letter-spacing: -.02em;
+}
+.pno { display: block; font-size: .36em; letter-spacing: .04em; margin-bottom: .18em; }
+.vsign {
+  position: absolute; z-index: 2; right: 14px; top: 56px; writing-mode: vertical-rl;
+  font: 900 22px/1 var(--zh); letter-spacing: .3em; padding: 12px 8px; background: #0b0b0c; color: var(--c);
+}
+.motif { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+
+/* 00 Welcome: a horizon of sky gradient */
+.p-welcome { background: linear-gradient(180deg, #0fd6c2 0%, #9ff4e6 38%, #f6fff9 52%, #ff5a3c 57%, #0fb7c9 64%, #087f8c 100%); }
+/* 01–04 Ceremony: dusk at the Mirror Pool. The calm poster: light type, soft
+   light, lots of air (Ma). A low sun meets still water and leaves a reflection. */
+.p-ceremony {
+  color: #fffaf3;
+  background: linear-gradient(180deg, #f3dccd 0%, #f2c6b4 26%, #e9aeb8 46%, #cdb3df 53%, #b3c2ea 70%, #94afe0 100%);
+}
+.p-ceremony .sun {
+  position: absolute; left: 50%; top: 52%; width: 38%; aspect-ratio: 1; transform: translate(-50%, -50%);
+  border-radius: 50%; background: radial-gradient(circle, #fffaf0 0%, #ffe6c4 60%, #ffd2a6 100%);
+  box-shadow: 0 0 60px 24px rgba(255, 226, 190, .55);
+  -webkit-mask: linear-gradient(180deg, #000 49%, transparent 51%); mask: linear-gradient(180deg, #000 49%, transparent 51%);
+}
+.p-ceremony .water {
+  position: absolute; left: 0; right: 0; top: 52%; bottom: 0;
+  background:
+    linear-gradient(180deg, rgba(255,240,224,.5), transparent 8%),
+    repeating-linear-gradient(180deg, rgba(255,240,222,.6) 0 1.5px, transparent 1.5px 12px);
+  -webkit-mask: radial-gradient(40% 70% at 50% 0%, #000 0%, transparent 100%); mask: radial-gradient(40% 70% at 50% 0%, #000 0%, transparent 100%);
+}
+.p-ceremony h2 { font-weight: 400; font-size: clamp(34px, 10vw, 96px); letter-spacing: .02em; }
+.p-ceremony .pno { font-weight: 400; opacity: .85; }
+.p-ceremony .corner { color: #5d4f73; }
+.p-ceremony .vsign { background: rgba(255, 250, 243, .7); color: #7a5c86; font-weight: 500; }
+/* 05 Cocktails: Taiwan's iron window grilles (鐵窗花) as an abstract lattice, a few cells lit like a night street (Rènao). */
+.p-cocktails { background: linear-gradient(165deg, #ff5fa2 0%, #ff8fc3 45%, #ffb36b 85%, #ffd23c 100%); }
+.p-cocktails .grille { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* 06 Entrance: one diagonal black signage band */
+.p-entrance { background: linear-gradient(200deg, #ffd23c 0%, #ffb000 55%, #ff7a00 100%); }
+.p-entrance .diag {
+  position: absolute; left: -30%; top: 20%; width: 160%; transform: rotate(-24deg); white-space: nowrap; overflow: hidden;
+  background: #0b0b0c; color: #ffb000; font: 900 38px/1 var(--title); padding: 8px 0; letter-spacing: -.01em;
+}
+/* 07 Dinner: warm sunset field */
+/* 06 Dinner: a Japanese-era Taiwanese brick factory at dusk: red-brick gable, glowing arched windows, kiln chimney. */
+.p-dinner { background: linear-gradient(180deg, #ffb35c 0%, #ff8a4a 30%, #e9603e 55%, #6e1d1a 100%); }
+.p-dinner .bricks { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* 07 After party: club dark, violet laser fan rising from below the floor. */
+.p-up { background: radial-gradient(120% 60% at 50% 110%, #5a1fd1 0%, #22093f 45%, #07050d 75%); color: #f1efe8; }
+.p-up .lasers { position: absolute; inset: 0;
+  background: repeating-conic-gradient(from 270deg at 50% 118%, transparent 0deg 5deg, rgba(196,120,255,.9) 5deg 5.5deg);
+  -webkit-mask: linear-gradient(to top, #000 0%, rgba(0,0,0,.65) 45%, transparent 92%); mask: linear-gradient(to top, #000 0%, rgba(0,0,0,.65) 45%, transparent 92%); }
+.p-up .vsign { background: #b45cff; color: #07050d; }
+/* 09 Slow: deep blue night with a moon */
+.p-down { background: linear-gradient(180deg, #0d1b6b 0%, #2647d6 60%, #3d7bff 100%); color: #f1efe8; }
+.p-down .moon {
+  position: absolute; width: 62%; aspect-ratio: 1; left: 8%; top: 12%; border-radius: 50%;
+  background: radial-gradient(circle at 38% 36%, #fff6dc 0%, #ffe3a8 46%, #f5b86a 100%);
+}
+.p-down .vsign { background: #f1efe8; color: #0d1b6b; }
+
+/* ★ Brief: black ink on paper, a plain signboard poster */
+.p-brief { background: #f1efe8; }
+.p-brief .band {
+  position: absolute; left: -5%; right: -5%; top: 26%; white-space: nowrap; overflow: hidden;
+  background: #ff2e2e; color: #0b0b0c; font: 900 34px/1 var(--title); font-stretch: 125%; padding: 10px 0; letter-spacing: -.01em;
+}
+.p-brief .vsign { background: #0b0b0c; color: #f1efe8; }
+.lineup a.lu-brief { background: #0b0b0c; color: var(--ink); padding: 6px 10px 8px; margin-bottom: 6px; }
+.lineup a.lu-brief small { color: rgba(241,239,232,.7); margin-top: 0; }
+.lead { font-size: 17px; font-weight: 500; }
+.howto { display: grid; grid-template-columns: 116px 1fr; gap: 10px 12px; margin: 0; }
+.howto dt { font: 900 12px/1.5 var(--title); font-stretch: 125%; text-transform: uppercase; }
+.howto dd { margin: 0; color: #cfcdc6; }
+@media (min-width: 760px) { .howto { grid-template-columns: 150px 1fr; } }
+.asks, .talk { margin: 0; padding-left: 22px; }
+.asks li, .talk li { margin: 0 0 10px; padding-left: 4px; }
+.asks li::marker { font: 900 13px var(--title); color: var(--c); }
+.talk li::marker { color: #ff3d2e; }
+
+/* ---------- Section body on black ---------- */
+.sbody { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+.label { font: 700 11px/1 var(--body); letter-spacing: .28em; text-transform: uppercase; color: var(--c); margin: 26px 0 10px; }
+.brief { margin: 0 0 8px; max-width: 40em; font-size: 15px; }
+.aside { color: var(--dim); font-size: 14px; margin-top: 18px; }
+.empty, .warn { color: #ffb000; font-size: 13px; }
+
+.moment { margin: 0 0 34px; }
+.moment h3 { font: 900 19px/1.15 var(--title); text-transform: uppercase; letter-spacing: -.01em; margin: 0 0 10px; }
+.mno { color: var(--c); margin-right: 8px; }
+.zh-inline { font: 500 15px/1 var(--zh); color: var(--dim); letter-spacing: .1em; margin-left: 6px; vertical-align: 3px; }
+
+.tracks { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--c); }
+.track { border-bottom: 1px solid var(--line); }
+.track { display: grid; grid-template-columns: 44px 1fr; align-items: start; }
+.track > .detail { grid-column: 1 / -1; }
+.play {
+  position: relative; width: 36px; height: 36px; margin-top: 11px; border: 0; padding: 0; cursor: pointer;
+  background: var(--c); color: #0b0b0c; display: grid; place-items: center; overflow: hidden;
+}
+.play.none { background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
+.play .ico { width: 0; height: 0; border-left: 11px solid currentColor; border-top: 7px solid transparent; border-bottom: 7px solid transparent; margin-left: 3px; }
+.play.on .ico { width: 10px; height: 12px; border: 0; margin: 0; background: linear-gradient(90deg, currentColor 0 35%, transparent 35% 65%, currentColor 65%); }
+.play .bar { position: absolute; left: 0; bottom: 0; height: 3px; width: calc(var(--p, 0) * 100%); background: #0b0b0c; }
+.play:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.fullhint { margin: 8px 0 6px; font-size: 12px; color: var(--dim); }
+.row {
+  width: 100%; display: grid; grid-template-columns: 34px 1fr auto auto 14px; gap: 8px; align-items: center;
+  background: none; border: 0; color: inherit; font: inherit; text-align: left; padding: 13px 0; cursor: pointer;
+}
+.row:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+.tag { font: 900 14px/1 var(--title); color: var(--c); }
+.ttl b { display: block; font-weight: 700; line-height: 1.35; }
+.ttl small { display: block; font-size: 12px; margin-top: 2px; }
+.star { color: var(--c); font-size: 14px; letter-spacing: -.1em; }
+.len { font: 400 13px/1 var(--body); color: var(--dim); min-width: 34px; text-align: right; }
+.row[aria-expanded="true"] { background: linear-gradient(90deg, color-mix(in srgb, var(--c) 18%, transparent), transparent 70%); }
+.track.must .ttl b::after { content: " MUST"; font: 900 10px/1 var(--title); font-stretch: 125%; color: #0b0b0c; background: var(--c); padding: 2px 4px; margin-left: 6px; vertical-align: 2px; }
+.detail { padding: 2px 0 18px 44px; }
+.chipline { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.cue, .status { font: 900 11px/1 var(--title); letter-spacing: .03em; text-transform: uppercase; padding: 6px 8px; }
+.cue { background: var(--c); color: #0b0b0c; }
+.status { box-shadow: inset 0 0 0 1px var(--dim); color: var(--dim); }
+.album { margin: 0 0 6px; color: var(--dim); font: 400 14px/1.3 var(--serif); }
+.note { margin: 0 0 10px; font-size: 14px; max-width: 36em; }
+.player iframe { width: 100%; max-width: 660px; border: 0; border-radius: 10px; background: #1a1a1c; display: block; }
+.links { font-size: 13px; margin: 10px 0 0; color: var(--dim); }
+
+.plhead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.pl { font: 900 12px/1 var(--title); text-transform: uppercase; letter-spacing: .02em; color: var(--c); white-space: nowrap; text-decoration: none; }
+.pls .pl + .pl { margin-left: 10px; }
+
+.vibe { background: #141416; border-top: 4px solid var(--c); padding: 18px 16px; margin-bottom: 8px; }
+.vibe .label { margin-top: 0; }
+.sbody > .vibe { margin-bottom: 22px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.tags span { font: 900 12px/1 var(--title); letter-spacing: .01em; text-transform: uppercase; padding: 6px 8px; background: var(--c); color: #0b0b0c; }
+.vibe dl { display: grid; grid-template-columns: 76px 1fr; gap: 6px 10px; margin: 0 0 12px; font-size: 14px; }
+.vibe dt { font: 400 13px/1.6 var(--serif); color: var(--dim); }
+.vibe dd { margin: 0; }
+.vtext { margin: 0; max-width: 38em; color: #cfcdc6; }
+.vline { margin: 0; font-size: 15px; font-weight: 500; max-width: 34em; }
+details.more { margin-top: 14px; }
+details.more > summary {
+  cursor: pointer; list-style: none; font: 900 12px/1 var(--title); font-stretch: 125%; text-transform: uppercase;
+  color: var(--c); padding: 9px 12px; display: inline-flex; align-items: center; gap: 8px;
+  border: 1.5px solid var(--c); border-radius: 999px;
+}
+details.more > summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); transition: transform .2s; }
+details.more[open] > summary::after { transform: rotate(-135deg) translateY(-2px); }
+details.more > summary::-webkit-details-marker { display: none; }
+
+details.more[open] > summary { margin-bottom: 8px; }
+.room b { font-weight: 700; color: var(--c); }
+.vibe.pending p:last-child { color: var(--dim); margin: 0; }
+/* Mark vs Robert: M is a solid badge, R an outlined one (works in black and white too) */
+.who { display: inline-block; font: 900 9px/14px var(--title); font-stretch: 125%; font-style: normal; width: 16px; height: 16px; text-align: center; margin-right: 6px; vertical-align: 1px; }
+.who.m { background: var(--ink); color: #0b0b0c; }
+.who.r { box-shadow: inset 0 0 0 1.5px var(--ink); color: var(--ink); }
+.legend { display: flex; gap: 14px; justify-content: center; font: 400 12px/1 var(--serif); margin: 14px 0 0; position: relative; z-index: 1; }
+.hero .who.m { background: #0b0b0c; color: var(--ink); }
+.hero .who.r { box-shadow: inset 0 0 0 1.5px #0b0b0c; color: #0b0b0c; }
+.loves { display: grid; gap: 0 28px; }
+@media (min-width: 760px) { .loves { grid-template-columns: 1fr 1fr; } }
+.soon { color: var(--dim); }
+.artists, .mustlist { margin: 0; font-size: 15px; line-height: 1.7; max-width: 40em; }
+
+.foot { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; color: var(--dim); font-size: 13px; border-top: 1px solid var(--line); }
+.foot-dl a { color: var(--ink); }
+.ask { color: var(--ink); border-left: 3px solid #ff3d2e; padding-left: 12px; }
+
+/* ---------- Desktop ---------- */
+@media (min-width: 760px) {
+  .corner { font-size: 15px; }
+  .corner.tl, .corner.bl { left: 24px; } .corner.tr, .corner.br { right: 24px; }
+  .corner.tl, .corner.tr { top: 20px; } .corner.bl, .corner.br { bottom: 20px; }
+  .hero-sign { right: 24px; top: 80px; font-size: 18px; }
+  .chips { justify-content: center; }
+  .sec { display: grid; grid-template-columns: minmax(320px, 42%) 1fr; gap: 48px; align-items: start; padding: 40px 40px 80px; }
+  .poster { position: sticky; top: 74px; margin: 0; aspect-ratio: 4 / 5; max-height: calc(100vh - 100px); }
+  .poster h2 { font-size: clamp(36px, 4.2vw, 84px); max-width: calc(100% - 60px); }
+  .poster .corner.tr { right: 78px; }
+  .poster { padding-bottom: 84px; }
+  /* Fukinsei: alternate the poster side */
+  .sec:nth-child(even) { grid-template-columns: 1fr minmax(320px, 42%); }
+  .sec:nth-child(even) .poster { order: 2; }
+  .sbody { padding: 18px 0 0; margin: 0; max-width: 680px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Preview loading pulse, shown until the clip actually starts. */
+button.play.loading { animation: pl-pulse .8s ease-in-out infinite alternate; }
+@keyframes pl-pulse { from { opacity: 1; } to { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { button.play.loading { animation: none; opacity: .6; } }
+
+/* Structured "More" panel: labelled rows, a timed flow, short notes. */
+.vibe .sublabel { font: 400 12px/1 var(--serif); color: var(--dim); letter-spacing: .04em; text-transform: uppercase; margin: 14px 0 6px; }
+.vibe ol.arc { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--c); }
+.vibe ol.arc li { display: grid; grid-template-columns: 104px 1fr; gap: 10px; padding: 4px 0 4px 10px; font-size: 14px; line-height: 1.45; }
+.vibe ol.arc b { font-weight: 700; color: var(--c); }
+.vibe ul.vnotes { margin: 0; padding-left: 16px; font-size: 14px; line-height: 1.5; }
+.vibe ul.vnotes li { margin: 2px 0; }
+.vibe ul.vnotes li::marker { color: var(--c); }
+.moment.fixed-in-board { margin: 18px 0 26px; padding: 12px 12px 4px; border: 1px solid var(--c); }
+
+/* Pinned now-playing bar */
+#np { position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 50; display: flex; align-items: stretch; gap: 8px; background: #111; border: 1px solid #f1efe8; box-shadow: 0 8px 30px rgba(0,0,0,.6); max-width: 560px; margin: 0 auto; }
+#np[hidden] { display: none; }
+#np .np-go { flex: 1; min-width: 0; text-align: left; background: none; border: 0; color: #f1efe8; padding: 9px 12px; font: inherit; cursor: pointer; }
+#np .np-go small { display: block; font-size: 11px; color: #9a978f; letter-spacing: .04em; text-transform: uppercase; }
+#np .np-go b { display: block; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#np .np-stop { background: #f1efe8; color: #0b0b0b; border: 0; padding: 0 16px; font: 700 14px/1 var(--body); cursor: pointer; }
+body.np-on footer { padding-bottom: 80px; }
+
+.fixed-in-board .zh-inline { display: block; margin: 6px 0 0; vertical-align: 0; }
+@media (min-width: 760px) and (max-width: 1100px) { .poster .corner { font-size: 13px; } .poster .corner.bl, .poster .corner.br { max-width: 44%; } }
+.row.notag { grid-template-columns: 1fr auto auto 14px; }
+/* Tap affordance: a chevron on every track row, flips when open. */
+.row .chev { width: 8px; height: 8px; border-right: 2px solid var(--dim); border-bottom: 2px solid var(--dim); transform: rotate(45deg); margin-top: -4px; transition: transform .2s, border-color .2s; }
+.row[aria-expanded="true"] .chev { transform: rotate(-135deg); margin-top: 4px; border-color: var(--c); }
+.p-dinner h2, .p-dinner .corner.bl, .p-dinner .corner.br { color: #fff4e6; }
