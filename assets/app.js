@@ -190,24 +190,51 @@ function render(model) {
     }
   });
 
-  // Highlight the current section's chip.
-  const chips = [...document.querySelectorAll("#nav a")];
+  // Navigation. One smooth page scroll per tap, offset under the sticky bar.
+  // (scrollIntoView on the chips also scrolled the page on iOS and fought the
+  // page's own scroll, which made section jumps stutter.)
+  const nav = document.getElementById("nav");
+  const chips = [...nav.querySelectorAll("a")];
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let jumping = false, jumpTimer;
+
+  const centreChip = (chip) => {
+    const left = chip.offsetLeft - (nav.clientWidth - chip.offsetWidth) / 2;
+    nav.scrollTo({ left: Math.max(0, left), behavior: reduce ? "auto" : "smooth" }); // horizontal only
+  };
+  const setOn = (id) => {
+    let on;
+    chips.forEach((c) => { const hit = c.getAttribute("href") === `#${id}`; c.classList.toggle("on", hit); if (hit) on = c; });
+    on && centreChip(on);
+  };
+  const goTo = (id, smooth = true) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const top = el.getBoundingClientRect().top + window.scrollY - nav.offsetHeight + 1;
+    jumping = true;
+    clearTimeout(jumpTimer);
+    setOn(id);
+    window.scrollTo({ top, behavior: smooth && !reduce ? "smooth" : "instant" });
+    history.replaceState(null, "", `#${id}`);
+    jumpTimer = setTimeout(() => (jumping = false), 900); // let the scroll finish before the observer takes over
+  };
+
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    e.preventDefault();
+    goTo(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+
+  // Highlight the section in view while the reader scrolls by hand.
   const io = new IntersectionObserver(
-    (es) => es.forEach((en) => {
-      if (!en.isIntersecting) return;
-      chips.forEach((c) => c.classList.toggle("on", c.getAttribute("href") === `#${en.target.id}`));
-      const on = chips.find((c) => c.classList.contains("on"));
-      on && on.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
-    }),
+    (es) => es.forEach((en) => { if (en.isIntersecting && !jumping) setOn(en.target.id); }),
     { rootMargin: "-45% 0px -50% 0px" }
   );
   document.querySelectorAll("section.sec").forEach((s) => io.observe(s));
 
   // Content arrives after load, so honour a #section link once it exists.
-  if (location.hash) {
-    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    target && target.scrollIntoView({ behavior: "instant" });
-  }
+  if (location.hash) goTo(decodeURIComponent(location.hash.slice(1)), false);
 }
 
 loadModel()
