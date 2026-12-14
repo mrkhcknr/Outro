@@ -86,18 +86,24 @@ function motif(s) {
     case "entrance": return `<span class="diag">${(word + " 進場 ").repeat(6)}</span>`;
     case "up": return `<span class="lasers"></span>`;
     // Japanese-era Taiwanese brick factory (like the venue itself): red-brick facade,
-    // tall arched windows glowing at dinner time, a kiln chimney against the sky.
+    // tall arched windows glowing at dinner time, a curved Asian tile roof, a kiln chimney.
     case "dinner": return `<svg class="bricks" viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
         <pattern id="rb" width="24" height="10" patternUnits="userSpaceOnUse">
           <rect width="24" height="10" fill="#9e2a1c"/>
           <path d="M0 0.5 H24 M0 5.5 H24 M0.5 0 V5 M12.5 5 V10" stroke="#5a140c" stroke-width="1" opacity=".55"/>
         </pattern>
+        <pattern id="tile" width="8" height="8" patternUnits="userSpaceOnUse">
+          <rect width="8" height="8" fill="#3b3442"/><path d="M4 0 V8" stroke="#1e1a22" stroke-width="2.4"/><path d="M0 7.5 Q2 5.5 4 7.5 Q6 5.5 8 7.5" stroke="#5c5266" stroke-width="1" fill="none"/>
+        </pattern>
         <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
       </defs>
-      <rect x="46" y="42" width="18" height="60" fill="url(#rb)"/><rect x="43" y="38" width="24" height="6" fill="#5a140c"/>
-      <path d="M0 96 L120 70 L240 96 V200 H0 Z" fill="url(#rb)"/>
-      <path d="M0 96 L120 70 L240 96" fill="none" stroke="#5a140c" stroke-width="4"/>
+      <rect x="30" y="44" width="15" height="50" fill="url(#rb)"/><rect x="27" y="40" width="21" height="6" fill="#5a140c"/>
+      <rect x="0" y="100" width="240" height="100" fill="url(#rb)"/>
+      <path d="M62 50 H178 Q196 84 252 94 L248 106 Q196 104 120 104 Q44 104 -8 106 L-12 94 Q44 84 62 50 Z" fill="url(#tile)"/>
+      <path d="M62 50 H178 Q196 84 252 94 L248 106 Q196 104 120 104 Q44 104 -8 106 L-12 94 Q44 84 62 50 Z" fill="none" stroke="#1e1a22" stroke-width="2"/>
+      <path d="M56 50 H184" stroke="#1e1a22" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-12 94 Q-16 86 -10 82 M252 94 Q256 86 250 82" stroke="#1e1a22" stroke-width="3" fill="none" stroke-linecap="round"/>
       <rect x="0" y="194" width="240" height="6" fill="#5a140c"/>
       <g fill="url(#glow)">
         <path d="M34 186 V136 A14 14 0 0 1 62 136 V186 Z" opacity=".55"/>
