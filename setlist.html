@@ -95,7 +95,7 @@ for (const s of site.sections) {
   out += `<section>${head(s)}`;
   const v = s.vibe;
   if (v) out += `<div class="vibe" style="--c:${s.color}"><div class="tags">${v.tags.map(h).join(" · ")}</div>${v.line ? `<p><b>${h(v.line)}</b></p>` : ""}
-      <dl>${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}${v.texture ? `<dt>Texture</dt><dd>${h(v.texture)}</dd>` : ""}<dt>Energy</dt><dd>${h(v.energy)}</dd><dt>When</dt><dd>${h(v.when)}</dd></dl><p>${h(v.text)}</p></div>`;
+      <dl>${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}${v.texture ? `<dt>Sound</dt><dd>${h(v.texture)}</dd>` : ""}<dt>Energy</dt><dd>${h(v.energy)}</dd><dt>When</dt><dd>${h(v.when)}</dd></dl>${v.arc ? `<table class="arc">${v.arc.map(([t, x]) => `<tr><td style="width:30mm"><b>${h(t)}</b></td><td>${h(x)}</td></tr>`).join("")}</table>` : ""}${v.notes ? `<ul>${v.notes.map((x) => `<li>${h(x)}</li>`).join("")}</ul>` : ""}</div>`;
   if (s.kind === "moments") {
     for (const m of s.moments) out += `<h3>${h(m.no)} · ${h(m.en)}</h3>${fixedRows(m.tracks)}`;
   } else if (s.kind === "playlist") {

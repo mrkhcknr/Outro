@@ -129,14 +129,15 @@ function vibeBlock(v) {
         <p class="label">Vibes</p>
         ${v.tags ? `<p class="tags">${v.tags.map((x) => `<span>${h(x)}</span>`).join("")}</p>` : ""}
         ${v.line ? `<p class="vline">${h(v.line)}</p>` : ""}
-        <details class="more"><summary>More · energy, texture, timing</summary>
+        <details class="more"><summary>More · energy, timing, flow</summary>
           <dl>
-            ${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}
-            ${v.texture ? `<dt>Texture</dt><dd>${h(v.texture)}</dd>` : ""}
             ${v.energy ? `<dt>Energy</dt><dd>${h(v.energy)}</dd>` : ""}
             ${v.when ? `<dt>When</dt><dd>${h(v.when)}</dd>` : ""}
+            ${v.texture ? `<dt>Sound</dt><dd>${h(v.texture)}</dd>` : ""}
+            ${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}
           </dl>
-          ${v.text ? `<p class="vtext">${h(v.text)}</p>` : ""}
+          ${v.arc ? `<p class="sublabel">Flow</p><ol class="arc">${v.arc.map(([t, x]) => `<li><b>${h(t)}</b><span>${h(x)}</span></li>`).join("")}</ol>` : ""}
+          ${v.notes ? `<p class="sublabel">Notes</p><ul class="vnotes">${v.notes.map((x) => `<li>${h(x)}</li>`).join("")}</ul>` : ""}
         </details>
       </div>`;
 }
