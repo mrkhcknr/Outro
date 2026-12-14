@@ -223,17 +223,17 @@
    "playlist": "dinner",
    "vibe": {
     "tags": [
+     "Most accessible",
      "Indie pop",
      "Synth-pop",
-     "80s gloss",
      "Strings"
     ],
     "bpm": "Roughly 90–120 (approx., check in your library)",
     "texture": "String swells, glossy 80s synths, chorused guitars, big gated drums kept low, warm male vocals.",
     "energy": "3 of 10, easing up to 5 by dessert. Vocals sit under conversation, never on top of it.",
-    "when": "18:00–20:00, through dinner and the 19:00–19:40 speeches (drop right down under speeches).",
-    "text": "Cinematic but relaxed. The entrance hands over straight from the Smashing Pumpkins' Strings Alone Mix, so the room is already in a widescreen mood: stay in that lane with Twin Shadow's late-night 80s gloss and Years & Years' hushed synth-ballad side. Only five tracks here, so treat them as the colour swatch and build out the two hours from your own crate in the same palette. Tonight, Tonight is the entrance cue: don't replay it during dinner.",
-    "line": "Cinematic indie and 80s-tinged synth-pop, sitting under the conversation."
+    "when": "18:00–20:00, through dinner and the 19:00–19:40 speeches.",
+    "text": "Dinner is where the whole family sits together, kids included, so it's the most accessible stretch of the night: familiar melodies, clean lyrics, nothing abrasive. It should still sound like our party, not generic background music, so keep the night's palette (cinematic indie, glossy 80s-tinged synth-pop, strings) but softer. A rough arc: 18:15 after the entrance, stay in the widescreen lane the Strings Alone Mix sets up, with no replay of Tonight, Tonight. Main course: warm and melodic, at conversation volume. 19:00–19:40 speeches: instrumental or near silent between toasts. 19:40–20:00 dessert: lift the tempo and hint at the party, still with clean lyrics, so the walk to Bravo feels like a handover. The board is the colour swatch; build the two hours from your own crate.",
+    "line": "The friendliest music of the night, for every table from grandparents to kids, still sounding like our party."
    }
   },
   {
@@ -379,7 +379,7 @@
    ]
   ],
   "asks": [
-   "Build dinner and the after party your way: warm dinner, an accessible first hour in Bravo, deeper after the cake, techno to close, with two or three slow-dance moments.",
+   "Build dinner and the after party your way: a family-friendly dinner that still feels like us, an accessible first hour in Bravo, deeper after the cake, techno to close, with two or three slow-dance moments.",
    "Floor direction: Robert's electro, house and techno (think NYC's Zero Chill, Public Records, Signal), with Mark's melodic, Afro and soul hooks early on.",
    "Local copies of everything. Nothing streamed on the night.",
    "Keep history recording on and send us the export after. We'll share the set with guests.",
@@ -388,11 +388,12 @@
   "talk": [
    "Ceremony playback in the courtyard: who runs it, and who gives the cue for the processional and for Kiss right after the kiss?",
    "Entrance around 18:15: six pairs walk in to Tonight, Tonight. How do you time the handover into dinner?",
+   "Dinner, 18:00–20:00: the most family-friendly stretch, kids at the tables. How do we keep it accessible but still on-vibe, and how loud?",
    "Speeches 19:00–19:40 (to be confirmed): mics, and music under or between them?",
    "The move to Bravo, 19:50–20:15: what plays while people walk over, and when does the after party properly start?",
    "Cake at 21:00: a moment to mark, or keep the floor going?",
    "Shuttles board at 23:30: what's the last song, and how do we end the night?"
   ],
-  "balance": "The trick is the balance: set a real club vibe while remembering it's a wedding. Start accessible for family and the few kids there, get more underground as the night goes on, and stop for a few intimate slow dances along the way."
+  "balance": "The trick is the balance: set a real club vibe while remembering it's a wedding. Dinner is the most accessible part of the night, for family and the few kids there, while still sounding like our party. From Bravo it gets more underground as the night goes on, with a few intimate slow dances along the way."
  }
 }
