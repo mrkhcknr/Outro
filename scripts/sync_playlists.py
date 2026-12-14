@@ -155,9 +155,23 @@ def read_playlist(url):
     return (html.unescape(m.group(1)) if m else None), tracks
 
 
-def add_previews(playlists):
-    """Fill missing preview clips from Apple's public iTunes Lookup API (no key)."""
-    ids = sorted({t["id"] for p in playlists.values() for t in p["tracks"] if not t.get("preview")})
+def fixed_moment_ids():
+    """Song ids of the fixed-moment tracks in data/site.json (not all are on a playlist)."""
+    site = json.loads((ROOT / "data" / "site.json").read_text())
+    ids = set()
+    for s in site.get("sections", []):
+        for m in s.get("moments", []):
+            for t in m.get("tracks", []):
+                sid = song_id(t.get("apple"))
+                if sid:
+                    ids.add(sid)
+    return ids
+
+
+def add_previews(playlists, extra_ids=()):
+    """Fill missing preview clips from Apple's public iTunes Lookup API (no key).
+    Returns previews for extra_ids (fixed moments) as {id: url}."""
+    ids = sorted({t["id"] for p in playlists.values() for t in p["tracks"] if not t.get("preview")} | set(extra_ids))
     found = {}
     for i in range(0, len(ids), 150):
         url = "https://itunes.apple.com/lookup?country=us&entity=song&id=" + ",".join(ids[i:i + 150])
@@ -174,6 +188,7 @@ def add_previews(playlists):
             if not t.get("preview") and t["id"] in found:
                 t["preview"] = found[t["id"]]
     print(f"previews: {len(found)} of {len(ids)} looked up")
+    return {i: found[i] for i in extra_ids if i in found}
 
 
 def main():
@@ -195,9 +210,9 @@ def main():
             entry["readAt"] = prev.get("readAt")
         out["playlists"][key] = entry
         print(f"{key}: {len(entry['tracks'])} tracks" + (f"  ERROR {entry['error']}" if entry["error"] else ""))
-    add_previews(out["playlists"])
+    out["previews"] = add_previews(out["playlists"], fixed_moment_ids())
     # Only bump the file when the track data changed, so the schedule doesn't spam commits.
-    strip = lambda d: {k: {kk: vv for kk, vv in v.items() if kk != "readAt"} for k, v in d.get("playlists", {}).items()}
+    strip = lambda d: ({k: {kk: vv for kk, vv in v.items() if kk != "readAt"} for k, v in d.get("playlists", {}).items()}, d.get("previews"))
     if strip(out) != strip(previous):
         OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
         print("playlists.json updated")

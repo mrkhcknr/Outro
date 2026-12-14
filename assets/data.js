@@ -9,6 +9,10 @@ export async function loadModel() {
   ]);
   const pls = (playlists && playlists.playlists) || {};
   const extras = (notes && notes.tracks) || {};
+  const previews = (playlists && playlists.previews) || {};
+  const previewById = {};
+  for (const p of Object.values(pls)) for (const t of p.tracks || []) if (t.preview) previewById[t.id] = t.preview;
+  Object.assign(previewById, previews);
 
   const songId = (url) => {
     const m = /[?&]i=(\d+)|\/song\/[^/]+\/(\d+)/.exec(url || "");
@@ -49,6 +53,7 @@ export async function loadModel() {
         }
         t.id = songId(t.apple);
         t.from = t.from || "mark";
+        t.preview = t.preview || previewById[t.id] || null;
         Object.assign(t, extras[t.id] || {});
       }
     }

@@ -54,5 +54,12 @@ jobs:
           git add data/playlists.json setlist.pdf setlist.csv
           if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
           git commit -m "Sync playlists and rebuild set list"
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          # Someone may have pushed meanwhile. Our generated files win any conflict
+          # (in a rebase, "theirs" is the commit being replayed: this one).
+          for i in 1 2 3; do
+            git fetch origin "${GITHUB_REF_NAME}"
+            git rebase -X theirs "origin/${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          exit 1

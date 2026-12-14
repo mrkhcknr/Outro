@@ -93,13 +93,29 @@ main { max-width: none; }
 
 /* 00 Welcome: a horizon of sky gradient */
 .p-welcome { background: linear-gradient(180deg, #0fd6c2 0%, #9ff4e6 38%, #f6fff9 52%, #ff5a3c 57%, #0fb7c9 64%, #087f8c 100%); }
-/* 01–04 Ceremony: white paper poster with a loud signage band */
-.p-ceremony { background: #f4f1ea; }
-.p-ceremony .band {
-  position: absolute; left: -5%; right: -5%; top: 26%; white-space: nowrap; overflow: hidden;
-  background: #ff2e2e; color: #0b0b0c; font: 900 34px/1 var(--title); padding: 10px 0; letter-spacing: -.01em;
+/* 01–04 Ceremony: dusk at the Mirror Pool. The calm poster: light type, soft
+   light, lots of air (Ma). A low sun meets still water and leaves a reflection. */
+.p-ceremony {
+  color: #fffaf3;
+  background: linear-gradient(180deg, #f3dccd 0%, #f2c6b4 26%, #e9aeb8 46%, #cdb3df 53%, #b3c2ea 70%, #94afe0 100%);
 }
-.p-ceremony .vsign { color: #f4f1ea; }
+.p-ceremony .sun {
+  position: absolute; left: 50%; top: 52%; width: 38%; aspect-ratio: 1; transform: translate(-50%, -50%);
+  border-radius: 50%; background: radial-gradient(circle, #fffaf0 0%, #ffe6c4 60%, #ffd2a6 100%);
+  box-shadow: 0 0 60px 24px rgba(255, 226, 190, .55);
+  -webkit-mask: linear-gradient(180deg, #000 49%, transparent 51%); mask: linear-gradient(180deg, #000 49%, transparent 51%);
+}
+.p-ceremony .water {
+  position: absolute; left: 0; right: 0; top: 52%; bottom: 0;
+  background:
+    linear-gradient(180deg, rgba(255,240,224,.5), transparent 8%),
+    repeating-linear-gradient(180deg, rgba(255,240,222,.6) 0 1.5px, transparent 1.5px 12px);
+  -webkit-mask: radial-gradient(40% 70% at 50% 0%, #000 0%, transparent 100%); mask: radial-gradient(40% 70% at 50% 0%, #000 0%, transparent 100%);
+}
+.p-ceremony h2 { font-weight: 400; font-size: clamp(34px, 10vw, 96px); letter-spacing: .02em; }
+.p-ceremony .pno { font-weight: 400; opacity: .85; }
+.p-ceremony .corner { color: #5d4f73; }
+.p-ceremony .vsign { background: rgba(255, 250, 243, .7); color: #7a5c86; font-weight: 500; }
 /* 05 Cocktails: collage slices */
 .p-cocktails {
   background:
@@ -132,8 +148,11 @@ main { max-width: none; }
 
 /* ★ Brief: black ink on paper, a plain signboard poster */
 .p-brief { background: #f1efe8; }
-.p-brief::before { content: ""; position: absolute; left: 0; right: 0; top: 46%; height: 10px; background: #ff3d2e; }
-.p-brief .vsign { background: #ff3d2e; color: #0b0b0c; }
+.p-brief .band {
+  position: absolute; left: -5%; right: -5%; top: 26%; white-space: nowrap; overflow: hidden;
+  background: #ff2e2e; color: #0b0b0c; font: 900 34px/1 var(--title); font-stretch: 125%; padding: 10px 0; letter-spacing: -.01em;
+}
+.p-brief .vsign { background: #0b0b0c; color: #f1efe8; }
 .lineup a.lu-brief { background: #0b0b0c; color: var(--ink); padding: 6px 10px 8px; margin-bottom: 6px; }
 .lineup a.lu-brief small { color: rgba(241,239,232,.7); margin-top: 0; }
 .lead { font-size: 17px; font-weight: 500; }
@@ -160,8 +179,20 @@ main { max-width: none; }
 
 .tracks { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--c); }
 .track { border-bottom: 1px solid var(--line); }
+.track { display: grid; grid-template-columns: 44px 1fr; align-items: start; }
+.track > .detail { grid-column: 1 / -1; }
+.play {
+  position: relative; width: 36px; height: 36px; margin-top: 11px; border: 0; padding: 0; cursor: pointer;
+  background: var(--c); color: #0b0b0c; display: grid; place-items: center; overflow: hidden;
+}
+.play.none { background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
+.play .ico { width: 0; height: 0; border-left: 11px solid currentColor; border-top: 7px solid transparent; border-bottom: 7px solid transparent; margin-left: 3px; }
+.play.on .ico { width: 10px; height: 12px; border: 0; margin: 0; background: linear-gradient(90deg, currentColor 0 35%, transparent 35% 65%, currentColor 65%); }
+.play .bar { position: absolute; left: 0; bottom: 0; height: 3px; width: calc(var(--p, 0) * 100%); background: #0b0b0c; }
+.play:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.fullhint { margin: 8px 0 6px; font-size: 12px; color: var(--dim); }
 .row {
-  width: 100%; display: grid; grid-template-columns: 40px 1fr auto auto; gap: 10px; align-items: center;
+  width: 100%; display: grid; grid-template-columns: 34px 1fr auto auto; gap: 8px; align-items: center;
   background: none; border: 0; color: inherit; font: inherit; text-align: left; padding: 13px 0; cursor: pointer;
 }
 .row:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
@@ -172,7 +203,7 @@ main { max-width: none; }
 .len { font: 400 13px/1 var(--body); color: var(--dim); min-width: 34px; text-align: right; }
 .row[aria-expanded="true"] { background: linear-gradient(90deg, color-mix(in srgb, var(--c) 18%, transparent), transparent 70%); }
 .track.must .ttl b::after { content: " MUST"; font: 900 10px/1 var(--title); font-stretch: 125%; color: #0b0b0c; background: var(--c); padding: 2px 4px; margin-left: 6px; vertical-align: 2px; }
-.detail { padding: 2px 0 18px 50px; }
+.detail { padding: 2px 0 18px 44px; }
 .chipline { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 .cue, .status { font: 900 11px/1 var(--title); letter-spacing: .03em; text-transform: uppercase; padding: 6px 8px; }
 .cue { background: var(--c); color: #0b0b0c; }

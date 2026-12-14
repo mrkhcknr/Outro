@@ -37,6 +37,7 @@ function trackRow(t, { tag, len, color }) {
   const star = stars(t.stars);
   return `
   <li class="track${t.stars >= 2 ? " must" : ""}">
+    ${t.preview ? `<button class="play" data-src="${h(t.preview)}" aria-label="Play 30-second preview of ${h(t.title)}"><span class="ico"></span><span class="bar"></span></button>` : `<span class="play none" aria-hidden="true"></span>`}
     <button class="row" aria-expanded="false" ${embed ? `data-embed="${h(embed)}"` : ""} ${!t.apple && !t.url && t.soundcloud && t.startMs ? `data-start="${t.startMs}"` : ""}>
       <span class="tag">${h(tag)}</span>
       <span class="ttl"><b>${h(t.title)}</b><small>${who(t)}${h(t.artist || t.resolvedArtist || "")}</small></span>
@@ -47,6 +48,7 @@ function trackRow(t, { tag, len, color }) {
       ${chips ? `<div class="chipline">${chips}</div>` : ""}
       ${t.album ? `<p class="album">${h(t.album)}</p>` : ""}
       ${t.note ? `<p class="note">${h(t.note)}</p>` : ""}
+      <p class="fullhint">${t.apple || t.url ? "Full track (Apple Music, signed-in listeners hear it all):" : ""}</p>
       <div class="player"></div>
       <p class="links">
         ${t.apple || t.url ? `<a href="${h(t.apple || t.url)}" target="_blank" rel="noopener">Open in Apple Music ↗</a>` : t.soundcloud ? "" : `<span class="warn">No streaming link yet</span>`}
@@ -79,7 +81,7 @@ function sectionHead(s) {
 function motif(s) {
   const word = h((s.nav || s.en).toUpperCase());
   switch (s.id) {
-    case "ceremony": return `<span class="band">${"儀式 CEREMONY ".repeat(6)}</span>`;
+    case "ceremony": return `<span class="sun"></span><span class="water"></span>`;
     case "entrance": return `<span class="diag">${(word + " 進場 ").repeat(6)}</span>`;
     case "up": return `<span class="mirror">${"OUTRO ".repeat(8)}</span>`;
     case "down": return `<span class="moon"></span>`;
@@ -157,6 +159,7 @@ function renderBriefing(b) {
     <header class="poster p-brief">
       <div class="corner tl">★ · ${h(b.zh)}<br>${h(b.en)}</div>
       <div class="corner tr">Start here</div>
+      <div class="motif" aria-hidden="true"><span class="band">${"簡報 READ ME FIRST ".repeat(6)}</span></div>
       <span class="vsign" aria-hidden="true">${h(b.zh)}</span>
       <h2><span class="pno">For the DJ</span>Read me first</h2>
       <div class="corner bl">For the DJ and the planner</div>
@@ -211,6 +214,7 @@ function render(model) {
     detail.hidden = open;
     const slot = detail.querySelector(".player");
     if (!open && row.dataset.embed && !slot.firstChild) {
+      document.querySelectorAll("button.play.on").forEach((b) => b.click());
       const f = document.createElement("iframe");
       f.src = row.dataset.embed;
       f.allow = "autoplay *; encrypted-media *; clipboard-write";
@@ -223,6 +227,27 @@ function render(model) {
       if (sc && row.dataset.start) seekOnFirstPlay(f, row.dataset.start);
     }
   });
+
+  // One-tap previews: a single shared <audio>, so only one clip plays at a time.
+  const audio = new Audio();
+  audio.preload = "none";
+  let current = null;
+  const stopUI = () => { if (current) { current.classList.remove("on"); current.style.setProperty("--p", 0); } };
+  document.getElementById("main").addEventListener("click", (e) => {
+    const btn = e.target.closest("button.play");
+    if (!btn) return;
+    e.stopPropagation();
+    if (current === btn && !audio.paused) { audio.pause(); stopUI(); current = null; return; }
+    stopUI();
+    // Stop any open Apple player so two things never play at once.
+    document.querySelectorAll(".player iframe").forEach((f) => f.remove());
+    current = btn;
+    btn.classList.add("on");
+    audio.src = btn.dataset.src;
+    audio.play().catch(() => { stopUI(); current = null; });
+  }, true);
+  audio.addEventListener("timeupdate", () => { if (current && audio.duration) current.style.setProperty("--p", audio.currentTime / audio.duration); });
+  audio.addEventListener("ended", () => { stopUI(); current = null; });
 
   // Navigation. One smooth page scroll per tap, offset under the sticky bar.
   // (scrollIntoView on the chips also scrolled the page on iOS and fought the

@@ -63,7 +63,7 @@ const who = (t) => (t.from === "robert" ? `<span class="who">R</span>` : t.from 
 const star = (n) => (n >= 2 ? "★★" : n === 1 ? "★" : "");
 
 function head(s) {
-  return `<div class="sh" style="--c:${s.color === "#f2f2ec" ? "#111" : s.color}"><span class="no">${h(s.no)}</span><h2>${h(s.en)}</h2><span class="zh">${h(s.zh)}</span><span class="w">${h(s.when)} · ${h(s.where)}</span></div>`;
+  return `<div class="sh" style="--c:${s.color}"><span class="no">${h(s.no)}</span><h2>${h(s.en)}</h2><span class="zh">${h(s.zh)}</span><span class="w">${h(s.when)} · ${h(s.where)}</span></div>`;
 }
 function fixedRows(tracks) {
   return `<table><tr><th>#</th><th>Track</th><th>Cue / note</th></tr>${tracks.map((t) => `

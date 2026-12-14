@@ -29,7 +29,7 @@
    "kind": "moments",
    "when": "17:00",
    "where": "Courtyard · Mirror Pool",
-   "color": "#f2f2ec",
+   "color": "#ffc9a8",
    "ideasPlaylist": "ceremony",
    "moments": [
     {
@@ -288,8 +288,8 @@
     "What to listen for or when to start, e.g. PLAY FROM 0:00."
    ],
    [
-    "Tap a track",
-    "Opens a player so you can hear it. Use the PDF and CSV for prep."
+    "▶ and tap",
+    "▶ plays a 30-second preview instantly. Tap the track name for cues, notes and the full Apple Music player. Use the PDF and CSV for prep."
    ]
   ],
   "asks": [
