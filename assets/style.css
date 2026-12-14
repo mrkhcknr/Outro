@@ -156,10 +156,10 @@ main { max-width: none; }
 .lineup a.lu-brief { background: #0b0b0c; color: var(--ink); padding: 6px 10px 8px; margin-bottom: 6px; }
 .lineup a.lu-brief small { color: rgba(241,239,232,.7); margin-top: 0; }
 .lead { font-size: 17px; font-weight: 500; }
-.howto { display: grid; grid-template-columns: 1fr; gap: 2px 16px; margin: 0; }
-.howto dt { font: 900 13px/1.2 var(--title); font-stretch: 125%; text-transform: uppercase; margin-top: 12px; }
-.howto dd { margin: 2px 0 0; color: #cfcdc6; }
-@media (min-width: 760px) { .howto { grid-template-columns: 180px 1fr; } .howto dt, .howto dd { margin-top: 12px; } }
+.howto { display: grid; grid-template-columns: 96px 1fr; gap: 10px 12px; margin: 0; }
+.howto dt { font: 900 12px/1.5 var(--title); font-stretch: 125%; text-transform: uppercase; }
+.howto dd { margin: 0; color: #cfcdc6; }
+@media (min-width: 760px) { .howto { grid-template-columns: 150px 1fr; } }
 .asks, .talk { margin: 0; padding-left: 22px; }
 .asks li, .talk li { margin: 0 0 10px; padding-left: 4px; }
 .asks li::marker { font: 900 13px var(--title); color: var(--c); }
@@ -224,7 +224,18 @@ main { max-width: none; }
 .vibe dl { display: grid; grid-template-columns: 76px 1fr; gap: 6px 10px; margin: 0 0 12px; font-size: 14px; }
 .vibe dt { font: 400 13px/1.6 var(--serif); color: var(--dim); }
 .vibe dd { margin: 0; }
-.vtext { margin: 0; max-width: 38em; }
+.vtext { margin: 0; max-width: 38em; color: #cfcdc6; }
+.vline { margin: 0; font-size: 15px; font-weight: 500; max-width: 34em; }
+details.more { margin-top: 14px; }
+details.more > summary {
+  cursor: pointer; list-style: none; font: 900 12px/1 var(--title); font-stretch: 125%; text-transform: uppercase;
+  color: var(--c); padding: 8px 0;
+}
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "+ "; }
+details.more[open] > summary::before { content: "– "; }
+details.more[open] > summary { margin-bottom: 8px; }
+.room b { font-weight: 700; color: var(--c); }
 .vibe.pending p:last-child { color: var(--dim); margin: 0; }
 /* Mark vs Robert: M is a solid badge, R an outlined one (works in black and white too) */
 .who { display: inline-block; font: 900 9px/14px var(--title); font-stretch: 125%; font-style: normal; width: 16px; height: 16px; text-align: center; margin-right: 6px; vertical-align: 1px; }

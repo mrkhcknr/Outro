@@ -131,23 +131,27 @@ function renderBoard(s) {
     ? `<div class="vibe">
         <p class="label">Mood &amp; style</p>
         ${v.tags ? `<p class="tags">${v.tags.map((x) => `<span>${h(x)}</span>`).join("")}</p>` : ""}
-        <dl>
-          ${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}
-          ${v.texture ? `<dt>Texture</dt><dd>${h(v.texture)}</dd>` : ""}
-          ${v.energy ? `<dt>Energy</dt><dd>${h(v.energy)}</dd>` : ""}
-          ${v.when ? `<dt>When</dt><dd>${h(v.when)}</dd>` : ""}
-        </dl>
-        ${v.text ? `<p class="vtext">${h(v.text)}</p>` : ""}
+        ${v.line ? `<p class="vline">${h(v.line)}</p>` : ""}
+        <details class="more"><summary>Full brief · BPM, energy, timing</summary>
+          <dl>
+            ${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}
+            ${v.texture ? `<dt>Texture</dt><dd>${h(v.texture)}</dd>` : ""}
+            ${v.energy ? `<dt>Energy</dt><dd>${h(v.energy)}</dd>` : ""}
+            ${v.when ? `<dt>When</dt><dd>${h(v.when)}</dd>` : ""}
+          </dl>
+          ${v.text ? `<p class="vtext">${h(v.text)}</p>` : ""}
+        </details>
       </div>`
     : `<div class="vibe pending"><p class="label">Mood &amp; style</p><p>${h(s.direction || "Vibe brief coming once the tracks are in.")}</p></div>`;
   return `
     ${vibe}
     ${must.length ? `<p class="label">Must-play ★★</p><p class="mustlist">${must.map((t) => `${h(t.title)} <small>${h(t.artist)}</small>`).join(" · ")}</p>` : ""}
+    <details class="more"><summary>Artists we love</summary>
     <div class="loves">
       <div><p class="label"><i class="who m">M</i> Artists Mark loves</p><p class="artists">${markArtists.length ? markArtists.map(h).join(" · ") : `<span class="soon">Coming soon.</span>`}</p></div>
       <div><p class="label"><i class="who r">R</i> Artists Robert loves</p><p class="artists">${robertArtists.length ? robertArtists.map(h).join(" · ") : `<span class="soon">Robert's picks coming soon.</span>`}</p></div>
-    </div>
-    ${playlistBlock(s, "Tracks we love · inspiration, not a set list")}`;
+    </div></details>
+    ${playlistBlock(s, "Tracks we love")}`;
 }
 
 // Top-level brief for the DJ (and the planner): how to read the site, what's
@@ -167,13 +171,14 @@ function renderBriefing(b) {
     </header>
     <div class="sbody">
       <p class="brief lead">${h(b.intro)}</p>
-      <p class="label">The room</p><p class="brief">${h(b.crowd)}</p>
+      <p class="brief room"><b>The room:</b> ${h(b.crowd)}</p>
       <p class="label">How to read this site</p>
       <dl class="howto">${b.howto.map(([k, v]) => `<dt>${h(k)}</dt><dd>${h(v)}</dd>`).join("")}</dl>
       <p class="label">What we'd love from you</p>
       <ol class="asks">${b.asks.map((a) => `<li>${h(a)}</li>`).join("")}</ol>
-      <p class="label">Let's talk through (DJ + planner)</p>
-      <ul class="talk">${b.talk.map((a) => `<li>${h(a)}</li>`).join("")}</ul>
+      <details class="more"><summary>${b.talk.length} talking points · DJ + planner</summary>
+        <ul class="talk">${b.talk.map((a) => `<li>${h(a)}</li>`).join("")}</ul>
+      </details>
     </div>
   </section>`;
 }

@@ -18,7 +18,7 @@
    "where": "Courtyard · Mirror Pool",
    "color": "#2fd4c4",
    "playlist": "welcome",
-   "brief": "Play from this list in any order. Vitamin String Quartet covers, mostly Radiohead. Background level: guests are arriving and talking."
+   "brief": "Any order. VSQ plays Radiohead. Background level while guests arrive."
   },
   {
    "id": "ceremony",
@@ -139,7 +139,7 @@
    "where": "Courtyard",
    "color": "#ff5fa2",
    "playlist": "cocktails",
-   "brief": "Play from this list in any order. Vitamin String Quartet covers. A notch brighter than the welcome set: the ceremony is done, glasses up."
+   "brief": "Any order. VSQ covers, a notch brighter: the vows are done, glasses up."
   },
   {
    "id": "entrance",
@@ -186,14 +186,15 @@
     "tags": [
      "Indie pop",
      "Synth-pop",
-     "80s revival",
+     "80s gloss",
      "Strings"
     ],
     "bpm": "Roughly 90–120 (approx., check in your library)",
     "texture": "String swells, glossy 80s synths, chorused guitars, big gated drums kept low, warm male vocals.",
     "energy": "3 of 10, easing up to 5 by dessert. Vocals sit under conversation, never on top of it.",
     "when": "18:00–20:00, through dinner and the 19:00–19:40 speeches (drop right down under speeches).",
-    "text": "Cinematic but relaxed. The entrance hands over straight from the Smashing Pumpkins' Strings Alone Mix, so the room is already in a widescreen mood: stay in that lane with Twin Shadow's late-night 80s gloss and Years & Years' hushed synth-ballad side. Only five tracks here, so treat them as the colour swatch and build out the two hours from your own crate in the same palette. Tonight, Tonight is the entrance cue: don't replay it during dinner."
+    "text": "Cinematic but relaxed. The entrance hands over straight from the Smashing Pumpkins' Strings Alone Mix, so the room is already in a widescreen mood: stay in that lane with Twin Shadow's late-night 80s gloss and Years & Years' hushed synth-ballad side. Only five tracks here, so treat them as the colour swatch and build out the two hours from your own crate in the same palette. Tonight, Tonight is the entrance cue: don't replay it during dinner.",
+    "line": "Cinematic indie and 80s-tinged synth-pop, sitting under the conversation."
    }
   },
   {
@@ -211,17 +212,16 @@
    "vibe": {
     "tags": [
      "Indie dance",
-     "Electronic pop",
-     "Jamie xx / The xx remix world",
+     "Jamie xx world",
      "Pop-house edits",
-     "Queer dance-floor anthems",
-     "J-pop club"
+     "Singalong anthems"
     ],
     "bpm": "Roughly 110–128 (approx., check in your library)",
     "texture": "Big sung hooks over clean four-on-the-floor, sample-collage percussion and vocal chops (Jamie xx, Four Tet, John Talabot remixes), 80s synth stabs, a few euphoric diva moments.",
     "energy": "Builds from 6 to a 9 peak, with room for a breath before the slow block.",
     "when": "20:00–23:30 in Bravo, courtyard open. Cake at 21:00 is a natural reset point.",
-    "text": "This board is the couple's taste in one crate: the Jamie xx and The xx remix universe as the spine, Barry Can't Swim and Bearcubs for the warm opening hour, then the singalong peak (Robyn, Whitney, Madonna, Rain On Me, I Love It, Porsche) for a mixed US and Taiwan crowd that will know the words. Hikaru Utada, including the Yaeji remix of Mine or Yours, is the thread that ties both families together. These are tracks to sample and edit, not to play end to end: chop the hooks into your own melodic and Afro-leaning grooves."
+    "text": "This board is the couple's taste in one crate: the Jamie xx and The xx remix universe as the spine, Barry Can't Swim and Bearcubs for the warm opening hour, then the singalong peak (Robyn, Whitney, Madonna, Rain On Me, I Love It, Porsche) for a mixed US and Taiwan crowd that will know the words. Hikaru Utada, including the Yaeji remix of Mine or Yours, is the thread that ties both families together. These are tracks to sample and edit, not to play end to end: chop the hooks into your own melodic and Afro-leaning grooves.",
+    "line": "The Jamie xx remix world into singalong peaks. Chop the hooks into melodic, Afro grooves."
    }
   },
   {
@@ -237,16 +237,16 @@
    "playlist": "down",
    "vibe": {
     "tags": [
-     "Slow dance",
      "Ballads",
-     "Post-punk / indie slow-burn",
-     "Soft-focus synth"
+     "Indie slow-burn",
+     "Soft synth"
     ],
     "bpm": "Mostly under 100, with a few slow-burners that sit higher (approx., check in your library)",
     "texture": "Piano and acoustic guitar, big singable choruses, then cooler indie tones: Joy Division's drone, LCD Soundsystem's slow build, The xx's sparse guitar.",
     "energy": "2 to 4. A pause in the party, not the end of it.",
     "when": "Late in the after party, as a short slow block or to close the night before the 23:30 shuttles.",
-    "text": "Two moods in one crate. The singalong ballads (Ed Sheeran, Lady Gaga, Joni Mitchell) are for arms-around-each-other moments; the indie side (Joy Division, LCD Soundsystem, The xx, Twin Shadow, Years & Years) is for a cooler, late-night comedown. Pick one lane per slow block rather than mixing them, and come back up out of the indie side, which bridges more easily."
+    "text": "Two moods in one crate. The singalong ballads (Ed Sheeran, Lady Gaga, Joni Mitchell) are for arms-around-each-other moments; the indie side (Joy Division, LCD Soundsystem, The xx, Twin Shadow, Years & Years) is for a cooler, late-night comedown. Pick one lane per slow block rather than mixing them, and come back up out of the indie side, which bridges more easily.",
+    "line": "Ballads for arm-in-arm moments, or a cool indie comedown. One lane per slow block."
    }
   }
  ],
@@ -264,40 +264,36 @@
   "zh": "簡報",
   "en": "Read me first",
   "color": "#f1efe8",
-  "intro": "Hey, thanks for playing for us. This site is the brief: a few moments we've locked down, and a lot of room for you everywhere else. Read it, play with it, then let's talk.",
-  "crowd": "A mixed room: most guests fly in from the US, plus family and friends from Taiwan. All ages, lots of people who know the words and want a proper dance floor by the end.",
+  "intro": "The brief: a few locked moments, lots of room for you. Read, listen, then let's talk.",
+  "crowd": "Mostly US guests flying in, plus Taiwan family and friends. All ages. They know the words.",
   "howto": [
    [
-    "Fixed · exact cues",
-    "00 to 06. Ceremony and entrance tracks are set, down to the version and where to start. Cocktail hours are fixed lists you can play in any order."
+    "Fixed",
+    "00–06. Ceremony and entrance: exact tracks and cues. Cocktail lists: any order."
    ],
    [
-    "Inspiration only",
-    "07 to 09. Dinner and the after party are yours to build. Each board has a mood brief, artists we love and tracks we love. It's a starting point, not a set list."
+    "Inspiration",
+    "07–09. Your set. The boards are a starting point, not a set list."
    ],
    [
     "★ / ★★",
-    "Favourite / must-play. We keep must-plays to a handful, so they're the only songs we're asking for by name."
+    "Favourite / must-play (only a handful)."
    ],
    [
     "M / R",
     "Mark's pick / Robert's pick."
    ],
    [
-    "Cue chips",
-    "What to listen for or when to start, e.g. PLAY FROM 0:00."
-   ],
-   [
-    "▶ and tap",
-    "▶ plays a 30-second preview instantly. Tap the track name for cues, notes and the full Apple Music player. Use the PDF and CSV for prep."
+    "▶",
+    "30-second preview. Tap a track name for cues and the full song."
    ]
   ],
   "asks": [
-   "Build dinner and the after party your way. The arc we picture: warm and cinematic at dinner, a long build to a real peak in Bravo, then a short slow block before the shuttles.",
-   "Direction for the floor: melodic, Afro, spiritual, soul, with our favourite hooks cut into your grooves.",
-   "Get local copies of everything you plan to play. Nothing streamed on the night, and anything SoundCloud-only especially.",
-   "Keep history recording on in your DJ software and send us the export afterwards (text or CSV). We'll share the set with our guests.",
-   "Push back. If something won't work on the floor or in the room, tell us and suggest what would."
+   "Build dinner and the after party your way: warm dinner, long build, a real peak in Bravo, short slow block to close.",
+   "Floor direction: melodic, Afro, spiritual, soul, with our favourite hooks cut in.",
+   "Local copies of everything. Nothing streamed on the night.",
+   "Keep history recording on and send us the export after. We'll share the set with guests.",
+   "Push back if something won't work on the floor."
   ],
   "talk": [
    "Ceremony playback in the courtyard: who runs it, and who gives the cue for the processional and for Kiss right after the kiss?",
