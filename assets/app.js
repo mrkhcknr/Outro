@@ -226,6 +226,44 @@ function render(model) {
   }
 
 
+  // One-tap previews: a single shared <audio>, so only one clip plays at a time.
+  // Speed-ups: the connection to Apple's preview server is opened up front
+  // (preconnect in index.html), the clip starts loading on touch-down rather
+  // than on release, and the button shows a loading pulse until sound starts.
+  const audio = new Audio();
+  audio.preload = "auto";
+  let current = null;
+  const stopUI = () => { if (current) { current.classList.remove("on", "loading"); current.style.setProperty("--p", 0); } };
+  // Pinned "now playing" bar: stays on screen while a preview plays or a full
+  // player is open, so playback can be stopped from anywhere on the page.
+  // (The Apple/SoundCloud players are cross-origin, so the page can't tell
+  // whether they're playing; the bar shows while one is open, and Stop removes it.)
+  const np = document.createElement("div");
+  np.id = "np"; np.hidden = true;
+  np.innerHTML = `<button class="np-go" aria-label="Go to track"><small></small><b></b></button><button class="np-stop" aria-label="Stop">■ Stop</button>`;
+  document.body.appendChild(np);
+  let npTarget = null;
+  const showNP = (kind, li) => {
+    npTarget = li;
+    np.querySelector("small").textContent = kind;
+    np.querySelector("b").textContent = li?.querySelector(".ttl b")?.textContent || "";
+    np.hidden = false;
+    document.body.classList.add("np-on");
+  };
+  const hideNP = () => { np.hidden = true; npTarget = null; document.body.classList.remove("np-on"); };
+  const stopAll = () => {
+    if (!audio.paused) audio.pause();
+    stopUI(); current = null;
+    document.querySelectorAll(".player iframe").forEach((f) => f.remove());
+    hideNP();
+  };
+  np.querySelector(".np-stop").addEventListener("click", stopAll);
+  np.querySelector(".np-go").addEventListener("click", () => {
+    if (!npTarget) return;
+    const top = npTarget.getBoundingClientRect().top + window.scrollY - (document.getElementById("nav").offsetHeight + 12);
+    window.scrollTo({ top, behavior: "smooth" });
+  });
+
   // Tap a track: open its detail and load the player only then (no autoplay, no 50 iframes).
   document.getElementById("main").addEventListener("click", (e) => {
     const row = e.target.closest("button.row");
@@ -247,17 +285,10 @@ function render(model) {
       f.title = sc ? "SoundCloud player" : "Apple Music player";
       slot.appendChild(f);
       if (sc && row.dataset.start) seekOnFirstPlay(f, row.dataset.start);
+      showNP(sc ? "SoundCloud player open" : "Full track player open", row.closest("li"));
     }
   });
 
-  // One-tap previews: a single shared <audio>, so only one clip plays at a time.
-  // Speed-ups: the connection to Apple's preview server is opened up front
-  // (preconnect in index.html), the clip starts loading on touch-down rather
-  // than on release, and the button shows a loading pulse until sound starts.
-  const audio = new Audio();
-  audio.preload = "auto";
-  let current = null;
-  const stopUI = () => { if (current) { current.classList.remove("on", "loading"); current.style.setProperty("--p", 0); } };
   document.getElementById("main").addEventListener("pointerdown", (e) => {
     const btn = e.target.closest("button.play");
     if (!btn || (current === btn && !audio.paused) || audio.src === btn.dataset.src) return;
@@ -267,18 +298,19 @@ function render(model) {
     const btn = e.target.closest("button.play");
     if (!btn) return;
     e.stopPropagation();
-    if (current === btn && !audio.paused) { audio.pause(); stopUI(); current = null; return; }
+    if (current === btn && !audio.paused) { audio.pause(); stopUI(); current = null; hideNP(); return; }
     stopUI();
     // Stop any open Apple player so two things never play at once.
     document.querySelectorAll(".player iframe").forEach((f) => f.remove());
     current = btn;
     btn.classList.add("on", "loading");
+    showNP("Preview playing", btn.closest("li"));
     if (audio.src !== btn.dataset.src) audio.src = btn.dataset.src;
-    audio.play().catch(() => { stopUI(); current = null; });
+    audio.play().catch(() => { stopUI(); current = null; hideNP(); });
   }, true);
   audio.addEventListener("timeupdate", () => { if (current && audio.duration) current.style.setProperty("--p", audio.currentTime / audio.duration); });
   audio.addEventListener("playing", () => current?.classList.remove("loading"));
-  audio.addEventListener("ended", () => { stopUI(); current = null; });
+  audio.addEventListener("ended", () => { stopUI(); current = null; hideNP(); });
 
   // Navigation. One smooth page scroll per tap, offset under the sticky bar.
   // (scrollIntoView on the chips also scrolled the page on iOS and fought the

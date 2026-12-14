@@ -285,3 +285,12 @@ button.play.loading { animation: pl-pulse .8s ease-in-out infinite alternate; }
 .vibe ul.vnotes li { margin: 2px 0; }
 .vibe ul.vnotes li::marker { color: var(--c); }
 .moment.fixed-in-board { margin: 18px 0 26px; padding: 12px 12px 4px; border: 1px solid var(--c); }
+
+/* Pinned now-playing bar */
+#np { position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 50; display: flex; align-items: stretch; gap: 8px; background: #111; border: 1px solid #f1efe8; box-shadow: 0 8px 30px rgba(0,0,0,.6); max-width: 560px; margin: 0 auto; }
+#np[hidden] { display: none; }
+#np .np-go { flex: 1; min-width: 0; text-align: left; background: none; border: 0; color: #f1efe8; padding: 9px 12px; font: inherit; cursor: pointer; }
+#np .np-go small { display: block; font-size: 11px; color: #9a978f; letter-spacing: .04em; text-transform: uppercase; }
+#np .np-go b { display: block; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#np .np-stop { background: #f1efe8; color: #0b0b0b; border: 0; padding: 0 16px; font: 700 14px/1 var(--body); cursor: pointer; }
+body.np-on footer { padding-bottom: 80px; }
