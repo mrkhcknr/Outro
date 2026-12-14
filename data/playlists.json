@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T10:58:56Z",
+ "syncedAt": "2026-12-14T11:01:47Z",
  "playlists": {
   "welcome": {
    "url": "https://music.apple.com/us/playlist/wedding-welcome-cocktails/pl.u-MDojTe6Nr21",
@@ -172,7 +172,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:58:56Z"
+   "readAt": "2026-12-14T11:01:47Z"
   },
   "ceremony": {
    "url": "https://music.apple.com/us/playlist/wedding-ceremony-ideas/pl.u-MDeWFe6Nr21",
@@ -237,7 +237,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:58:56Z"
+   "readAt": "2026-12-14T11:01:47Z"
   },
   "cocktails": {
    "url": "https://music.apple.com/us/playlist/wedding-cocktails-post-ceremony/pl.u-06lWCJK4b2k",
@@ -374,7 +374,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:58:56Z"
+   "readAt": "2026-12-14T11:01:47Z"
   },
   "dinner": {
    "url": "https://music.apple.com/us/playlist/wedding-reception-dinner/pl.u-EdMdCv4Vx9k",
@@ -691,7 +691,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:58:56Z"
+   "readAt": "2026-12-14T11:01:47Z"
   },
   "up": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-tracks-to-sample/pl.u-Edv4Tv4Vx9k",
@@ -963,7 +963,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:58:56Z"
+   "readAt": "2026-12-14T11:01:47Z"
   },
   "down": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-slow-tracks/pl.u-XkYrTB5XqoM",
@@ -1073,555 +1073,493 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:58:56Z"
+   "readAt": "2026-12-14T11:01:47Z"
   },
   "mandopop": {
-   "url": null,
+   "url": "https://music.apple.com/us/playlist/wedding-dinner-music/pl.u-yZ7ltB8bxDL",
    "spotify": "https://open.spotify.com/playlist/4RY8Yvglt7QbZeUVZe63jD",
    "soundcloud": null,
    "from": "robert",
-   "name": "Wedding Dinner Music",
+   "name": "Wedding Dinner Music by Mark on Apple Music",
    "tracks": [
     {
-     "id": "sp:4fjCxEyqYK4rorwQeWqvej",
-     "title": "童話",
+     "id": "165274273",
+     "title": "Fairy Tale",
      "artist": "Michael Wong",
-     "album": null,
-     "durationMs": 244968,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4fjCxEyqYK4rorwQeWqvej",
-     "preview": "https://p.scdn.co/mp3-preview/85983c0cfd725cd27faf57a107c12746f4058e99"
+     "album": "Fairy Tale",
+     "durationMs": 244933,
+     "url": "https://music.apple.com/us/album/fairy-tale/165274168?i=165274273",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/6a/0d/cd6a0d51-bc88-01dc-f3ab-acc7e315f84b/mzaf_12382882328959368849.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2su4MjRcOXVjGjMsylxFXx",
-     "title": "中国话",
+     "id": "456173957",
+     "title": "Chinese Language",
      "artist": "S.H.E",
-     "album": null,
-     "durationMs": 194026,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2su4MjRcOXVjGjMsylxFXx",
-     "preview": "https://p.scdn.co/mp3-preview/3268d444820500867e850af12a66c1a56b181a6c"
+     "album": "Play",
+     "durationMs": 194027,
+     "url": "https://music.apple.com/us/album/chinese-language/456173869?i=456173957",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/46/93/52469383-6c3d-c305-f35b-4b9c095b1645/mzaf_13053929438328014308.plus.aac.p.m4a"
     },
     {
-     "id": "sp:7gCQvF3gyLp4gKYb7s0gvq",
+     "id": "312506885",
      "title": "唯一",
-     "artist": "Leehom Wang",
-     "album": null,
+     "artist": "Wang Leehom",
+     "album": "唯一",
      "durationMs": 262733,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/7gCQvF3gyLp4gKYb7s0gvq",
-     "preview": "https://p.scdn.co/mp3-preview/741ddab553218e77a6bf70c6fc14d33f99cb4824"
+     "url": "https://music.apple.com/us/album/%E5%94%AF%E4%B8%80/312506816?i=312506885",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/a4/ad/22a4ada5-28c2-b268-68e6-37749c342824/mzaf_9945423435927691624.plus.aac.p.m4a"
     },
     {
-     "id": "sp:19KOKIg7zG35U1B8tDdyqj",
-     "title": "安靜",
+     "id": "1721454553",
+     "title": "Silence",
      "artist": "Jay Chou",
-     "album": null,
+     "album": "Fantasy",
      "durationMs": 334240,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/19KOKIg7zG35U1B8tDdyqj",
-     "preview": "https://p.scdn.co/mp3-preview/06c1f41f532c7015659e6b203c21c8165fd6d99e"
+     "url": "https://music.apple.com/us/album/silence/1721454234?i=1721454553",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/a7/e1/1ba7e1ed-f8c5-6f68-558c-5daf67a26ecf/mzaf_17217042084659932715.plus.aac.p.m4a"
     },
     {
-     "id": "sp:7vva2pL13vWP3XHKltJNJ7",
+     "id": "1071753627",
      "title": "豆漿油條",
      "artist": "JJ Lin",
-     "album": null,
-     "durationMs": 254000,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/7vva2pL13vWP3XHKltJNJ7",
-     "preview": "https://p.scdn.co/mp3-preview/9111615d42e16c190a8ba1efd6fe8551363cecec"
+     "album": "第二天堂(江南)",
+     "durationMs": 254067,
+     "url": "https://music.apple.com/us/album/%E8%B1%86%E6%BC%BF%E6%B2%B9%E6%A2%9D/1071753622?i=1071753627",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/f9/23/aaf92368-8ffa-a33a-327a-1372a5bab23a/mzaf_16364510635109986527.plus.aac.p.m4a"
     },
     {
-     "id": "sp:0YgvF6fNWydNGzCY3pzK4Y",
+     "id": "1071753628",
      "title": "江南",
      "artist": "JJ Lin",
-     "album": null,
-     "durationMs": 265000,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/0YgvF6fNWydNGzCY3pzK4Y",
-     "preview": "https://p.scdn.co/mp3-preview/b24865f98716c170e8c2897b4c559f744723286e"
+     "album": "第二天堂(江南)",
+     "durationMs": 267947,
+     "url": "https://music.apple.com/us/album/%E6%B1%9F%E5%8D%97/1071753622?i=1071753628",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/0a/1f/0d0a1f64-1faa-01a3-6b82-3f71c7f1ad53/mzaf_6171234305789252058.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4xvBYQrUi8yXqPUtmKIKRp",
+     "id": "1207222564",
      "title": "戀愛ing",
      "artist": "Mayday",
-     "album": null,
+     "album": "步步自選作品輯 1999-2013",
      "durationMs": 167973,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4xvBYQrUi8yXqPUtmKIKRp",
-     "preview": "https://p.scdn.co/mp3-preview/1f74a394cb4379f40f996b89701ccbf10fb821ef"
+     "url": "https://music.apple.com/us/album/%E6%88%80%E6%84%9Bing/1207222248?i=1207222564",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/07/93/94079313-892f-0f2c-8559-ba033977cca7/mzaf_13994720254466429896.plus.aac.p.m4a"
     },
     {
-     "id": "sp:6qsrhyI9JZhThflE2ZsTF0",
+     "id": "320494529",
      "title": "看我72變",
      "artist": "JOLIN",
-     "album": null,
+     "album": "Magic",
      "durationMs": 226000,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6qsrhyI9JZhThflE2ZsTF0",
-     "preview": "https://p.scdn.co/mp3-preview/28da80b0af471610d1247b299f85acdf11c80dfa"
+     "url": "https://music.apple.com/us/album/%E7%9C%8B%E6%88%9172%E8%AE%8A/320494434?i=320494529",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/d2/81/61d28126-207b-8632-372a-57f8173cca65/mzaf_17277060745612341719.plus.aac.p.m4a"
     },
     {
-     "id": "sp:1kEbEoz2MJqapQSGXefXhc",
-     "title": "今天妳要嫁給我",
-     "artist": "JOLIN, David Tao",
-     "album": null,
-     "durationMs": 272066,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/1kEbEoz2MJqapQSGXefXhc",
-     "preview": "https://p.scdn.co/mp3-preview/fccab37e5f1631206e9c3bb610785bbe49c04544"
+     "id": "905198184",
+     "title": "今天妳要嫁給我 (feat. 蔡依林)",
+     "artist": "David Tao",
+     "album": "太美麗",
+     "durationMs": 272067,
+     "url": "https://music.apple.com/us/album/%E4%BB%8A%E5%A4%A9%E5%A6%B3%E8%A6%81%E5%AB%81%E7%B5%A6%E6%88%91-feat-%E8%94%A1%E4%BE%9D%E6%9E%97/905198155?i=905198184",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/ec/c6/2decc6a4-8784-9fca-fc1a-3e153308aba3/mzaf_5026520525821255410.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2xSSZBA25MSzj1UYgkTRcD",
+     "id": "1073037147",
      "title": "愛我別走",
-     "artist": "Zhang Zhen Yue",
-     "album": null,
+     "artist": "A-Yue Chang",
+     "album": "滾石香港黃金十年 - 張震嶽精選",
      "durationMs": 284790,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2xSSZBA25MSzj1UYgkTRcD",
-     "preview": "https://p.scdn.co/mp3-preview/1bc94a7fb7dd6ad6a47c37ca26cbb1e486e50301"
+     "url": "https://music.apple.com/us/album/%E6%84%9B%E6%88%91%E5%88%A5%E8%B5%B0/1073037142?i=1073037147",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/60/5d/20605d3f-37c0-86db-bc9b-4e2d158ba634/mzaf_8936744409708796876.plus.aac.p.m4a"
     },
     {
-     "id": "sp:0Q4YuuiCuxIIKUw2fb1cmV",
+     "id": "255921352",
      "title": "我們的愛",
      "artist": "F.I.R.",
-     "album": null,
-     "durationMs": 287026,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/0Q4YuuiCuxIIKUw2fb1cmV",
-     "preview": "https://p.scdn.co/mp3-preview/742f41119b1dbae2e16177a13ba2182b47225e27"
+     "album": "F.I.R.",
+     "durationMs": 287027,
+     "url": "https://music.apple.com/us/album/%E6%88%91%E5%80%91%E7%9A%84%E6%84%9B/255920685?i=255921352",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/d0/73/d6d073c6-d68f-c872-379e-3bb9c2db5373/mzaf_5738660493965290406.plus.aac.p.m4a"
     },
     {
-     "id": "sp:48VzfSDNpxIfWohA9bZgfo",
-     "title": "背叛",
+     "id": "218877967",
+     "title": "Betrayal",
      "artist": "Gary Chaw",
-     "album": null,
-     "durationMs": 321629,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/48VzfSDNpxIfWohA9bZgfo",
-     "preview": "https://p.scdn.co/mp3-preview/b3f678557033c0dd2417fd2953d9cf8518423028"
+     "album": "Superman",
+     "durationMs": 321600,
+     "url": "https://music.apple.com/us/album/betrayal/218877258?i=218877967",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/ca/03/b4ca0328-9b56-c402-ec91-85708cb52a0a/mzaf_16216393181521739879.plus.aac.p.m4a"
     },
     {
-     "id": "sp:5zpEPwbPcf0Kl2dEyw0T0A",
+     "id": "914664941",
      "title": "月亮代表誰的心",
      "artist": "David Tao",
-     "album": null,
-     "durationMs": 204986,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/5zpEPwbPcf0Kl2dEyw0T0A",
-     "preview": "https://p.scdn.co/mp3-preview/d10e5fc86d128d162924f2fa51d4edda722482f8"
+     "album": "黑色柳丁",
+     "durationMs": 204987,
+     "url": "https://music.apple.com/us/album/%E6%9C%88%E4%BA%AE%E4%BB%A3%E8%A1%A8%E8%AA%B0%E7%9A%84%E5%BF%83/914664926?i=914664941",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/09/cf/7709cfed-4c24-42f0-04d4-df934dffeb64/mzaf_13325715617697996575.plus.aac.p.m4a"
     },
     {
-     "id": "sp:66JiXkry8h9HHpTZEXlnia",
+     "id": "1441633014",
      "title": "屋頂",
-     "artist": "Landy Wen, Jay Chou",
-     "album": null,
+     "artist": "Landy Wen & Jay Chou",
+     "album": "愛回溫 新歌+精選",
      "durationMs": 319040,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/66JiXkry8h9HHpTZEXlnia",
-     "preview": "https://p.scdn.co/mp3-preview/bb2eaba585b1dfb10fd93571d39a1fc8aaaf06e7"
+     "url": "https://music.apple.com/us/album/%E5%B1%8B%E9%A0%82/1441632847?i=1441633014",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/9b/f9/ed9bf9bd-7475-bc6c-6be0-e02531097bd1/mzaf_4950304544004788100.plus.aac.p.m4a"
     },
     {
-     "id": "sp:13bw75oRjvxMv9VGIeM32i",
-     "title": "愛我還是他",
+     "id": "905206660",
+     "title": "Who Do You Love?",
      "artist": "David Tao",
-     "album": null,
-     "durationMs": 292666,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/13bw75oRjvxMv9VGIeM32i",
-     "preview": "https://p.scdn.co/mp3-preview/50530e918a89cdd3b3288ff81e96845c3872fe38"
+     "album": "The Great Leap",
+     "durationMs": 292667,
+     "url": "https://music.apple.com/us/album/who-do-you-love/905206649?i=905206660",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/27/9d/91279d8c-7117-7ce7-c77b-4406b2712442/mzaf_18429253256854806937.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4Rt9k4SE8dbfKzngxKJPq9",
-     "title": "擱淺",
+     "id": "1721450047",
+     "title": "Step Aside",
      "artist": "Jay Chou",
-     "album": null,
-     "durationMs": 236133,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4Rt9k4SE8dbfKzngxKJPq9",
-     "preview": "https://p.scdn.co/mp3-preview/b6f1f8161fce093389a30234ced76a34c9f4194d"
+     "album": "Common Jasmine Orange",
+     "durationMs": 238133,
+     "url": "https://music.apple.com/us/album/step-aside/1721450027?i=1721450047",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/2b/c5/a42bc51e-5165-fc91-cea3-6f4dda6130dd/mzaf_5350115574480063921.plus.aac.p.m4a"
     },
     {
-     "id": "sp:14YooSSTGCikWjqD0e5r4j",
-     "title": "聽媽媽的話",
+     "id": "1721454264",
+     "title": "Listen to Mom",
      "artist": "Jay Chou",
-     "album": null,
-     "durationMs": 263973,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/14YooSSTGCikWjqD0e5r4j",
-     "preview": "https://p.scdn.co/mp3-preview/4d6d849adc4e20f30a8007ec041244f53e4874cb"
+     "album": "Still Fantasy",
+     "durationMs": 265987,
+     "url": "https://music.apple.com/us/album/listen-to-mom/1721453996?i=1721454264",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/13/5b/9d135b84-677a-b9a7-d8ee-f84224bcc5bf/mzaf_12100376048220069765.plus.aac.p.m4a"
     },
     {
-     "id": "sp:25pWemriUQVrZ3yIiS2IBf",
+     "id": "542923776",
      "title": "十年",
      "artist": "Eason Chan",
-     "album": null,
-     "durationMs": 205423,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/25pWemriUQVrZ3yIiS2IBf",
-     "preview": "https://p.scdn.co/mp3-preview/dad366d4bfb6b1ec4f2a2853d4939e7918433bc5"
+     "album": "黑.白.灰",
+     "durationMs": 205424,
+     "url": "https://music.apple.com/us/album/%E5%8D%81%E5%B9%B4/542923554?i=542923776",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/2f/29/a02f2922-9375-059c-9a3c-e53bc407b955/mzaf_12688901698901632999.plus.aac.p.m4a"
     },
     {
-     "id": "sp:69pyHCoBn4Ki0BzDJ2xPGI",
-     "title": "稻香",
+     "id": "1721460924",
+     "title": "Rice Field",
      "artist": "Jay Chou",
-     "album": null,
+     "album": "Capricorn",
      "durationMs": 223453,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/69pyHCoBn4Ki0BzDJ2xPGI",
-     "preview": "https://p.scdn.co/mp3-preview/697eaf374e1c4ae3ebde379588fc06814736358b"
+     "url": "https://music.apple.com/us/album/rice-field/1721460694?i=1721460924",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/c2/3e/66c23e69-9388-ccf9-f04d-d81cc3a7e510/mzaf_17533062306115009421.plus.aac.p.m4a"
     },
     {
-     "id": "sp:57w29bSwdIZ6gr6xXOqwc1",
-     "title": "七里香",
+     "id": "1721450037",
+     "title": "Qi-Li-Xiang",
      "artist": "Jay Chou",
-     "album": null,
+     "album": "Common Jasmine Orange",
      "durationMs": 297200,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/57w29bSwdIZ6gr6xXOqwc1",
-     "preview": "https://p.scdn.co/mp3-preview/a50d101b9c2bf1f86d4241357f8132346546a527"
+     "url": "https://music.apple.com/us/album/qi-li-xiang/1721450027?i=1721450037",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/7b/58/df7b58dd-26e0-36d2-2676-5540bbd4da8a/mzaf_12065474052561498062.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4XipvtwRgtUrGb2j2l0wNG",
+     "id": "339414579",
      "title": "倒帶",
      "artist": "JOLIN",
-     "album": null,
+     "album": "Castle",
      "durationMs": 265967,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4XipvtwRgtUrGb2j2l0wNG",
-     "preview": "https://p.scdn.co/mp3-preview/173b3355896f34cc2ec1385fb498f73522111939"
+     "url": "https://music.apple.com/us/album/%E5%80%92%E5%B8%B6/339414521?i=339414579",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/97/db/2b97db0a-0788-9a4c-9497-04562a6f02ec/mzaf_17970691770831062201.plus.aac.p.m4a"
     },
     {
-     "id": "sp:6u4QtlkKJ879ElNlgw0R7M",
+     "id": "320494519",
      "title": "說愛你",
      "artist": "JOLIN",
-     "album": null,
+     "album": "Magic",
      "durationMs": 226533,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6u4QtlkKJ879ElNlgw0R7M",
-     "preview": "https://p.scdn.co/mp3-preview/0796648b992fc585b046aa38029923497fca9ae8"
+     "url": "https://music.apple.com/us/album/%E8%AA%AA%E6%84%9B%E4%BD%A0/320494434?i=320494519",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/d7/b1/76d7b103-a466-31a3-d3f7-43e5c3bb5f4f/mzaf_8499867377798423984.plus.aac.p.m4a"
     },
     {
-     "id": "sp:1E1dS9ycIHRN9MlWG7jovn",
-     "title": "今天妳要嫁給我",
-     "artist": "JOLIN, 陶喆",
-     "album": null,
-     "durationMs": 272026,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/1E1dS9ycIHRN9MlWG7jovn",
-     "preview": "https://p.scdn.co/mp3-preview/8268c2ff5df57783c5bae83420742223b7c206b5"
+     "id": "1725227272",
+     "title": "Marry Me Today",
+     "artist": "JOLIN & David Tao",
+     "album": "Jolin: Dancing Forever Concert Advance Edition & Remixes",
+     "durationMs": 272027,
+     "url": "https://music.apple.com/us/album/marry-me-today/1725227267?i=1725227272",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/3a/9c/a33a9c02-aa3c-ec25-a12d-87b5d62defac/mzaf_4828734896314655778.plus.aac.p.m4a"
     },
     {
-     "id": "sp:3Qj9Fy8BPbWmICTiNkuqB7",
-     "title": "珊瑚海",
-     "artist": "Jay Chou, Lara Liang",
-     "album": null,
+     "id": "1721454126",
+     "title": "Coral Sea (feat. Lara Veronin)",
+     "artist": "Jay Chou",
+     "album": "November's Chopin",
      "durationMs": 256333,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/3Qj9Fy8BPbWmICTiNkuqB7",
-     "preview": "https://p.scdn.co/mp3-preview/e2cab4b37ff2a02ef7c96ebdde941e14d5946220"
+     "url": "https://music.apple.com/us/album/coral-sea-feat-lara-veronin/1721453716?i=1721454126",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/32/d1/3132d1b9-2509-3d1d-5feb-df18806b399a/mzaf_8125281544346330876.plus.aac.p.m4a"
     },
     {
-     "id": "sp:5pIcwtJYNJx93l420oR2Vm",
-     "title": "晴天",
+     "id": "1721464906",
+     "title": "Sunny Day",
      "artist": "Jay Chou",
-     "album": null,
-     "durationMs": 269746,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/5pIcwtJYNJx93l420oR2Vm",
-     "preview": "https://p.scdn.co/mp3-preview/88b19125c3aeedbd1468cf8e47b9ede1a3d3581a"
+     "album": "Yeh, Hwei-Mei",
+     "durationMs": 269747,
+     "url": "https://music.apple.com/us/album/sunny-day/1721464893?i=1721464906",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/dd/a1/96dda1b7-d113-111b-7f7f-4df7cfaaed49/mzaf_3832701054590122093.plus.aac.p.m4a"
     },
     {
-     "id": "sp:0cOMncRq4cmDLO4tPQnkBF",
-     "title": "擱淺",
-     "artist": "Jay Chou",
-     "album": null,
-     "durationMs": 238133,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/0cOMncRq4cmDLO4tPQnkBF",
-     "preview": "https://p.scdn.co/mp3-preview/b6f1f8161fce093389a30234ced76a34c9f4194d"
+     "id": "1134344911",
+     "title": "Wrong Love",
+     "artist": "Wang Leehom",
+     "album": "Shangri-La",
+     "durationMs": 238827,
+     "url": "https://music.apple.com/us/album/wrong-love/1134344345?i=1134344911",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/56/e0/ce56e06c-498b-b424-a7b6-079ebd0154c6/mzaf_9100749884298557907.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4vdX5mQE0oXkflFqsqQkUP",
-     "title": "愛錯",
-     "artist": "Leehom Wang",
-     "album": null,
-     "durationMs": 238826,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4vdX5mQE0oXkflFqsqQkUP",
-     "preview": "https://p.scdn.co/mp3-preview/e58d6342271f243b16323c3c0ce29f7881390c44"
-    },
-    {
-     "id": "sp:6LLyiqMoNoex4Zu0ka4iF2",
+     "id": "312654337",
      "title": "唯一",
-     "artist": "Leehom Wang",
-     "album": null,
+     "artist": "Wang Leehom",
+     "album": "The Only One",
      "durationMs": 262013,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6LLyiqMoNoex4Zu0ka4iF2",
-     "preview": "https://p.scdn.co/mp3-preview/f86e54878a839bb72a0ca55c48e492a75249252a"
+     "url": "https://music.apple.com/us/album/%E5%94%AF%E4%B8%80/312654283?i=312654337",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/37/da/7d37da73-b9b1-2783-ea82-6df1c9c30a2d/mzaf_9576630034413031915.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2gjE7iURty9r45rlgp6JT1",
+     "id": "1134344906",
      "title": "Forever Love",
-     "artist": "Leehom Wang",
-     "album": null,
+     "artist": "Wang Leehom",
+     "album": "Shangri-La",
      "durationMs": 293000,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2gjE7iURty9r45rlgp6JT1",
-     "preview": "https://p.scdn.co/mp3-preview/7f29deacbf6500af811d9d649f011c369db65eda"
+     "url": "https://music.apple.com/us/album/forever-love/1134344345?i=1134344906",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/fd/e1/8afde13f-6e3e-6730-4be5-518d58590832/mzaf_17776518146464019127.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2tgIvnkdDSBYsNBPGeffLJ",
+     "id": "1134353952",
      "title": "Kiss Goodbye",
-     "artist": "Leehom Wang",
-     "album": null,
+     "artist": "Wang Leehom",
+     "album": "Heroes of Earth",
      "durationMs": 262013,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2tgIvnkdDSBYsNBPGeffLJ",
-     "preview": "https://p.scdn.co/mp3-preview/1a44ad1418ba291bb834853e677039dd4ef6b4dc"
+     "url": "https://music.apple.com/us/album/kiss-goodbye/1134353291?i=1134353952",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/e3/15/4ce31546-dc83-f840-1b86-c77fe6dbf431/mzaf_8761737113017515008.plus.aac.p.m4a"
     },
     {
-     "id": "sp:0GvxoZAzrqS7bFEHFHsfd4",
-     "title": "髮如雪",
+     "id": "1721454114",
+     "title": "Hair Like Snow",
      "artist": "Jay Chou",
-     "album": null,
+     "album": "November's Chopin",
      "durationMs": 301640,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/0GvxoZAzrqS7bFEHFHsfd4",
-     "preview": "https://p.scdn.co/mp3-preview/45c02a84e5b97e0dbdf9cbcc0dcc8445ad4982f1"
+     "url": "https://music.apple.com/us/album/hair-like-snow/1721453716?i=1721454114",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/58/03/8e580310-62ba-4595-4416-209e1885bc74/mzaf_7727529186219024068.plus.aac.p.m4a"
     },
     {
-     "id": "sp:1bhXYLkHLt6ucYSCwzue3k",
+     "id": "255921217",
      "title": "我的愛",
-     "artist": "Stefanie Sun",
-     "album": null,
+     "artist": "Yanzi Sun",
+     "album": "孫燕姿Stefanie同名專輯",
      "durationMs": 261440,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/1bhXYLkHLt6ucYSCwzue3k",
-     "preview": "https://p.scdn.co/mp3-preview/5017ea56727a84e17542160205ed6d76b6163837"
+     "url": "https://music.apple.com/us/album/%E6%88%91%E7%9A%84%E6%84%9B/255921035?i=255921217",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/4f/84/2b4f8403-7abf-166e-cb20-2287860641f6/mzaf_11557647294249830316.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2wso0v7nIbeOnMf078XSVQ",
-     "title": "天黑黑 - Remastered",
-     "artist": "Stefanie Sun",
-     "album": null,
-     "durationMs": 237066,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2wso0v7nIbeOnMf078XSVQ",
-     "preview": "https://p.scdn.co/mp3-preview/c58d1e9b0d32568652c434796eece459dae2b807"
+     "id": "990152981",
+     "title": "The Dark Day (Remastered)",
+     "artist": "Yanzi Sun",
+     "album": "Sun Yan-Zi (Remastered)",
+     "durationMs": 237067,
+     "url": "https://music.apple.com/us/album/the-dark-day-remastered/990152978?i=990152981",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/1c/e7/811ce7b6-8b00-bddb-85f4-2e6203d74cc1/mzaf_8654705822133141974.plus.aac.p.m4a"
     },
     {
-     "id": "sp:7z2M7DsEjZjwXBkWG3zd21",
+     "id": "905226305",
      "title": "我懷念的",
-     "artist": "Stefanie Sun",
-     "album": null,
-     "durationMs": 289066,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/7z2M7DsEjZjwXBkWG3zd21",
-     "preview": "https://p.scdn.co/mp3-preview/9cfd06511d6a2e634cda3869ec58dfb36ce07e25"
+     "artist": "Yanzi Sun",
+     "album": "逆光",
+     "durationMs": 289067,
+     "url": "https://music.apple.com/us/album/%E6%88%91%E6%87%B7%E5%BF%B5%E7%9A%84/905226289?i=905226305",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/12/cd/3112cdad-110b-9da9-88e4-0242f7efb715/mzaf_8081013030607847076.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4m4e3vIghV2QkHuOf83M7N",
+     "id": "151338480",
      "title": "可惜不是你",
      "artist": "Fish Leong",
-     "album": null,
-     "durationMs": 285830,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4m4e3vIghV2QkHuOf83M7N",
-     "preview": "https://p.scdn.co/mp3-preview/9c5b677dfd42f1d9274c4df6ec7963ac68f3ceca"
+     "album": "Silkroad of Love",
+     "durationMs": 285827,
+     "url": "https://music.apple.com/us/album/%E5%8F%AF%E6%83%9C%E4%B8%8D%E6%98%AF%E4%BD%A0/151338382?i=151338480",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/d5/04/55d50488-e60c-4297-2da6-cd9ebd924b91/mzaf_13948765356972938566.plus.aac.p.m4a"
     },
     {
-     "id": "sp:5WD10VSuBAm2YxnaiqQ3eA",
-     "title": "聽海",
-     "artist": "A-Mei Chang",
-     "album": null,
+     "id": "1854824118",
+     "title": "Ting Hai",
+     "artist": "aMEI",
+     "album": "BAD BOY",
      "durationMs": 318333,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/5WD10VSuBAm2YxnaiqQ3eA",
-     "preview": "https://p.scdn.co/mp3-preview/ddf1a20b576f18e8ca3c80e23fa2ffd46a8f0ce1"
+     "url": "https://music.apple.com/us/album/ting-hai/1854824111?i=1854824118",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/86/89/158689df-c0eb-24fd-5041-2e933fc8de7c/mzaf_9552080877385567935.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4D4KVgVNxed4Hd3rGWlCo2",
+     "id": "255921211",
      "title": "Lydia",
      "artist": "F.I.R.",
-     "album": null,
+     "album": "F.I.R.",
      "durationMs": 238933,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4D4KVgVNxed4Hd3rGWlCo2",
-     "preview": "https://p.scdn.co/mp3-preview/4bc0910bae96389e9d345239b4b2653fef44078d"
+     "url": "https://music.apple.com/us/album/lydia/255920685?i=255921211",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/01/7b/aa017b83-43ee-89af-a76a-457a9eba85c6/mzaf_15374812167733972112.plus.aac.p.m4a"
     },
     {
-     "id": "sp:31RIphTQ9y4zStkH5xRWgW",
-     "title": "一路向北",
+     "id": "1721454134",
+     "title": "All the Way North",
      "artist": "Jay Chou",
-     "album": null,
+     "album": "November's Chopin",
      "durationMs": 294240,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/31RIphTQ9y4zStkH5xRWgW",
-     "preview": "https://p.scdn.co/mp3-preview/d9eea12d8f159ed29cc8a8f21f805d6608385ca9"
+     "url": "https://music.apple.com/us/album/all-the-way-north/1721453716?i=1721454134",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/2f/5e/bc2f5e37-a325-1b8d-0a7c-d5f64c8c55ae/mzaf_1174817831458491845.plus.aac.p.m4a"
     },
     {
-     "id": "sp:1EgGTmmFGtlWuqgXFLrp9x",
-     "title": "溫柔",
+     "id": "150097714",
+     "title": "Tenderness",
      "artist": "Mayday",
-     "album": null,
-     "durationMs": 269596,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/1EgGTmmFGtlWuqgXFLrp9x",
-     "preview": "https://p.scdn.co/mp3-preview/f49c1ed1b5779dd77344bffeb3d9cadac413a08f"
+     "album": "Viva Love",
+     "durationMs": 269533,
+     "url": "https://music.apple.com/us/album/tenderness/150093860?i=150097714",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/9a/d9/2a9ad927-23fb-22cb-6b4c-3b3b71b1a88c/mzaf_13780998646913755556.plus.aac.p.m4a"
     },
     {
-     "id": "sp:6oilrypHWm0iylwgX6ujQc",
+     "id": "1554431591",
      "title": "知足",
      "artist": "Mayday",
-     "album": null,
-     "durationMs": 256626,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6oilrypHWm0iylwgX6ujQc",
-     "preview": "https://p.scdn.co/mp3-preview/2b57a23f5ce2f4db961967e9f65b23ee0638e166"
+     "album": "知足 just my pride 最真傑作選",
+     "durationMs": 256627,
+     "url": "https://music.apple.com/us/album/%E7%9F%A5%E8%B6%B3/1554431588?i=1554431591",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/7a/48/667a48c4-064a-db66-6d00-4dc95498a24c/mzaf_2772805837255709098.plus.aac.p.m4a"
     },
     {
-     "id": "sp:33a5YZCqM9lbg9H2VMxC0q",
-     "title": "老鼠爱大米",
-     "artist": "Jocie Guo",
-     "album": null,
+     "id": "541489392",
+     "title": "Mice Love Rice",
+     "artist": "Jocie Guo Mei Mei",
+     "album": "Afraid Not Afraid",
      "durationMs": 273733,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/33a5YZCqM9lbg9H2VMxC0q",
-     "preview": "https://p.scdn.co/mp3-preview/202acf62e1f8f98445366b00201f4f0798104a1a"
+     "url": "https://music.apple.com/us/album/mice-love-rice/541489361?i=541489392",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/6c/e3/696ce394-ad94-004e-fecc-35da210a963f/mzaf_10471194374630817596.plus.aac.p.m4a"
     },
     {
-     "id": "sp:3A4FRzgve9BjfKbvVXRIFO",
-     "title": "Sparkle - movie ver.",
+     "id": "1434005924",
+     "title": "Sparkle - Movie Ver.",
      "artist": "RADWIMPS",
-     "album": null,
+     "album": "Your Name.",
      "durationMs": 537653,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/3A4FRzgve9BjfKbvVXRIFO",
-     "preview": "https://p.scdn.co/mp3-preview/22791373ba67894ab0dda90271cdfabadbf2587f"
+     "url": "https://music.apple.com/us/album/sparkle-movie-ver/1434005560?i=1434005924",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/0f/14/560f1404-345d-d210-239b-3defefe3763f/mzaf_13852268595428667741.plus.aac.p.m4a"
     },
     {
-     "id": "sp:39HrUxcvKF3jtLz7fUDWXc",
+     "id": "1445055008",
      "title": "First Love",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 257293,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/39HrUxcvKF3jtLz7fUDWXc",
-     "preview": "https://p.scdn.co/mp3-preview/93078fe5abb1dc5a9ab5459ce0fa0d115141e9bf"
+     "album": "First Love - EP",
+     "durationMs": 258627,
+     "url": "https://music.apple.com/us/album/first-love/1445054986?i=1445055008",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/ef/99/8aef99aa-02e7-a0ed-62c2-52b8b7e0c438/mzaf_18106053477060712364.plus.aac.p.m4a"
     },
     {
-     "id": "sp:6aOoUkiQ9rLweL8IkPBN0L",
-     "title": "Beautiful World",
+     "id": "1444575351",
+     "title": "Beautiful World (Remastered 2018)",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 317946,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6aOoUkiQ9rLweL8IkPBN0L",
-     "preview": "https://p.scdn.co/mp3-preview/b636266528595b8d1e59a6280ab7d132bcb087ad"
+     "album": "Heart Station (Remastered 2018)",
+     "durationMs": 317949,
+     "url": "https://music.apple.com/us/album/beautiful-world-remastered-2018/1444575348?i=1444575351",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/1c/32/911c321b-0fd0-41a4-c8d7-e252f720e956/mzaf_314301487467940157.plus.aac.p.m4a"
     },
     {
-     "id": "sp:3ZNeHexG9hUvduqJlywq0g",
-     "title": "Can You Keep A Secret?",
+     "id": "1448141550",
+     "title": "Can You Keep A Secret? (Remastered 2018)",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 308466,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/3ZNeHexG9hUvduqJlywq0g",
-     "preview": "https://p.scdn.co/mp3-preview/7d96a0a549632cb9b7e99641389a889937ca9f60"
+     "album": "Distance (Remastered 2018)",
+     "durationMs": 308467,
+     "url": "https://music.apple.com/us/album/can-you-keep-a-secret-remastered-2018/1448141546?i=1448141550",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/56/00/345600d4-4314-e8f6-327b-ee461f79ce4f/mzaf_4377217079912005484.plus.aac.p.m4a"
     },
     {
-     "id": "sp:6DJ3dfsY7fOU161ZMjzWIH",
-     "title": "Automatic",
+     "id": "1440763351",
+     "title": "Automatic (Remastered 2014)",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 328600,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6DJ3dfsY7fOU161ZMjzWIH",
-     "preview": "https://p.scdn.co/mp3-preview/4c200c75e21786fe3d2147ffe1f6afb54b724efa"
+     "album": "First Love (Remastered 2014)",
+     "durationMs": 328208,
+     "url": "https://music.apple.com/us/album/automatic-remastered-2014/1440763349?i=1440763351",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/e4/4d/fce44d31-8347-fc2a-5b34-0fda0b7b14c2/mzaf_6410928549198808418.plus.aac.p.m4a"
     },
     {
-     "id": "sp:7fq1zF0iZqidY22aGLvE8X",
-     "title": "蹴っ飛ばせ!",
+     "id": "1448141651",
+     "title": "Kettobase! (Remastered 2018)",
      "artist": "Hikaru Utada",
-     "album": null,
+     "album": "Distance (Remastered 2018)",
      "durationMs": 271133,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/7fq1zF0iZqidY22aGLvE8X",
-     "preview": "https://p.scdn.co/mp3-preview/7d98d771b9b0db7a43e99b11c913b1a888925e29"
+     "url": "https://music.apple.com/us/album/kettobase-remastered-2018/1448141546?i=1448141651",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/22/f8/ec22f833-ec26-689a-f98e-ad7ce18edf8c/mzaf_14491981717283259750.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4JR5kgASeP9FnetbS19sjN",
-     "title": "Wait & See ～リスク～",
+     "id": "1448141549",
+     "title": "Wait & See -Risk- (Remastered 2018)",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 288880,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4JR5kgASeP9FnetbS19sjN",
-     "preview": "https://p.scdn.co/mp3-preview/44072b9d189170b6a62aa08942bc0a66a4236dbb"
+     "album": "Distance (Remastered 2018)",
+     "durationMs": 288882,
+     "url": "https://music.apple.com/us/album/wait-see-risk-remastered-2018/1448141546?i=1448141549",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/67/88/5e678891-d29f-2c6d-e6b3-058d6d7339b1/mzaf_13741386861752946605.plus.aac.p.m4a"
     },
     {
-     "id": "sp:7CVug9n4FomAqQV4RCunYv",
-     "title": "光",
+     "id": "1444573374",
+     "title": "Hikari (Remastered 2018)",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 308986,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/7CVug9n4FomAqQV4RCunYv",
-     "preview": "https://p.scdn.co/mp3-preview/04554810bdb183489c09451a00f0dafbbbcd8db4"
+     "album": "Deep River (Remastered 2018)",
+     "durationMs": 308993,
+     "url": "https://music.apple.com/us/album/hikari-remastered-2018/1444573229?i=1444573374",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/b5/5d/8fb55d09-87b9-854f-9852-3f331904974a/mzaf_12826152271733641051.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4hBkq8YlxcgfdFybN03hjf",
-     "title": "FINAL DISTANCE",
+     "id": "1444573372",
+     "title": "Final Distance (Remastered 2018)",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 338493,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4hBkq8YlxcgfdFybN03hjf",
-     "preview": "https://p.scdn.co/mp3-preview/e74280b894272ba8d3593881b9164863d046b0fc"
+     "album": "Deep River (Remastered 2018)",
+     "durationMs": 338494,
+     "url": "https://music.apple.com/us/album/final-distance-remastered-2018/1444573229?i=1444573372",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/14/4b/44144ba1-6aa7-5776-3d74-26b8418a90cb/mzaf_7549093287633766807.plus.aac.p.m4a"
     },
     {
-     "id": "sp:74ZhWPdUHlVjFmXFD2JOVv",
-     "title": "Simple And Clean",
+     "id": "1444573376",
+     "title": "Simple And Clean (Remastered 2018)",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 303973,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/74ZhWPdUHlVjFmXFD2JOVv",
-     "preview": "https://p.scdn.co/mp3-preview/2a24e86a3caa684b4f012f8d7327f1eecf75c69c"
+     "album": "Deep River (Remastered 2018)",
+     "durationMs": 303916,
+     "url": "https://music.apple.com/us/album/simple-and-clean-remastered-2018/1444573229?i=1444573376",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/71/95/c9719545-7ba1-6700-4dcd-5ce0148519d2/mzaf_4172736841015598422.plus.aac.p.m4a"
     },
     {
-     "id": "sp:7kqywgz6h3s9l1sIHnoE3s",
+     "id": "1542953977",
      "title": "One Last Kiss",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 252026,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/7kqywgz6h3s9l1sIHnoE3s",
-     "preview": "https://p.scdn.co/mp3-preview/dcf8e4b7183c0cb47543bf8bbdfdbd26f204a6cf"
+     "album": "One Last Kiss",
+     "durationMs": 252027,
+     "url": "https://music.apple.com/us/album/one-last-kiss/1542953969?i=1542953977",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/f3/c4/51f3c441-2097-eeb6-ea8e-631971f51139/mzaf_10015068279994557495.plus.aac.p.m4a"
     },
     {
-     "id": "sp:5zZzSkdXVaCyh6348E2ieD",
-     "title": "Fly Me To The Moon (In Other Words) - 2007 MIX",
+     "id": "1444575405",
+     "title": "Fly Me To The Moon (In Other Words) [2007 Mix] [Remastered 2018]",
      "artist": "Hikaru Utada",
-     "album": null,
-     "durationMs": 206413,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/5zZzSkdXVaCyh6348E2ieD",
-     "preview": "https://p.scdn.co/mp3-preview/93605a720910b97dc3c2ab589025e1e02f86f0e4"
+     "album": "Heart Station (Remastered 2018)",
+     "durationMs": 206360,
+     "url": "https://music.apple.com/us/album/fly-me-to-the-moon-in-other-words-2007-mix-remastered-2018/1444575348?i=1444575405",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/68/98/32689834-ca98-da13-bb52-9c7e2275dcba/mzaf_17246408715982080882.plus.aac.p.m4a"
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T10:58:56Z"
+   "readAt": "2026-12-14T11:01:47Z"
   }
  },
  "previews": {
-  "635113785": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/07/a1/b207a1df-62df-3258-9fd7-3fd9f8b67b19/mzaf_5593728652865244852.plus.aac.p.m4a",
   "381515553": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/5e/0a/925e0a0d-f33d-a493-f50a-2fa9bcbdd746/mzaf_352011344661116690.plus.aac.p.m4a",
-  "563692541": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/50/49/855049dc-0439-9ec9-e2ca-1b16a455555d/mzaf_13042352118122449301.plus.aac.p.m4a",
+  "635113785": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/07/a1/b207a1df-62df-3258-9fd7-3fd9f8b67b19/mzaf_5593728652865244852.plus.aac.p.m4a",
   "628093501": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/21/20/96212010-2fd8-f478-0f22-b45a81bcdb69/mzaf_8144608079540587771.plus.aac.p.m4a",
+  "563692541": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/50/49/855049dc-0439-9ec9-e2ca-1b16a455555d/mzaf_13042352118122449301.plus.aac.p.m4a",
   "988084022": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/e2/72/bee272a9-eb2d-eddb-d4d5-93e10052172c/mzaf_17132327554722254804.plus.aac.p.m4a",
   "1455510947": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/72/fe/a572fe5c-ff52-118b-aa7c-38420995e132/mzaf_770525153220062015.plus.aac.p.m4a"
  }
