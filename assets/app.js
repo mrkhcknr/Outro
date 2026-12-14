@@ -323,10 +323,10 @@ function render(model) {
   // Always open at the top. Chip taps no longer write #section into the URL
   // (that made a reopened or shared link land on the brief), and the browser
   // is told not to restore an old scroll position. A hand-made #section link
-  // is cleared too, so an old saved link opens at the top.
+  // (#dinner etc.) still opens at that section.
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
-  window.scrollTo(0, 0);
+  if (location.hash) goTo(decodeURIComponent(location.hash.slice(1)), false);
+  else window.scrollTo(0, 0);
 }
 
 loadModel()
