@@ -227,7 +227,7 @@ function renderBriefing(b) {
       <span class="vsign" aria-hidden="true">${h(b.zh)}</span>
       <h2><span class="pno">For the DJ</span>Read me first</h2>
       <div class="corner bl">For the DJ and the planner</div>
-      <div class="corner br">5 minute read</div>
+      <div class="corner br">2 minute read</div>
     </header>
     <div class="sbody">
       <p class="brief lead">${h(b.intro)}</p>
@@ -237,9 +237,6 @@ function renderBriefing(b) {
       <dl class="howto">${b.howto.map(([k, v]) => `<dt>${h(k)}</dt><dd>${h(v)}</dd>`).join("")}</dl>
       <p class="label">What we'd love from you</p>
       <ol class="asks">${b.asks.map((a) => `<li>${h(a)}</li>`).join("")}</ol>
-      <details class="more"><summary>${b.talk.length} talking points · DJ + planner</summary>
-        <ul class="talk">${b.talk.map((a) => `<li>${h(a)}</li>`).join("")}</ul>
-      </details>
     </div>
   </section>`;
 }
