@@ -93,14 +93,14 @@ if (b) {
 }
 for (const s of site.sections) {
   out += `<section>${head(s)}`;
+  const v = s.vibe;
+  if (v) out += `<div class="vibe" style="--c:${s.color}"><div class="tags">${v.tags.map(h).join(" · ")}</div>${v.line ? `<p><b>${h(v.line)}</b></p>` : ""}
+      <dl>${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}${v.texture ? `<dt>Texture</dt><dd>${h(v.texture)}</dd>` : ""}<dt>Energy</dt><dd>${h(v.energy)}</dd><dt>When</dt><dd>${h(v.when)}</dd></dl><p>${h(v.text)}</p></div>`;
   if (s.kind === "moments") {
     for (const m of s.moments) out += `<h3>${h(m.no)} · ${h(m.en)}</h3>${fixedRows(m.tracks)}`;
   } else if (s.kind === "playlist") {
     out += `<p class="brief">${h(s.brief)}</p>${listRows(s.tracks)}`;
   } else {
-    const v = s.vibe;
-    if (v) out += `<div class="vibe" style="--c:${s.color}"><div class="tags">${v.tags.map(h).join(" · ")}</div>
-      <dl><dt>BPM</dt><dd>${h(v.bpm)}</dd><dt>Texture</dt><dd>${h(v.texture)}</dd><dt>Energy</dt><dd>${h(v.energy)}</dd><dt>When</dt><dd>${h(v.when)}</dd></dl><p>${h(v.text)}</p></div>`;
     const must = s.tracks.filter((t) => t.stars >= 2);
     if (must.length) out += `<p class="lbl">Must-play</p><p>${must.map((t) => `${h(t.title)} · ${h(t.artist)}`).join("; ")}</p>`;
     for (const [p, name] of [["mark", "Mark"], ["robert", "Robert"]]) {

@@ -18,7 +18,19 @@
    "where": "Courtyard · Mirror Pool",
    "color": "#2fd4c4",
    "playlist": "welcome",
-   "brief": "Any order. VSQ plays Radiohead. Background level while guests arrive."
+   "brief": "Any order. VSQ plays Radiohead. Background level while guests arrive.",
+   "vibe": {
+    "tags": [
+     "Chamber strings",
+     "Radiohead in quartet",
+     "Warm, low"
+    ],
+    "line": "Familiar songs in disguise: Radiohead by string quartet while guests find their seats.",
+    "energy": "2 of 10. Background, under conversation.",
+    "when": "16:30–17:00, Courtyard by the Mirror Pool, as guests arrive.",
+    "texture": "Bowed and plucked strings. No drums, no vocals.",
+    "text": "A knowing opener: guests half-recognise Weird Fishes or No Surprises without the band. Keep it low and continuous. Motion Picture Soundtrack is saved as the cue to line up for the processional, so it isn't in this list."
+   }
   },
   {
    "id": "ceremony",
@@ -126,7 +138,19 @@
       }
      ]
     }
-   ]
+   ],
+   "vibe": {
+    "tags": [
+     "Strings",
+     "Solo cello",
+     "Hushed, cinematic"
+    ],
+    "line": "Still and intimate. Every track is a cue: the music frames the vows and never competes.",
+    "energy": "1 to 3 of 10. It swells only for the walks and the exit.",
+    "when": "17:00–17:30 at the Mirror Pool, around sunset.",
+    "texture": "String quartet and solo cello for the walks, then Prince's Kiss in strings to lift the room on the way out.",
+    "text": "Three beats. The groomspeople walk in quietly (Hoppípolla is still under consideration). Each groom gets his own entrance: The Luckiest for Mark, Bach for Robert, his pick. Then a release into Kiss right after the kiss. Gentle fades, no hard stops."
+   }
   },
   {
    "id": "cocktails",
@@ -139,7 +163,19 @@
    "where": "Courtyard",
    "color": "#ff5fa2",
    "playlist": "cocktails",
-   "brief": "Any order. VSQ covers, a notch brighter: the vows are done, glasses up."
+   "brief": "Any order. VSQ covers, a notch brighter: the vows are done, glasses up.",
+   "vibe": {
+    "tags": [
+     "Strings",
+     "Pop covers",
+     "Prince in quartet"
+    ],
+    "line": "Glasses up. Brighter covers people can hum: Prince, Madonna, Bon Iver, The Cure.",
+    "energy": "3 to 4 of 10, a step up from the welcome.",
+    "when": "17:30 until the entrance (~18:15), Courtyard.",
+    "texture": "The same quartet with more rhythm and bite, and hooks everyone knows.",
+    "text": "The vows are done and the mood lifts. These are the songs guests will name out loud. Any order, but saving the biggest singalongs (Purple Rain, Like a Prayer) for the last stretch before the entrance builds nicely."
+   }
   },
   {
    "id": "entrance",
@@ -169,7 +205,19 @@
       }
      ]
     }
-   ]
+   ],
+   "vibe": {
+    "tags": [
+     "Orchestral rock",
+     "Big strings",
+     "Grand entrance"
+    ],
+    "line": "One song, from the very first note: the wedding party arrives.",
+    "energy": "Jumps to 7 of 10: the first big moment of the night.",
+    "when": "Around 18:15 in the dinner room: six pairs walk in, then the grooms' welcome.",
+    "texture": "Sweeping strings without the band (the Strings Alone Mix).",
+    "text": "Start at 0:00 on the planner's cue: the opening melody is the entrance. Let it carry the walk-in, then fade into the dinner set once everyone reaches their places."
+   }
   },
   {
    "id": "dinner",

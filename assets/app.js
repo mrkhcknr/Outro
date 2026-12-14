@@ -90,6 +90,7 @@ function motif(s) {
 }
 
 function renderMoments(s) {
+  const vibes = s.vibe ? vibeBlock(s.vibe) : "";
   const moments = s.moments
     .map(
       (m) => `
@@ -102,7 +103,7 @@ function renderMoments(s) {
   const ideas = s.ideasUrl
     ? `<p class="aside">Still choosing? <a href="${h(s.ideasUrl)}" target="_blank" rel="noopener">Mark's ceremony ideas playlist ↗</a></p>`
     : "";
-  return moments + ideas;
+  return vibes + moments + ideas;
 }
 
 function playlistBlock(s, label) {
@@ -119,20 +120,16 @@ function playlistBlock(s, label) {
 }
 
 function renderPlaylist(s) {
-  return `<p class="brief">${h(s.brief)}</p>${playlistBlock(s, "Fixed list · any order")}`;
+  return `${s.vibe ? vibeBlock(s.vibe) : ""}<p class="brief">${h(s.brief)}</p>${playlistBlock(s, "Fixed list · any order")}`;
 }
 
-function renderBoard(s) {
-  const artistsOf = (p) => [...new Set(s.tracks.filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
-  const markArtists = artistsOf("mark"), robertArtists = artistsOf("robert");
-  const must = s.tracks.filter((t) => t.stars >= 2);
-  const v = s.vibe;
-  const vibe = v
-    ? `<div class="vibe">
-        <p class="label">Mood &amp; style</p>
+// Vibes: tags + one line up front, the fuller brief behind "+".
+function vibeBlock(v) {
+  return `<div class="vibe">
+        <p class="label">Vibes</p>
         ${v.tags ? `<p class="tags">${v.tags.map((x) => `<span>${h(x)}</span>`).join("")}</p>` : ""}
         ${v.line ? `<p class="vline">${h(v.line)}</p>` : ""}
-        <details class="more"><summary>Full brief · BPM, energy, timing</summary>
+        <details class="more"><summary>More · energy, texture, timing</summary>
           <dl>
             ${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}
             ${v.texture ? `<dt>Texture</dt><dd>${h(v.texture)}</dd>` : ""}
@@ -141,8 +138,17 @@ function renderBoard(s) {
           </dl>
           ${v.text ? `<p class="vtext">${h(v.text)}</p>` : ""}
         </details>
-      </div>`
-    : `<div class="vibe pending"><p class="label">Mood &amp; style</p><p>${h(s.direction || "Vibe brief coming once the tracks are in.")}</p></div>`;
+      </div>`;
+}
+
+function renderBoard(s) {
+  const artistsOf = (p) => [...new Set(s.tracks.filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
+  const markArtists = artistsOf("mark"), robertArtists = artistsOf("robert");
+  const must = s.tracks.filter((t) => t.stars >= 2);
+  const v = s.vibe;
+  const vibe = v
+    ? vibeBlock(v)
+    : `<div class="vibe pending"><p class="label">Vibes</p><p>${h(s.direction || "Vibe brief coming once the tracks are in.")}</p></div>`;
   return `
     ${vibe}
     ${must.length ? `<p class="label">Must-play ★★</p><p class="mustlist">${must.map((t) => `${h(t.title)} <small>${h(t.artist)}</small>`).join(" · ")}</p>` : ""}
