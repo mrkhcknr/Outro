@@ -127,8 +127,8 @@ main { max-width: none; }
   background: #0b0b0c; color: #ffb000; font: 900 38px/1 var(--title); padding: 8px 0; letter-spacing: -.01em;
 }
 /* 07 Dinner: warm sunset field */
-/* 06 Dinner: Taiwanese red brick (紅磚) in running bond, one warm brick lit, like a window at dinner time. */
-.p-dinner { background: linear-gradient(180deg, #ffcf3a 0%, #ff8a2b 42%, #ff3d2e 78%, #b8122a 100%); }
+/* 06 Dinner: a Japanese-era Taiwanese brick factory at dusk: red-brick gable, glowing arched windows, kiln chimney. */
+.p-dinner { background: linear-gradient(180deg, #ffb35c 0%, #ff8a4a 30%, #e9603e 55%, #6e1d1a 100%); }
 .p-dinner .bricks { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* 07 After party: club dark, violet laser fan rising from below the floor. */
 .p-up { background: radial-gradient(120% 60% at 50% 110%, #5a1fd1 0%, #22093f 45%, #07050d 75%); color: #f1efe8; }
@@ -303,3 +303,4 @@ body.np-on footer { padding-bottom: 80px; }
 /* Tap affordance: a chevron on every track row, flips when open. */
 .row .chev { width: 8px; height: 8px; border-right: 2px solid var(--dim); border-bottom: 2px solid var(--dim); transform: rotate(45deg); margin-top: -4px; transition: transform .2s, border-color .2s; }
 .row[aria-expanded="true"] .chev { transform: rotate(-135deg); margin-top: 4px; border-color: var(--c); }
+.p-dinner h2, .p-dinner .corner.bl, .p-dinner .corner.br { color: #fff4e6; }

@@ -85,14 +85,27 @@ function motif(s) {
     case "ceremony": return `<span class="sun"></span><span class="water"></span>`;
     case "entrance": return `<span class="diag">${(word + " 進場 ").repeat(6)}</span>`;
     case "up": return `<span class="lasers"></span>`;
-    // Taiwanese red brick (紅磚), the venue's namesake: running bond, one brick lit.
+    // Japanese-era Taiwanese brick factory (like the venue itself): red-brick facade,
+    // tall arched windows glowing at dinner time, a kiln chimney against the sky.
     case "dinner": return `<svg class="bricks" viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs><pattern id="rb" width="48" height="32" patternUnits="userSpaceOnUse">
-        <rect x="1.5" y="1.5" width="45" height="13" fill="#b8122a" opacity=".38"/>
-        <rect x="-22.5" y="17.5" width="45" height="13" fill="#b8122a" opacity=".38"/><rect x="25.5" y="17.5" width="45" height="13" fill="#b8122a" opacity=".38"/>
-      </pattern></defs>
-      <rect x="0" y="48" width="240" height="144" fill="url(#rb)"/>
-      <rect x="145.5" y="129.5" width="45" height="13" fill="#ffe08a"/>
+      <defs>
+        <pattern id="rb" width="24" height="10" patternUnits="userSpaceOnUse">
+          <rect width="24" height="10" fill="#9e2a1c"/>
+          <path d="M0 0.5 H24 M0 5.5 H24 M0.5 0 V5 M12.5 5 V10" stroke="#5a140c" stroke-width="1" opacity=".55"/>
+        </pattern>
+        <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+      </defs>
+      <rect x="46" y="42" width="18" height="60" fill="url(#rb)"/><rect x="43" y="38" width="24" height="6" fill="#5a140c"/>
+      <path d="M0 96 L120 70 L240 96 V200 H0 Z" fill="url(#rb)"/>
+      <path d="M0 96 L120 70 L240 96" fill="none" stroke="#5a140c" stroke-width="4"/>
+      <rect x="0" y="194" width="240" height="6" fill="#5a140c"/>
+      <g fill="url(#glow)">
+        <path d="M34 186 V136 A14 14 0 0 1 62 136 V186 Z" opacity=".55"/>
+        <path d="M78 186 V126 A14 14 0 0 1 106 126 V186 Z"/>
+        <path d="M134 186 V126 A14 14 0 0 1 162 126 V186 Z" opacity=".55"/>
+        <path d="M178 186 V136 A14 14 0 0 1 206 136 V186 Z" opacity=".55"/>
+      </g>
+      <g stroke="#5a140c" stroke-width="2"><path d="M92 112 V186 M78 150 H106"/><path d="M148 112 V186 M134 150 H162"/><path d="M48 122 V186 M34 160 H62"/><path d="M192 122 V186 M178 160 H206"/></g>
     </svg>`;
     // Taiwan's old iron window grilles (鐵窗花): a quiet line lattice with a few lit cells.
     case "cocktails": return `<svg class="grille" viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
