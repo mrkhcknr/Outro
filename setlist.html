@@ -158,7 +158,7 @@ for (const s of site.sections) {
       out += `<p class="lbl">Artists ${name} loves</p><p class="artists">${a.length ? a.map(h).join(" · ") : "Coming soon."}</p>`;
     }
     if (s.references?.length) out += `<p class="lbl">Robert's reference sets (SoundCloud)</p><ul class="refs">${s.references.map((r) => `<li><b>${h(r.artist)}</b> · ${h(r.title)} · ${h(r.cue)}<br><small>${h(r.soundcloud)}</small></li>`).join("")}</ul>`;
-    out += `<p class="lbl">Tracks we love · inspiration, not a set list</p>${listRows(s.tracks)}`;
+    out += `<p class="lbl">${h(s.listLabel || "Tracks we love · inspiration, not a set list")}</p>${s.listNote ? `<p class="brief">${h(s.listNote)}</p>` : ""}${listRows(s.tracks)}`;
     for (const x of s.extras || []) out += `<p class="lbl">${x.from === "robert" ? `<span class="who">R</span>` : `<span class="who m">M</span>`}${h(x.label || x.en)} · ${h(x.zh || "")}</p>${x.note ? `<p class="brief">${h(x.note)}</p>` : ""}${x.tracks.length ? listRows(x.tracks) : `<p>Track list syncing from Spotify.</p>`}`;
   }
   out += `</section>`;

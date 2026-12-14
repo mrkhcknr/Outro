@@ -323,6 +323,7 @@
      ]
     ],
     "notes": [
+     "The tracks below are ideas to sample and mix from, not full plays",
      "2–3 slow-dance breaks, 1–3 songs each (Slow board)",
      "Early, Mark's world: Jamie xx and xx remixes (Four Tet, John Talabot), female pop icons (Robyn, Whitney, Madonna, Gaga, Charli xcx), synth-pop (La Roux, New Order), Utada × Yaeji",
      "Late, Robert's world: his sets below; NYC's Zero Chill, Public Records, Signal"
@@ -379,7 +380,10 @@
      "note": "A reference for the late-night sound. Pressing play jumps to Robert's start point.",
      "ref": true
     }
-   ]
+   ],
+   "listLabel": "Tracks to sample and mix from",
+   "listNote": "Ideas to sample, edit and mix from, not songs to play in full.",
+   "csvRole": "Inspiration · sample and mix, not full plays"
   },
   {
    "id": "down",

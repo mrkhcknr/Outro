@@ -210,7 +210,7 @@ function renderBoard(s) {
       ${(s.id === "up" ? [ROBERT, MARK] : [MARK, ROBERT]).join("")}
     </div></details>
     ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: "", len: t.cue, color: s.color })).join("")}</ol>` : ""}
-    ${playlistBlock(s, "Tracks we love")}
+    ${playlistBlock(s, h(s.listLabel || "Tracks we love"), s.listNote)}
     ${(s.extras || []).map((x) => `<div class="extra">${playlistBlock(x, `${x.from === "robert" ? `<i class="who r">R</i>` : `<i class="who m">M</i>`} ${h(x.label || x.en)}`, x.note)}</div>`).join("")}`;
 }
 
