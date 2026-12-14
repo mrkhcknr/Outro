@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T13:39:17Z",
+ "syncedAt": "2026-12-14T14:49:47Z",
  "playlists": {
   "welcome": {
    "url": "https://music.apple.com/us/playlist/wedding-welcome-cocktails/pl.u-MDojTe6Nr21",
@@ -172,7 +172,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T13:39:17Z"
+   "readAt": "2026-12-14T14:49:47Z"
   },
   "ceremony": {
    "url": "https://music.apple.com/us/playlist/wedding-ceremony-ideas/pl.u-MDeWFe6Nr21",
@@ -237,7 +237,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T13:39:17Z"
+   "readAt": "2026-12-14T14:49:47Z"
   },
   "cocktails": {
    "url": "https://music.apple.com/us/playlist/wedding-cocktails-post-ceremony/pl.u-06lWCJK4b2k",
@@ -374,7 +374,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T13:39:17Z"
+   "readAt": "2026-12-14T14:49:47Z"
   },
   "dinner": {
    "url": "https://music.apple.com/us/playlist/wedding-reception-dinner/pl.u-EdMdCv4Vx9k",
@@ -691,7 +691,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T13:39:17Z"
+   "readAt": "2026-12-14T14:49:47Z"
   },
   "up": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-tracks-to-sample/pl.u-Edv4Tv4Vx9k",
@@ -963,7 +963,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T13:39:17Z"
+   "readAt": "2026-12-14T14:49:47Z"
   },
   "down": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-slow-tracks/pl.u-XkYrTB5XqoM",
@@ -1073,7 +1073,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T13:39:17Z"
+   "readAt": "2026-12-14T14:49:47Z"
   },
   "mandopop": {
    "url": "https://music.apple.com/us/playlist/wedding-dinner-music/pl.u-yZ7ltB8bxDL",
@@ -1552,356 +1552,323 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T13:39:17Z"
+   "readAt": "2026-12-14T14:49:47Z"
   },
   "upRobert": {
-   "url": null,
+   "url": "https://music.apple.com/us/playlist/wedding-party-music/pl.u-XkJEFB5XqoM",
    "spotify": "https://open.spotify.com/playlist/0BJZLlSQuc3dTb9GFkq83N",
    "soundcloud": null,
    "from": "robert",
-   "name": "Wedding Party Music",
+   "name": "Wedding Party Music by Mark on Apple Music",
    "tracks": [
     {
-     "id": "sp:5IVuqXILoxVWvWEPm82Jxr",
-     "title": "Crazy In Love (feat. JAŸ-Z)",
-     "artist": "Beyoncé, JAŸ-Z",
-     "album": null,
+     "id": "201274644",
+     "title": "Crazy in Love (feat. JAŸ-Z)",
+     "artist": "Beyoncé",
+     "album": "Dangerously in Love",
      "durationMs": 236133,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/5IVuqXILoxVWvWEPm82Jxr",
-     "preview": "https://p.scdn.co/mp3-preview/28d167ea8ccdb4740f163bf0cf44df80ad69f980"
+     "url": "https://music.apple.com/us/album/crazy-in-love-feat-ja%C3%BF-z/201274359?i=201274644",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/7f/b3/7a7fb397-c707-f7a6-93be-1db3cd1c7fcb/mzaf_10719026518601275807.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4ZOyH6KjomjlqCz3oFqglr",
-     "title": "Jenny from the Block (feat. Jadakiss & Styles P.) - Track Masters Remix",
-     "artist": "Jennifer Lopez, Jadakiss, Styles P",
-     "album": null,
+     "id": "190849540",
+     "title": "Jenny from the Block (feat. Jadakiss & Styles P) [Track Masters Remix]",
+     "artist": "Jennifer Lopez",
+     "album": "This Is Me...Then",
      "durationMs": 187840,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4ZOyH6KjomjlqCz3oFqglr",
-     "preview": "https://p.scdn.co/mp3-preview/436c784474eb9059cc3b5ce2d3a44703e3ac6433"
+     "url": "https://music.apple.com/us/album/jenny-from-the-block-feat-jadakiss-styles-p-track/190849068?i=190849540",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/26/7f/d1267f37-ae4b-8176-7066-67787afd4195/mzaf_16242458862458331824.plus.aac.p.m4a"
     },
     {
-     "id": "sp:0SiywuOBRcynK0uKGWdCnn",
+     "id": "1476727670",
      "title": "Bad Romance",
      "artist": "Lady Gaga",
-     "album": null,
-     "durationMs": 294573,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/0SiywuOBRcynK0uKGWdCnn",
-     "preview": "https://p.scdn.co/mp3-preview/a58b8677ea3858185308224d36808920e587cec5"
+     "album": "The Fame Monster (Deluxe Edition)",
+     "durationMs": 294504,
+     "url": "https://music.apple.com/us/album/bad-romance/1476727669?i=1476727670",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/b5/80/8ab5801e-3b7c-d4f6-5be0-6ce6d6228427/mzaf_1193723632668817857.plus.aac.p.m4a"
     },
     {
-     "id": "sp:0LzrhCZFXW94Y8nwtTuRlw",
+     "id": "1452870043",
      "title": "Hollaback Girl",
      "artist": "Gwen Stefani",
-     "album": null,
+     "album": "Love. Angel. Music. Baby (Deluxe Version)",
      "durationMs": 199853,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/0LzrhCZFXW94Y8nwtTuRlw",
-     "preview": "https://p.scdn.co/mp3-preview/d1804eaf5e9bdcbcb6f546b31de4544c99385866"
+     "url": "https://music.apple.com/us/album/hollaback-girl/1452869898?i=1452870043",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/1a/44/591a441f-16e0-d7dd-f97c-ea9c65334bd6/mzaf_15452196492941504168.plus.aac.p.m4a"
     },
     {
-     "id": "sp:5R8dQOPq8haW94K7mgERlO",
+     "id": "1440818665",
      "title": "Poker Face",
      "artist": "Lady Gaga",
-     "album": null,
-     "durationMs": 237200,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/5R8dQOPq8haW94K7mgERlO",
-     "preview": "https://p.scdn.co/mp3-preview/f34749678f9ada857c59266e8afbc0b39eeeb9aa"
+     "album": "The Fame",
+     "durationMs": 237078,
+     "url": "https://music.apple.com/us/album/poker-face/1440818588?i=1440818665",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/be/dc/56bedcce-a90e-8bb6-d34b-da8034fd846b/mzaf_4546640448321350883.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2x7MyWybabEz6Y6wvHuwGE",
-     "title": "Just Dance",
-     "artist": "Lady Gaga, Colby O'Donis",
-     "album": null,
-     "durationMs": 241933,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2x7MyWybabEz6Y6wvHuwGE",
-     "preview": "https://p.scdn.co/mp3-preview/95cc6f61db841d49e062c94e68a62a89da0c46c4"
+     "id": "1440818653",
+     "title": "Just Dance (feat. Colby O'Donis)",
+     "artist": "Lady Gaga",
+     "album": "The Fame",
+     "durationMs": 242017,
+     "url": "https://music.apple.com/us/album/just-dance-feat-colby-odonis/1440818588?i=1440818653",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/76/53/397653c4-c269-bc9b-5844-177ed04037ee/mzaf_5639582845135387910.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4TCL0qqKyqsMZml0G3M9IM",
-     "title": "Telephone",
-     "artist": "Lady Gaga, Beyoncé",
-     "album": null,
-     "durationMs": 220640,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4TCL0qqKyqsMZml0G3M9IM",
-     "preview": "https://p.scdn.co/mp3-preview/4817670122ae479bba81a1959aae2fe79d57f34d"
+     "id": "1476727675",
+     "title": "Telephone (feat. Beyoncé)",
+     "artist": "Lady Gaga",
+     "album": "The Fame Monster (Deluxe Edition)",
+     "durationMs": 220537,
+     "url": "https://music.apple.com/us/album/telephone-feat-beyonc%C3%A9/1476727669?i=1476727675",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/1b/cc/f01bccb8-947e-f156-5545-e37a2688b26d/mzaf_17143113665317901063.plus.aac.p.m4a"
     },
     {
-     "id": "sp:6aDi4gOE2Cfc6ecynvP81R",
+     "id": "1440824264",
      "title": "Born This Way",
      "artist": "Lady Gaga",
-     "album": null,
-     "durationMs": 260252,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6aDi4gOE2Cfc6ecynvP81R",
-     "preview": "https://p.scdn.co/mp3-preview/5cf790bacac13e95f451ea09c57a4e8b2070fb6f"
+     "album": "Born This Way",
+     "durationMs": 260258,
+     "url": "https://music.apple.com/us/album/born-this-way/1440824019?i=1440824264",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/c9/45/52c94545-b443-792d-9ad3-b93525f836a9/mzaf_9432485880380200315.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4vcDr56fq4Jjxpegx3XPnv",
+     "id": "1792667005",
      "title": "Abracadabra",
      "artist": "Lady Gaga",
-     "album": null,
+     "album": "MAYHEM",
      "durationMs": 223398,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4vcDr56fq4Jjxpegx3XPnv",
-     "preview": "https://p.scdn.co/mp3-preview/482a822aca6f965d35a8b2aa54cc0eb44fc18548"
+     "url": "https://music.apple.com/us/album/abracadabra/1792666546?i=1792667005",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/f0/f5/7ff0f508-1e7a-fefc-0c78-5bd659286525/mzaf_16241395143868251571.plus.aac.p.m4a"
     },
     {
-     "id": "sp:6g0Orsxv6glTJCt4cHsRsQ",
+     "id": "1460430757",
      "title": "Formation",
      "artist": "Beyoncé",
-     "album": null,
+     "album": "Lemonade",
      "durationMs": 206080,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6g0Orsxv6glTJCt4cHsRsQ",
-     "preview": "https://p.scdn.co/mp3-preview/bd6922b3c3af5f6ec46edb7d58d61925450212bb"
+     "url": "https://music.apple.com/us/album/formation/1460430561?i=1460430757",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/52/da/8f52da01-b0b3-3603-dc8e-f9f003c7e6cd/mzaf_7114749465359277287.plus.aac.p.m4a"
     },
     {
-     "id": "sp:6I9VzXrHxO9rA9A5euc8Ak",
+     "id": "251948354",
      "title": "Toxic",
      "artist": "Britney Spears",
-     "album": null,
+     "album": "In the Zone",
      "durationMs": 198800,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak",
-     "preview": "https://p.scdn.co/mp3-preview/6de2791f84c1d637a0e24734b6df3997cc742da4"
+     "url": "https://music.apple.com/us/album/toxic/251947909?i=251948354",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/c4/7f/aec47f56-842d-49b4-558b-7a7523fd6728/mzaf_6693111381462300599.plus.aac.p.m4a"
     },
     {
-     "id": "sp:3C6ZG8ocGe2qLq78FBgOQR",
+     "id": "581775110",
      "title": "Hold It Against Me",
      "artist": "Britney Spears",
-     "album": null,
-     "durationMs": 229087,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/3C6ZG8ocGe2qLq78FBgOQR",
-     "preview": "https://p.scdn.co/mp3-preview/cf954b5cfc3ea82ccfdc099be61e2857916f0b66"
+     "album": "Femme Fatale (Deluxe Version)",
+     "durationMs": 229088,
+     "url": "https://music.apple.com/us/album/hold-it-against-me/581774791?i=581775110",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/18/3a/0e183a24-d63f-e55b-cae3-6a042712b64a/mzaf_11885892613929243898.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2iJuuzV8P9Yz0VSurttIV5",
-     "title": "Scream & Shout",
-     "artist": "will.i.am, Britney Spears",
-     "album": null,
-     "durationMs": 283400,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2iJuuzV8P9Yz0VSurttIV5",
-     "preview": "https://p.scdn.co/mp3-preview/00b53e02ef664048f1d36459cba3c50d239ceab9"
+     "id": "1443180635",
+     "title": "Scream & Shout (feat. Britney Spears)",
+     "artist": "will.i.am",
+     "album": "#willpower",
+     "durationMs": 282117,
+     "url": "https://music.apple.com/us/album/scream-shout-feat-britney-spears/1443180626?i=1443180635",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/18/1a/bf181ae1-55d6-cd8d-3177-0303e9dbfda3/mzaf_9779795683045241024.plus.aac.p.m4a"
     },
     {
-     "id": "sp:5R9a4t5t5O0IsznsrKPVro",
+     "id": "296016899",
      "title": "Single Ladies (Put a Ring on It)",
      "artist": "Beyoncé",
-     "album": null,
+     "album": "I AM...SASHA FIERCE",
      "durationMs": 193213,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/5R9a4t5t5O0IsznsrKPVro",
-     "preview": "https://p.scdn.co/mp3-preview/c2ded1a34c261f0a980ffa0f65bbb5f3dde28c24"
+     "url": "https://music.apple.com/us/album/single-ladies-put-a-ring-on-it/296016891?i=296016899",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/27/a3/3b27a332-48ee-a5b1-1ce5-4b067850f6e6/mzaf_7719939820293883536.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2TxLSV0AqZTYQQL9QCX0D4",
+     "id": "269969901",
      "title": "My Prerogative",
      "artist": "Britney Spears",
-     "album": null,
+     "album": "Greatest Hits: My Prerogative",
      "durationMs": 213893,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2TxLSV0AqZTYQQL9QCX0D4",
-     "preview": "https://p.scdn.co/mp3-preview/7bd8058fab1b368483d76b48eb2600f72419fa43"
+     "url": "https://music.apple.com/us/album/my-prerogative/269969836?i=269969901",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/d8/9d/0ad89d4b-defb-deea-fa9a-e684a9ac29b7/mzaf_3654600690192517156.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2H1047e0oMSj10dgp7p2VG",
+     "id": "1440769310",
      "title": "I Gotta Feeling",
      "artist": "Black Eyed Peas",
-     "album": null,
+     "album": "THE E.N.D. (THE ENERGY NEVER DIES)",
      "durationMs": 289133,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2H1047e0oMSj10dgp7p2VG",
-     "preview": "https://p.scdn.co/mp3-preview/b3398fc473e546c85e965482e7b908342c46b7b2"
+     "url": "https://music.apple.com/us/album/i-gotta-feeling/1440768902?i=1440769310",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/5e/6a/885e6adb-f307-d849-a3e0-47280088b5a4/mzaf_12588254824919596992.plus.aac.p.m4a"
     },
     {
-     "id": "sp:1Jo0Zg7XlrA6z0mFTZVdkn",
-     "title": "Don't Stop The Music",
+     "id": "1472504156",
+     "title": "Don't Stop the Music",
      "artist": "Rihanna",
-     "album": null,
+     "album": "Good Girl Gone Bad",
      "durationMs": 267080,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/1Jo0Zg7XlrA6z0mFTZVdkn",
-     "preview": "https://p.scdn.co/mp3-preview/2ac14b43fe2451a70c07357ac675ade8da1f776c"
+     "url": "https://music.apple.com/us/album/dont-stop-the-music/1472503760?i=1472504156",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/10/01/8d100194-2bc8-99fa-9780-994066981f0c/mzaf_11241811293296927180.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2yPoXCs7BSIUrucMdK5PzV",
-     "title": "Umbrella",
-     "artist": "Rihanna, JAŸ-Z",
-     "album": null,
-     "durationMs": 275986,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2yPoXCs7BSIUrucMdK5PzV",
-     "preview": "https://p.scdn.co/mp3-preview/e58475d2391025fe032cba6b5282c71a6141223e"
+     "id": "1472503762",
+     "title": "Umbrella (feat. JAŸ-Z)",
+     "artist": "Rihanna",
+     "album": "Good Girl Gone Bad",
+     "durationMs": 275987,
+     "url": "https://music.apple.com/us/album/umbrella-feat-ja%C3%BF-z/1472503760?i=1472503762",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/92/9c/bc929c10-d2ef-914e-54ce-b797ee87e877/mzaf_3449749199481586765.plus.aac.p.m4a"
     },
     {
-     "id": "sp:7a86XRg84qjasly9f6bPSD",
+     "id": "486040195",
      "title": "We Are Young (feat. Janelle Monáe)",
-     "artist": "fun., Janelle Monáe",
-     "album": null,
-     "durationMs": 250626,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/7a86XRg84qjasly9f6bPSD",
-     "preview": "https://p.scdn.co/mp3-preview/71127da3ad33d0423fb257f079a2333caec0b0bf"
+     "artist": "Fun.",
+     "album": "Some Nights",
+     "durationMs": 250627,
+     "url": "https://music.apple.com/us/album/we-are-young-feat-janelle-mon%C3%A1e/486040153?i=486040195",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/a9/ed/63a9ede2-1823-d75f-7ae3-061b91790395/mzaf_17932545875589323048.plus.aac.p.m4a"
     },
     {
-     "id": "sp:7GQqj9jRtDkMp8zByehXQI",
-     "title": "Lady Marmalade - From \"Moulin Rouge\" Soundtrack",
-     "artist": "Christina Aguilera, Lil' Kim, Mýa, P!nk",
-     "album": null,
-     "durationMs": 264846,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/7GQqj9jRtDkMp8zByehXQI",
-     "preview": "https://p.scdn.co/mp3-preview/9477a8c4599e7ed1fde3941001ec385b5de19024"
+     "id": "1600808076",
+     "title": "Lady Marmalade (From \"Moulin Rouge\" Soundtrack)",
+     "artist": "Christina Aguilera, Lil' Kim, Mýa & P!nk",
+     "album": "00's Party Bangers",
+     "durationMs": 264847,
+     "url": "https://music.apple.com/us/album/lady-marmalade-from-moulin-rouge-soundtrack/1600807690?i=1600808076",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/eb/d8/9aebd818-4266-390e-cbdd-32ffb41aa603/mzaf_15128534098322002724.plus.aac.p.m4a"
     },
     {
-     "id": "sp:4NeOWqHmlrGRuBvsLJC9rL",
+     "id": "400946439",
      "title": "My Love (feat. T.I.)",
-     "artist": "Justin Timberlake, T.I.",
-     "album": null,
+     "artist": "Justin Timberlake",
+     "album": "FutureSex/LoveSounds (Deluxe Edition)",
      "durationMs": 276160,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/4NeOWqHmlrGRuBvsLJC9rL",
-     "preview": "https://p.scdn.co/mp3-preview/4dce4b08ddc56db1343a797719d04b727a213088"
+     "url": "https://music.apple.com/us/album/my-love-feat-t-i/400946401?i=400946439",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/f2/ec/a7f2ec11-47eb-1665-9cc3-d78c3fbcafdb/mzaf_16217457358228502699.plus.aac.p.m4a"
     },
     {
-     "id": "sp:0HPD5WQqrq7wPWR7P7Dw1i",
+     "id": "381237322",
      "title": "TiK ToK",
      "artist": "Kesha",
-     "album": null,
+     "album": "Animal (Expanded Edition)",
      "durationMs": 199693,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/0HPD5WQqrq7wPWR7P7Dw1i",
-     "preview": "https://p.scdn.co/mp3-preview/64365720909482d7f460492a49565a87e9969344"
+     "url": "https://music.apple.com/us/album/tik-tok/381237317?i=381237322",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/c4/5d/cac45d18-3920-16ab-33b9-5b85cc5e394b/mzaf_18125601085374059686.plus.aac.p.m4a"
     },
     {
-     "id": "sp:3LPLRNr58Z9Pn0clnEtkXb",
+     "id": "1801819750",
      "title": "Anxiety",
      "artist": "Doechii",
-     "album": null,
+     "album": "Alligator Bites Never Heal (Extended)",
      "durationMs": 249302,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/3LPLRNr58Z9Pn0clnEtkXb",
-     "preview": "https://p.scdn.co/mp3-preview/07cc65356ec19c8dbdd4f56e5eec4174a2d8848f"
+     "url": "https://music.apple.com/us/album/anxiety/1801819552?i=1801819750",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/d3/ab/85d3ab3f-e160-1aea-6182-27aae4d75b71/mzaf_3886153104518881489.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2xaaJcmvMOmpDbTwlWnjFh",
-     "title": "Alter Ego (with JT)",
-     "artist": "Doechii, JT",
-     "album": null,
+     "id": "1738071720",
+     "title": "Alter Ego",
+     "artist": "Doechii & JT",
+     "album": "Alter Ego - Single",
      "durationMs": 204094,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2xaaJcmvMOmpDbTwlWnjFh",
-     "preview": "https://p.scdn.co/mp3-preview/41976389b05f7c9e7967286faf4f1cb63dbea89c"
+     "url": "https://music.apple.com/us/album/alter-ego/1738071718?i=1738071720",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/91/a2/3f91a2c9-9397-222f-d593-265c8c7471ab/mzaf_1931094977030401932.plus.aac.p.m4a"
     },
     {
-     "id": "sp:5H1sKFMzDeMtXwND3V6hRY",
+     "id": "1824672652",
      "title": "JUMP",
      "artist": "BLACKPINK",
-     "album": null,
-     "durationMs": 164718,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/5H1sKFMzDeMtXwND3V6hRY",
-     "preview": "https://p.scdn.co/mp3-preview/15b036133f248d8ac8cb5098583d900d1b789bfe"
+     "album": "JUMP - Single",
+     "durationMs": 164719,
+     "url": "https://music.apple.com/us/album/jump/1824672650?i=1824672652",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/e5/22/c0e5223b-b169-bd10-5673-78a4a50ee9b1/mzaf_14292064936326881473.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2T8yuUKl1nhmtaIocqWo4i",
+     "id": "1848167528",
      "title": "Berghain",
-     "artist": "ROSALÍA, Björk, Yves Tumor",
-     "album": null,
+     "artist": "ROSALÍA, Björk & Yves Tumor",
+     "album": "LUX",
      "durationMs": 178853,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2T8yuUKl1nhmtaIocqWo4i",
-     "preview": "https://p.scdn.co/mp3-preview/5e4392849e9249bebf8fdf718e3227edc3a5cd79"
+     "url": "https://music.apple.com/us/album/berghain/1848167516?i=1848167528",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/fc/e9/97fce9c4-feb2-ab57-2de4-5898a770284e/mzaf_8647401501773731547.plus.aac.p.m4a"
     },
     {
-     "id": "sp:3sK8wGT43QFpWrvNQsrQya",
+     "id": "1787023936",
      "title": "DtMF",
      "artist": "Bad Bunny",
-     "album": null,
+     "album": "DeBÍ TiRAR MáS FOToS",
      "durationMs": 237117,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/3sK8wGT43QFpWrvNQsrQya",
-     "preview": "https://p.scdn.co/mp3-preview/e41ce6b82410d81c08baacca2a7169e5ace4287d"
+     "url": "https://music.apple.com/us/album/dtmf/1787022393?i=1787023936",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/ea/9c/d9ea9c1c-4b31-c448-0882-f9bae822e1fd/mzaf_3206041669449949150.plus.aac.p.m4a"
     },
     {
-     "id": "sp:3S4px9f4lceWdKf0gWciFu",
+     "id": "1162482549",
      "title": "Cheap Thrills",
      "artist": "Sia",
-     "album": null,
-     "durationMs": 211666,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/3S4px9f4lceWdKf0gWciFu",
-     "preview": "https://p.scdn.co/mp3-preview/8f68be41d70fa5c3a86eb1af87b2aaea5e303bec"
+     "album": "This Is Acting (Deluxe Version)",
+     "durationMs": 211667,
+     "url": "https://music.apple.com/us/album/cheap-thrills/1162482526?i=1162482549",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/61/ab/a661ab76-1046-6a65-0bd6-c9c0552a7f58/mzaf_15349844265528483258.plus.aac.p.m4a"
     },
     {
-     "id": "sp:0nrRP2bk19rLc0orkWPQk2",
+     "id": "1440872929",
      "title": "Wake Me Up",
      "artist": "Avicii",
-     "album": null,
-     "durationMs": 247426,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/0nrRP2bk19rLc0orkWPQk2",
-     "preview": "https://p.scdn.co/mp3-preview/231af03bbd2ec7f655575800e54a00633d7d9eac"
+     "album": "True",
+     "durationMs": 249688,
+     "url": "https://music.apple.com/us/album/wake-me-up/1440872730?i=1440872929",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/1e/60/681e601f-e1f2-4ebb-37de-adf00bdf57b6/mzaf_8266263075137964740.plus.aac.p.m4a"
     },
     {
-     "id": "sp:66hayvUbTotekKU3H4ta1f",
-     "title": "Where Are Ü Now (with Justin Bieber)",
-     "artist": "Jack Ü, Skrillex, Diplo, Justin Bieber",
-     "album": null,
-     "durationMs": 250285,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/66hayvUbTotekKU3H4ta1f",
-     "preview": "https://p.scdn.co/mp3-preview/baf97fea2e3e1c97092ac69426691b703d20d0e2"
+     "id": "971262282",
+     "title": "Where Are Ü Now (with Justin Bieber) [feat. Justin Bieber]",
+     "artist": "Jack Ü, Skrillex & Diplo",
+     "album": "Skrillex and Diplo present Jack Ü",
+     "durationMs": 250286,
+     "url": "https://music.apple.com/us/album/where-are-%C3%BC-now-with-justin-bieber-feat-justin-bieber/971262235?i=971262282",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/5d/69/9a5d6917-172a-63da-a911-aaa723ef0b21/mzaf_12979623525508345370.plus.aac.p.m4a"
     },
     {
-     "id": "sp:1P17dC1amhFzptugyAO7Il",
+     "id": "1440934255",
      "title": "Look What You Made Me Do",
      "artist": "Taylor Swift",
-     "album": null,
-     "durationMs": 211853,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/1P17dC1amhFzptugyAO7Il",
-     "preview": "https://p.scdn.co/mp3-preview/d84e23333b83d492e778d55447e2eb47d71415ee"
+     "album": "reputation",
+     "durationMs": 211859,
+     "url": "https://music.apple.com/us/album/look-what-you-made-me-do/1440933849?i=1440934255",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/26/64/3b26645a-2c49-f0c7-fa6d-be6ad83b0ae9/mzaf_4194244291813253017.plus.aac.p.m4a"
     },
     {
-     "id": "sp:2ekn2ttSfGqwhhate0LSR0",
+     "id": "1228739609",
      "title": "New Rules",
      "artist": "Dua Lipa",
-     "album": null,
+     "album": "Dua Lipa (Deluxe)",
      "durationMs": 209320,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/2ekn2ttSfGqwhhate0LSR0",
-     "preview": "https://p.scdn.co/mp3-preview/e4f2ca20fc8aea1eb592d613d7a4b4da6012eaa2"
+     "url": "https://music.apple.com/us/album/new-rules/1228739599?i=1228739609",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/19/d9/6e19d9ca-1321-1eea-e797-51d7ab5b56c2/mzaf_5898999508314966855.plus.aac.p.m4a"
     },
     {
-     "id": "sp:6j23yxl5Sktj2uvf9Yb3gK",
+     "id": "1848193024",
      "title": "WAP (feat. Megan Thee Stallion)",
-     "artist": "Cardi B, Megan Thee Stallion",
-     "album": null,
-     "durationMs": 187546,
-     "url": null,
-     "spotify": "https://open.spotify.com/track/6j23yxl5Sktj2uvf9Yb3gK",
-     "preview": "https://p.scdn.co/mp3-preview/0830b6a55be5ccafcf90457db2116739e54387da"
+     "artist": "Cardi B",
+     "album": "AM I THE DRAMA? (Beat Edition)",
+     "durationMs": 187547,
+     "url": "https://music.apple.com/us/album/wap-feat-megan-thee-stallion/1848192456?i=1848193024",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/17/58/8a175812-0eba-cd97-3a09-1c601020cf14/mzaf_12393112058521526166.plus.aac.p.m4a"
     }
    ],
    "error": null,
-   "readAt": "2026-12-14T13:39:17Z"
+   "readAt": "2026-12-14T14:49:47Z"
   }
  },
  "previews": {
-  "988084022": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/e2/72/bee272a9-eb2d-eddb-d4d5-93e10052172c/mzaf_17132327554722254804.plus.aac.p.m4a",
-  "563692541": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/50/49/855049dc-0439-9ec9-e2ca-1b16a455555d/mzaf_13042352118122449301.plus.aac.p.m4a",
+  "628093501": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/21/20/96212010-2fd8-f478-0f22-b45a81bcdb69/mzaf_8144608079540587771.plus.aac.p.m4a",
   "635113785": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/07/a1/b207a1df-62df-3258-9fd7-3fd9f8b67b19/mzaf_5593728652865244852.plus.aac.p.m4a",
-  "1455510947": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/72/fe/a572fe5c-ff52-118b-aa7c-38420995e132/mzaf_770525153220062015.plus.aac.p.m4a",
+  "563692541": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/50/49/855049dc-0439-9ec9-e2ca-1b16a455555d/mzaf_13042352118122449301.plus.aac.p.m4a",
   "381515553": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/5e/0a/925e0a0d-f33d-a493-f50a-2fa9bcbdd746/mzaf_352011344661116690.plus.aac.p.m4a",
-  "628093501": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/21/20/96212010-2fd8-f478-0f22-b45a81bcdb69/mzaf_8144608079540587771.plus.aac.p.m4a"
+  "988084022": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/e2/72/bee272a9-eb2d-eddb-d4d5-93e10052172c/mzaf_17132327554722254804.plus.aac.p.m4a",
+  "1455510947": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/72/fe/a572fe5c-ff52-118b-aa7c-38420995e132/mzaf_770525153220062015.plus.aac.p.m4a"
  }
 }
