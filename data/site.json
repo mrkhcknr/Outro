@@ -22,14 +22,15 @@
    "vibe": {
     "tags": [
      "String quartet",
+     "Chamber pop",
      "Alt rock",
-     "Electronica",
-     "Art rock"
+     "Art rock",
+     "Electronica"
     ],
     "line": "Familiar in disguise: Radiohead's alt rock and Kid A-era electronica, recast for string quartet.",
     "energy": "2 / 10",
     "when": "16:30–17:00",
-    "texture": "String quartet covers of alt rock, art rock and glitchy electronica (Idioteque, 15 Step)",
+    "texture": "Chamber-string arrangements of 90s alt rock, art rock, Kid A-era electronica and glitch (Idioteque, 15 Step), plus acoustic ballads (True Love Waits)",
     "notes": [
      "Motion Picture Soundtrack is held for the line-up cue"
     ]
@@ -183,14 +184,15 @@
    "vibe": {
     "tags": [
      "String quartet",
-     "Funk-pop covers",
+     "Minneapolis funk",
      "80s dance-pop",
+     "New wave",
      "Indie folk"
     ],
     "line": "Still in disguise, brighter: Prince's funk-pop, 80s dance-pop, indie folk and new wave, all in strings.",
     "energy": "3–4 / 10",
     "when": "17:30–18:15",
-    "texture": "String quartet, funk-pop and dance-pop covers",
+    "texture": "Quartet arrangements with pizzicato grooves: Prince's Minneapolis funk and synth-funk, power ballads (Purple Rain, Nothing Compares 2 U), 80s dance-pop (Madonna, MJ), new wave (The Cure, New Order), indie folk (Bon Iver)",
     "notes": [
      "Biggest singalongs last, maybe: Purple Rain, Like a Prayer"
     ]
@@ -227,29 +229,7 @@
     "texture": "Neo-classical film scores, synth-pop, indie pop, 70s soft rock, post-punk, Mandopop ballads, J-pop",
     "energy": "3 → 5 / 10",
     "when": "18:00–20:00",
-    "line": "Relaxed, melodic, under conversation.",
-    "arc": [
-     [
-      "~18:15",
-      "Entrance: Tonight, Tonight from 0:00"
-     ],
-     [
-      "Start",
-      "Neo-classical scores: Max Richter, Cloud Atlas, RADWIMPS"
-     ],
-     [
-      "Main course",
-      "Synth-pop and soft rock: Twin Shadow, M83, Utada, Fleetwood Mac"
-     ],
-     [
-      "Speeches",
-      "Low or silent"
-     ],
-     [
-      "19:40",
-      "Lift with indie pop and post-punk: MGMT, HAIM, CHVRCHES, New Order"
-     ]
-    ]
+    "line": "Relaxed, melodic, under conversation. Shape it as you like."
    },
    "moments": [
     {
