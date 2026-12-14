@@ -12,25 +12,29 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<!-- Hero = a lineup poster. The lineup is the menu. -->
 <header class="hero">
-  <div class="sign" aria-hidden="true">婚禮音樂</div>
-  <p class="kicker">Set list · for the DJ</p>
+  <div class="corner tl">Outro · Set list<br>for the DJ</div>
+  <div class="corner tr" id="h-date"></div>
+  <div class="hero-sign" aria-hidden="true">婚禮音樂</div>
   <h1 id="couple">Mark &amp; Robert</h1>
-  <p class="meta" id="meta"></p>
-  <p class="schedule" id="schedule"></p>
-  <div class="downloads">
+  <nav class="lineup" id="lineup" aria-label="Sections"></nav>
+  <div class="hero-dl">
     <a class="dl" href="setlist.pdf" download="Mark-Robert-set-list.pdf">↓ Set list PDF</a>
-    <a class="dl" href="setlist.csv" download="Mark-Robert-tracks.csv">↓ Tracks CSV</a>
+    <a class="dl alt" href="setlist.csv" download="Mark-Robert-tracks.csv">↓ Tracks CSV</a>
   </div>
+  <div class="corner bl" id="h-venue"></div>
+  <div class="corner br">16:30 to End</div>
 </header>
 
-<nav class="chips" id="nav" aria-label="Sections"></nav>
+<nav class="chips" id="nav" aria-label="Jump to section"></nav>
 
 <main id="main"><p class="loading">Loading…</p></main>
 
 <footer class="foot">
   <p id="synced"></p>
   <p>Listening and mood guide only. Mix from your own files: download local copies of everything you plan to play.</p>
+  <p class="foot-dl"><a href="setlist.pdf" download="Mark-Robert-set-list.pdf">↓ Set list PDF</a> · <a href="setlist.csv" download="Mark-Robert-tracks.csv">↓ Tracks CSV</a></p>
 </footer>
 
 <script type="module" src="assets/app.js"></script>

@@ -57,16 +57,30 @@ function trackRow(t, { tag, len, color }) {
   </li>`;
 }
 
+// Each section opens with its own poster: one colour field, one motif, condensed
+// signage title, small serif corner text, a vertical bilingual sign.
 function sectionHead(s) {
   return `
-  <div class="shead">
-    <span class="zh" aria-hidden="true">${h(s.zh)}</span>
-    <div>
-      <p class="no">${h(s.no)}</p>
-      <h2>${h(s.en)} <span class="zh-inline">${h(s.zh)}</span></h2>
-      <p class="where">${h(s.when)} · ${h(s.where)}</p>
-    </div>
-  </div>`;
+  <header class="poster p-${h(s.id)}">
+    <div class="motif" aria-hidden="true">${motif(s)}</div>
+    <div class="corner tl">${h(s.no)} · ${h(s.zh)}<br>${h(s.en)}</div>
+    <div class="corner tr">${h(s.when)}</div>
+    <span class="vsign" aria-hidden="true">${h(s.zh)}</span>
+    <h2><span class="pno">${h(s.no)}</span>${h(s.nav || s.en)}</h2>
+    <div class="corner bl">${h(s.where)}</div>
+    <div class="corner br">${s.kind === "board" ? "Inspiration only" : "Fixed · play as listed"}</div>
+  </header>`;
+}
+
+function motif(s) {
+  const word = h((s.nav || s.en).toUpperCase());
+  switch (s.id) {
+    case "ceremony": return `<span class="band">${"儀式 CEREMONY ".repeat(6)}</span>`;
+    case "entrance": return `<span class="diag">${(word + " 進場 ").repeat(6)}</span>`;
+    case "up": return `<span class="mirror">${"OUTRO ".repeat(8)}</span>`;
+    case "down": return `<span class="moon"></span>`;
+    default: return "";
+  }
 }
 
 function renderMoments(s) {
@@ -129,8 +143,11 @@ function renderBoard(s) {
 function render(model) {
   const { site } = model;
   document.getElementById("couple").textContent = site.event.couple;
-  document.getElementById("meta").textContent = `${site.event.date} · ${site.event.venue}`;
-  document.getElementById("schedule").textContent = site.event.schedule;
+  document.getElementById("h-date").innerHTML = h(site.event.date).replace(" ", "<br>");
+  document.getElementById("h-venue").textContent = site.event.venue;
+  document.getElementById("lineup").innerHTML = site.sections
+    .map((s) => `<a href="#${s.id}" style="--c:${s.color}"><small>${h(s.when)}</small>${h(s.en)}</a>`)
+    .join("");
 
   document.getElementById("nav").innerHTML = site.sections
     .map((s) => `<a href="#${s.id}" style="--c:${s.color}"><span>${h(s.no)}</span> ${h(s.nav || s.en)}</a>`)
