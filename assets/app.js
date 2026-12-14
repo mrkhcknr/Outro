@@ -74,7 +74,7 @@ function sectionHead(s) {
     <span class="vsign" aria-hidden="true">${h(s.zh)}</span>
     <h2><span class="pno">${h(s.no)}</span>${h(s.nav || s.en)}</h2>
     <div class="corner bl">${h(s.where)}</div>
-    <div class="corner br">${s.kind === "board" ? "Inspiration only" : s.kind === "playlist" ? "Fixed list · any order" : "Fixed · exact cues"}</div>
+    <div class="corner br">${s.kind === "board" ? "Inspiration only" : s.kind === "playlist" ? "Fixed songs · your sequence" : "Fixed · exact cues"}</div>
   </header>`;
 }
 
@@ -120,7 +120,7 @@ function playlistBlock(s, label) {
 }
 
 function renderPlaylist(s) {
-  return `${s.vibe ? vibeBlock(s.vibe) : ""}<p class="brief">${h(s.brief)}</p>${playlistBlock(s, "Fixed list · any order")}`;
+  return `${s.vibe ? vibeBlock(s.vibe) : ""}<p class="brief">${h(s.brief)}</p>${playlistBlock(s, "The songs · your sequence, remix freely")}`;
 }
 
 // Vibes: tags + one line up front, the fuller brief behind "+".
