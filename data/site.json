@@ -30,7 +30,8 @@
     "when": "16:30–17:00, guests arriving",
     "texture": "Strings only. No drums, no vocals.",
     "notes": [
-     "Guests half-recognise Weird Fishes, No Surprises",
+     "Guests half-recognise Weird Fishes, No Surprises, Let Down",
+     "Kid A-era cuts (Idioteque, Everything In Its Right Place) add a soft pulse",
      "Low and continuous",
      "Motion Picture Soundtrack is held back as the line-up cue"
     ]
@@ -184,17 +185,18 @@
    "vibe": {
     "tags": [
      "Strings",
-     "Pop covers",
-     "Prince in quartet"
+     "Prince in quartet",
+     "Pop covers"
     ],
-    "line": "Glasses up. Brighter covers people can hum: Prince, Madonna, Bon Iver, The Cure.",
+    "line": "Glasses up. Brighter covers people can hum: mostly Prince, plus Madonna, Gaga, Michael Jackson, Bon Iver, The Cure.",
     "energy": "3–4 / 10",
     "when": "17:30 to the entrance (~18:15)",
     "texture": "Same quartet, more rhythm",
     "notes": [
-     "Songs guests will name out loud",
+     "Half the list is Prince: Raspberry Beret, When Doves Cry, Purple Rain",
+     "Softer turns: Holocene, Pictures of You, Nothing Compares 2 U",
      "Your sequence; sample or remix freely",
-     "Idea: biggest singalongs (Purple Rain, Like a Prayer) last"
+     "Idea: biggest singalongs (Purple Rain, Like a Prayer, The Edge of Glory) last"
     ]
    }
   },
@@ -212,15 +214,14 @@
    "vibe": {
     "tags": [
      "Most accessible",
-     "Indie pop",
-     "Synth-pop",
-     "Strings"
+     "Film scores",
+     "Cinematic synth-pop",
+     "Post-punk classics"
     ],
-    "bpm": "Roughly 90–120",
-    "texture": "Cinematic indie, 80s synth-pop, strings",
+    "texture": "Film-score strings and piano, widescreen synths (M83), 80s post-punk (New Order, Joy Division), singalong pop",
     "energy": "3 → 5 / 10, under conversation",
     "when": "18:00–20:00",
-    "line": "The friendliest music of the night, for every table from grandparents to kids, still sounding like our party.",
+    "line": "The friendliest stretch of the night, for every table from grandparents to kids, still sounding like our party.",
     "arc": [
      [
       "~18:15",
@@ -228,26 +229,25 @@
      ],
      [
       "After",
-      "Six pairs seated, grooms' welcome, then ease into dinner"
+      "Six pairs seated, grooms' welcome, then ease in with the scores: Max Richter, Cloud Atlas, RADWIMPS"
      ],
      [
       "Main course",
-      "Warm, melodic, conversation volume"
+      "Warm and melodic: Twin Shadow, Years & Years, M83, Utada, Fleetwood Mac"
      ],
      [
       "19:00–19:40",
-      "Speeches: instrumental or near silent"
+      "Speeches: instrumental or near silent between toasts"
      ],
      [
       "19:40–20:00",
-      "Lift toward the after party"
+      "Lift toward the after party: MGMT, HAIM, CHVRCHES, New Order, Midnight City"
      ]
     ],
     "notes": [
-     "Most family-friendly stretch, with kids at the tables",
+     "Family favourites to lean on: Landslide, Castle on the Hill, Shallow, Cherish",
      "Still sounds like our party, not background music",
-     "Tonight, Tonight is for the entrance only",
-     "Board = colour swatch; your crate does the rest"
+     "Tonight, Tonight is for the entrance only"
     ]
    },
    "moments": [
@@ -313,7 +313,7 @@
     ],
     "notes": [
      "2–3 slow-dance breaks, 1–3 songs each (Slow board)",
-     "Early, Mark's world: Jamie xx and xx remixes (Four Tet, John Talabot), euphoric synth-pop (CHVRCHES, La Roux, New Order), female pop icons (Robyn, Whitney, Madonna, Gaga), Utada × Yaeji",
+     "Early, Mark's world: Jamie xx and xx remixes (Four Tet, John Talabot), female pop icons (Robyn, Whitney, Madonna, Gaga, Charli xcx), synth-pop (La Roux, New Order), Utada × Yaeji",
      "Late, Robert's world: his sets below; NYC's Zero Chill, Public Records, Signal"
     ]
    },
