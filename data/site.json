@@ -51,7 +51,7 @@
     {
      "no": "01",
      "zh": "伴郎伴娘進場",
-     "en": "Groomspeople processional",
+     "en": "Wedding party processional",
      "tracks": [
       {
        "tag": "PRE",
@@ -69,8 +69,10 @@
        "artist": "Vitamin String Quartet (orig. Sigur Rós)",
        "album": "Vitamin String Quartet Performs Sigur Rós",
        "apple": "https://music.apple.com/us/album/hopp%C3%ADpolla/628093491?i=628093501",
-       "status": "Under consideration, not final",
-       "from": "mark"
+       "status": "Song not final",
+       "from": "mark",
+       "cue": "Wedding party starts walking",
+       "note": "The processional: the wedding party walks in to this."
       }
      ]
     },
@@ -147,7 +149,7 @@
     "arc": [
      [
       "Processional",
-      "Groomspeople, quiet (Hoppípolla, not final)"
+      "Hoppípolla: the wedding party walks in"
      ],
      [
       "Mark",
