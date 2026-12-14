@@ -86,7 +86,7 @@ let out = `<div class="top"><p class="kick">Set list · for the DJ</p><h1>${h(si
 const b = site.briefing;
 if (b) {
   out += `<section class="brf">${head({ no: "★", en: b.en, zh: b.zh, when: "Start here", where: "For the DJ and the planner", color: "#ff3d2e" })}
-    <p class="brief">${h(b.intro)}</p><p class="brief">${h(b.crowd)}</p>
+    <p class="brief">${h(b.intro)}</p><p class="brief">${h(b.crowd)}</p>${b.balance ? `<p class="brief"><b>The balance:</b> ${h(b.balance)}</p>` : ""}
     <p class="lbl">How to read this</p><table>${b.howto.map(([k, v]) => `<tr><td style="width:30mm"><b>${h(k)}</b></td><td>${h(v)}</td></tr>`).join("")}</table>
     <p class="lbl">What we'd love from you</p><ol>${b.asks.map((a) => `<li>${h(a)}</li>`).join("")}</ol>
     <p class="lbl">Let's talk through (DJ + planner)</p><ul>${b.talk.map((a) => `<li>${h(a)}</li>`).join("")}</ul></section>`;
@@ -104,9 +104,10 @@ for (const s of site.sections) {
     const must = s.tracks.filter((t) => t.stars >= 2);
     if (must.length) out += `<p class="lbl">Must-play</p><p>${must.map((t) => `${h(t.title)} · ${h(t.artist)}`).join("; ")}</p>`;
     for (const [p, name] of [["mark", "Mark"], ["robert", "Robert"]]) {
-      const a = [...new Set(s.tracks.filter((t) => t.from === p).map((t) => t.artist))];
+      const a = [...new Set([...(s.references || []), ...s.tracks].filter((t) => t.from === p).map((t) => t.artist))];
       out += `<p class="lbl">Artists ${name} loves</p><p>${a.length ? a.map(h).join(" · ") : "Coming soon."}</p>`;
     }
+    if (s.references?.length) out += `<p class="lbl">Robert's reference sets (SoundCloud) · for the sound, not to play</p><ol>${s.references.map((r) => `<li>${h(r.artist)} · ${h(r.title)} · ${h(r.cue)}<br><small>${h(r.soundcloud)}</small></li>`).join("")}</ol>`;
     out += `<p class="lbl">Tracks we love · inspiration, not a set list</p>${listRows(s.tracks)}`;
   }
   out += `</section>`;

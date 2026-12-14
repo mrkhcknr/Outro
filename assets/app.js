@@ -53,7 +53,7 @@ function trackRow(t, { tag, len, color }) {
       <p class="links">
         ${t.apple || t.url ? `<a href="${h(t.apple || t.url)}" target="_blank" rel="noopener">Open in Apple Music ↗</a>` : t.soundcloud ? "" : `<span class="warn">No streaming link yet</span>`}
         ${t.spotify ? ` · <a href="${h(t.spotify)}" target="_blank" rel="noopener">Spotify ↗</a>` : ""}
-        ${t.soundcloud ? `${t.apple || t.url ? " · " : ""}<a href="${h(t.soundcloud)}" target="_blank" rel="noopener">SoundCloud ↗</a>${!t.apple && !t.url ? ` <span class="warn">SoundCloud only: download a local copy, it can vanish</span>` : ""}` : ""}
+        ${t.soundcloud ? `${t.apple || t.url ? " · " : ""}<a href="${h(t.soundcloud)}" target="_blank" rel="noopener">SoundCloud ↗</a>${!t.apple && !t.url && !t.ref ? ` <span class="warn">SoundCloud only: download a local copy, it can vanish</span>` : ""}` : ""}
       </p>
     </div>
   </li>`;
@@ -142,7 +142,8 @@ function vibeBlock(v) {
 }
 
 function renderBoard(s) {
-  const artistsOf = (p) => [...new Set(s.tracks.filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
+  const refs = s.references || [];
+  const artistsOf = (p) => [...new Set([...refs, ...s.tracks].filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
   const markArtists = artistsOf("mark"), robertArtists = artistsOf("robert");
   const must = s.tracks.filter((t) => t.stars >= 2);
   const v = s.vibe;
@@ -157,6 +158,7 @@ function renderBoard(s) {
       <div><p class="label"><i class="who m">M</i> Artists Mark loves</p><p class="artists">${markArtists.length ? markArtists.map(h).join(" · ") : `<span class="soon">Coming soon.</span>`}</p></div>
       <div><p class="label"><i class="who r">R</i> Artists Robert loves</p><p class="artists">${robertArtists.length ? robertArtists.map(h).join(" · ") : `<span class="soon">Robert's picks coming soon.</span>`}</p></div>
     </div></details>
+    ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets · for the sound, not to play</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: String(i + 1).padStart(2, "0"), len: t.cue, color: s.color })).join("")}</ol>` : ""}
     ${playlistBlock(s, "Tracks we love")}`;
 }
 
@@ -178,6 +180,7 @@ function renderBriefing(b) {
     <div class="sbody">
       <p class="brief lead">${h(b.intro)}</p>
       <p class="brief room"><b>The room:</b> ${h(b.crowd)}</p>
+      ${b.balance ? `<p class="brief room"><b>The balance:</b> ${h(b.balance)}</p>` : ""}
       <p class="label">How to read this site</p>
       <dl class="howto">${b.howto.map(([k, v]) => `<dt>${h(k)}</dt><dd>${h(v)}</dd>`).join("")}</dl>
       <p class="label">What we'd love from you</p>
