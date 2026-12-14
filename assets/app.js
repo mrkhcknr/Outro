@@ -143,7 +143,7 @@ function renderMoments(s) {
     )
     .join("");
   const ideas = s.ideasUrl
-    ? `<p class="aside">Still choosing? <a href="${h(s.ideasUrl)}" target="_blank" rel="noopener">Mark's ceremony ideas playlist ↗</a></p>`
+    ? `<p class="aside">Still choosing? <a href="${h(s.ideasUrl)}" target="_blank" rel="noopener">Mark's ceremony ideas playlist: Apple Music ↗</a>${s.ideasSpotify ? ` · <a href="${h(s.ideasSpotify)}" target="_blank" rel="noopener">Spotify ↗</a>` : ""}</p>`
     : "";
   return vibes + moments + ideas;
 }
