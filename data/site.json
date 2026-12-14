@@ -18,17 +18,16 @@
    "where": "Courtyard · Mirror Pool",
    "color": "#2fd4c4",
    "playlist": "welcome",
-   "brief": "Radiohead by string quartet, low, while guests arrive.",
+   "brief": "Radiohead in string quartet, low, while guests arrive.",
    "vibe": {
     "tags": [
-     "Chamber strings",
-     "Radiohead in quartet",
-     "Warm, low"
+     "String quartet",
+     "Art rock covers"
     ],
-    "line": "Radiohead in strings, background.",
+    "line": "Radiohead's art rock in string quartet, background.",
     "energy": "2 / 10",
     "when": "16:30–17:00",
-    "texture": "Strings only",
+    "texture": "String quartet, art rock covers",
     "notes": [
      "Motion Picture Soundtrack is held for the line-up cue"
     ]
@@ -136,14 +135,14 @@
    ],
    "vibe": {
     "tags": [
-     "Strings",
-     "Solo cello",
-     "Hushed, cinematic"
+     "String quartet",
+     "Baroque cello",
+     "Post-rock covers"
     ],
     "line": "Still and intimate. Every track is a cue.",
     "energy": "1–3 / 10",
     "when": "17:00–17:30, sunset",
-    "texture": "String quartet, solo cello",
+    "texture": "String quartet (Sigur Rós, Ben Folds covers), Bach solo cello",
     "arc": [
      [
       "Processional",
@@ -181,14 +180,15 @@
    "brief": "Same quartet, brighter. Sequence, sample or remix freely.",
    "vibe": {
     "tags": [
-     "Strings",
-     "Prince in quartet",
-     "Pop covers"
+     "String quartet",
+     "Funk-pop covers",
+     "80s dance-pop",
+     "Indie folk"
     ],
-    "line": "Glasses up: Prince, Madonna, Gaga, MJ in strings.",
+    "line": "Prince's funk-pop, 80s dance-pop (Madonna, MJ), indie folk (Bon Iver), new wave (The Cure), all in strings.",
     "energy": "3–4 / 10",
     "when": "17:30–18:15",
-    "texture": "Strings, more rhythm",
+    "texture": "String quartet, funk-pop and dance-pop covers",
     "notes": [
      "Biggest singalongs last, maybe: Purple Rain, Like a Prayer"
     ]
@@ -216,13 +216,13 @@
    "playlist": "dinner",
    "vibe": {
     "tags": [
-     "Relaxed",
-     "Film scores",
-     "Cinematic synth-pop",
-     "Post-punk classics",
+     "Neo-classical",
+     "Synth-pop",
+     "Indie pop",
+     "Post-punk",
      "Mandopop + J-pop"
     ],
-    "texture": "Film scores, synth-pop, post-punk, Mandopop",
+    "texture": "Neo-classical film scores, synth-pop, indie pop, 70s soft rock, post-punk, Mandopop ballads, J-pop",
     "energy": "3 → 5 / 10",
     "when": "18:00–20:00",
     "line": "Relaxed, melodic, under conversation.",
@@ -233,11 +233,11 @@
      ],
      [
       "Start",
-      "Scores: Max Richter, Cloud Atlas, RADWIMPS"
+      "Neo-classical scores: Max Richter, Cloud Atlas, RADWIMPS"
      ],
      [
       "Main course",
-      "Twin Shadow, M83, Utada, Fleetwood Mac"
+      "Synth-pop and soft rock: Twin Shadow, M83, Utada, Fleetwood Mac"
      ],
      [
       "Speeches",
@@ -245,7 +245,7 @@
      ],
      [
       "19:40",
-      "Lift: MGMT, HAIM, CHVRCHES, New Order"
+      "Lift with indie pop and post-punk: MGMT, HAIM, CHVRCHES, New Order"
      ]
     ]
    },
@@ -284,19 +284,20 @@
    "vibe": {
     "tags": [
      "Electro",
-     "House",
      "Techno",
-     "Pop samples",
-     "Slow-dance breaks"
+     "House",
+     "UK garage",
+     "Electropop",
+     "Dance-pop samples"
     ],
-    "line": "Zero Chill and Honcho electro, with pop sampled in. Accessible early, underground late.",
+    "line": "Electro and techno (Zero Chill, Honcho) cut with dance-pop samples. House early, techno late.",
     "energy": "6 → 9 / 10",
     "when": "20:00–23:30",
-    "texture": "Electro, house, techno, pop samples",
+    "texture": "Electro, techno, house, UK garage, electropop",
     "arc": [
      [
       "20:00",
-      "Accessible: house, pop edits"
+      "House, electropop, pop edits"
      ],
      [
       "21:00",
@@ -304,7 +305,7 @@
      ],
      [
       "21:15",
-      "Deeper electro, house"
+      "Electro, deep house"
      ],
      [
       "22:30",
@@ -312,8 +313,9 @@
      ]
     ],
     "notes": [
-     "Early: Jamie xx, Robyn, Madonna, La Roux, Utada × Yaeji",
-     "Late: Zero Chill, Honcho, Public Records, Signal",
+     "Early: house and UK garage (Jamie xx, Four Tet), electropop (Robyn, Charli xcx), synth-pop (La Roux), Utada × Yaeji",
+     "Late: electro and techno (Zero Chill, Honcho, Public Records, Signal)",
+     "Pop to sample: 2000s dance-pop and R&B (Gaga, Britney, Beyoncé, Rihanna)",
      "2–3 slow-dance breaks (Slow board)"
     ]
    },
@@ -395,23 +397,24 @@
    "playlist": "down",
    "vibe": {
     "tags": [
-     "Ballads",
-     "Indie slow-burn",
-     "Soft synth"
+     "Pop ballads",
+     "Folk",
+     "Indie",
+     "Post-punk"
     ],
     "bpm": "Mostly under 100",
-    "texture": "Ballads, cool indie",
+    "texture": "Pop ballads, folk, indie, post-punk",
     "energy": "2–4 / 10",
     "when": "2–3 breaks, or to close",
     "line": "Slow dances, a few short breaks.",
     "arc": [
      [
       "Ballads",
-      "Ed Sheeran, Gaga, Joni Mitchell"
+      "Pop ballads and folk: Ed Sheeran, Gaga, Joni Mitchell"
      ],
      [
       "Indie",
-      "Joy Division, LCD, The xx"
+      "Indie, post-punk, synth-pop: Joy Division, LCD, The xx"
      ]
     ]
    }
