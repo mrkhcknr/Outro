@@ -148,7 +148,7 @@ def main():
     failures = 0
     for key, src in sources.items():
         prev = previous.get("playlists", {}).get(key, {})
-        entry = {"url": src["url"], "spotify": src.get("spotify"), "soundcloud": src.get("soundcloud"), "name": prev.get("name"), "tracks": prev.get("tracks", []), "error": None}
+        entry = {"url": src["url"], "spotify": src.get("spotify"), "soundcloud": src.get("soundcloud"), "from": src.get("from"), "name": prev.get("name"), "tracks": prev.get("tracks", []), "error": None}
         try:
             name, tracks = read_playlist(src["url"])
             if not tracks:

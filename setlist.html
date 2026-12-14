@@ -46,6 +46,8 @@
   .vibe dd { margin: 0; }
   .vibe p { margin: 3px 0 0; }
   .lbl { font-size: 7pt; letter-spacing: .18em; text-transform: uppercase; color: #666; font-weight: 700; margin: 6px 0 1px; }
+  .who { display: inline-block; font: 900 6pt/9pt "Archivo"; font-stretch: 125%; width: 9pt; text-align: center; border: .6pt solid #111; margin-right: 4px; vertical-align: .5pt; }
+  .who.m { background: #111; color: #fff; }
   .foot { margin-top: 16px; color: #666; font-size: 8pt; border-top: .5pt solid #ccc; padding-top: 6px; }
   @media screen { body { background: #e8e8e4; } .wrap { background: #fff; padding: 14mm 13mm; margin: 16px auto; } }
 </style>
@@ -55,6 +57,7 @@
 <script type="module">
 import { loadModel, mmss } from "./assets/data.js";
 const h = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const who = (t) => (t.from === "robert" ? `<span class="who">R</span>` : t.from === "mark" ? `<span class="who m">M</span>` : "");
 const star = (n) => (n >= 2 ? "★★" : n === 1 ? "★" : "");
 
 function head(s) {
@@ -63,13 +66,13 @@ function head(s) {
 function fixedRows(tracks) {
   return `<table><tr><th>#</th><th>Track</th><th>Cue / note</th></tr>${tracks.map((t) => `
     <tr><td class="n">${h(t.tag)}</td>
-    <td><span class="tt">${h(t.title)}</span><br><span class="ar">${h(t.artist)}</span>${t.album ? `<br><span class="ar">${h(t.album)}</span>` : ""}</td>
+    <td>${who(t)}<span class="tt">${h(t.title)}</span><br><span class="ar">${h(t.artist)}</span>${t.album ? `<br><span class="ar">${h(t.album)}</span>` : ""}</td>
     <td>${t.cue ? `<span class="cue">${h(t.cue)}</span><br>` : ""}${t.status ? `<span class="st">${h(t.status)}</span><br>` : ""}<span class="note">${h(t.note || "")}</span></td></tr>`).join("")}</table>`;
 }
 function listRows(tracks) {
   return `<table>${tracks.map((t) => `
     <tr><td class="n">${String(t.pos).padStart(2, "0")}</td>
-    <td><span class="tt">${h(t.title)}</span> <span class="ar">· ${h(t.artist)}</span>${t.cue ? ` <span class="cue">${h(t.cue)}</span>` : ""}${t.note ? `<br><span class="note">${h(t.note)}</span>` : ""}</td>
+    <td>${who(t)}<span class="tt">${h(t.title)}</span> <span class="ar">· ${h(t.artist)}</span>${t.cue ? ` <span class="cue">${h(t.cue)}</span>` : ""}${t.note ? `<br><span class="note">${h(t.note)}</span>` : ""}</td>
     <td class="s">${star(t.stars)}</td><td class="len">${mmss(t.durationMs)}</td></tr>`).join("")}</table>`;
 }
 
@@ -77,7 +80,7 @@ const model = await loadModel();
 const { site } = model;
 let out = `<div class="top"><p class="kick">Set list · for the DJ</p><h1>${h(site.event.couple)}</h1>
   <p class="meta">${h(site.event.date)} · ${h(site.event.venue)}</p><p class="sched">${h(site.event.schedule)}</p>
-  <p class="legend">Fixed moments: play exactly as listed. Dinner and after party: inspiration only, you build the set. ★ Favourite · ★★ Must-play. Download local copies of everything.</p>${site.event.djAsk ? `<p class="legend"><b>One ask:</b> ${h(site.event.djAsk)}</p>` : ""}</div>`;
+  <p class="legend">Ceremony and entrance: exact tracks and cues. Cocktail hours: play from the list in any order. Dinner and after party: inspiration only, you build the set. ★ Favourite · ★★ Must-play. M = Mark's pick, R = Robert's pick. Download local copies of everything.</p>${site.event.djAsk ? `<p class="legend"><b>One ask:</b> ${h(site.event.djAsk)}</p>` : ""}</div>`;
 for (const s of site.sections) {
   out += `<section>${head(s)}`;
   if (s.kind === "moments") {
@@ -90,6 +93,10 @@ for (const s of site.sections) {
       <dl><dt>BPM</dt><dd>${h(v.bpm)}</dd><dt>Texture</dt><dd>${h(v.texture)}</dd><dt>Energy</dt><dd>${h(v.energy)}</dd><dt>When</dt><dd>${h(v.when)}</dd></dl><p>${h(v.text)}</p></div>`;
     const must = s.tracks.filter((t) => t.stars >= 2);
     if (must.length) out += `<p class="lbl">Must-play</p><p>${must.map((t) => `${h(t.title)} · ${h(t.artist)}`).join("; ")}</p>`;
+    for (const [p, name] of [["mark", "Mark"], ["robert", "Robert"]]) {
+      const a = [...new Set(s.tracks.filter((t) => t.from === p).map((t) => t.artist))];
+      out += `<p class="lbl">Artists ${name} loves</p><p>${a.length ? a.map(h).join(" · ") : "Coming soon."}</p>`;
+    }
     out += `<p class="lbl">Tracks we love · inspiration, not a set list</p>${listRows(s.tracks)}`;
   }
   out += `</section>`;

@@ -19,7 +19,7 @@
    "where": "Courtyard · Mirror Pool",
    "color": "#2fd4c4",
    "playlist": "welcome",
-   "brief": "Play the playlist in order. Vitamin String Quartet covers, mostly Radiohead. Background level: guests are arriving and talking."
+   "brief": "Play from this list in any order. Vitamin String Quartet covers, mostly Radiohead. Background level: guests are arriving and talking."
   },
   {
    "id": "ceremony",
@@ -45,7 +45,8 @@
        "album": "Strung Out On Kid A: VSQ Performs Radiohead",
        "apple": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022",
        "cue": "Right before the ceremony starts",
-       "note": "Cue for the wedding party to get ready and line up for the processional."
+       "note": "Cue for the wedding party to get ready and line up for the processional.",
+       "from": "mark"
       },
       {
        "tag": "1",
@@ -53,7 +54,8 @@
        "artist": "Vitamin String Quartet (orig. Sigur Rós)",
        "album": "Vitamin String Quartet Performs Sigur Rós",
        "apple": "https://music.apple.com/us/album/hopp%C3%ADpolla/628093491?i=628093501",
-       "status": "Under consideration, not final"
+       "status": "Under consideration, not final",
+       "from": "mark"
       }
      ]
     },
@@ -67,7 +69,8 @@
        "title": "The Luckiest",
        "artist": "Vitamin String Quartet (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest/635113396?i=635113785",
-       "note": "Primary. The VSQ version runs 4:51, longer than the walk: fade it out gently once Mark reaches the front."
+       "note": "Primary. The VSQ version runs 4:51, longer than the walk: fade it out gently once Mark reaches the front.",
+       "from": "mark"
       },
       {
        "tag": "ALT",
@@ -75,7 +78,8 @@
        "artist": "Benny Martin Piano (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest-piano-instrumental/563692538?i=563692541",
        "soundcloud": "https://on.soundcloud.com/CIavDQjWs9sQUhefo8",
-       "note": "Backup. Also on SoundCloud: download a local copy, don't stream it on the night."
+       "note": "Backup. Also on SoundCloud: download a local copy, don't stream it on the night.",
+       "from": "mark"
       }
      ]
     },
@@ -90,7 +94,8 @@
        "artist": "Yo-Yo Ma (comp. J.S. Bach)",
        "album": "Bach: Cello Suites Nos. 1-6, BWV 1007-1012 (2009 Remaster)",
        "apple": "https://music.apple.com/us/album/cello-suite-no-1-in-g-major-bwv-1007-i-pr%C3%A9lude/381515547?i=381515553",
-       "status": "Candidate 1 (leading), not final"
+       "status": "Candidate 1 (leading), not final",
+       "from": "robert"
       },
       {
        "tag": "2",
@@ -98,7 +103,8 @@
        "artist": "J.S. Bach Orchestra & Walter Rinaldi",
        "album": "Single",
        "apple": "https://music.apple.com/us/album/bach-orchestral-suite-in-d-major-no-3-bwv-1068-air/1638956427?i=1638956433",
-       "status": "Candidate 2, not final"
+       "status": "Candidate 2, not final",
+       "from": "robert"
       }
      ]
     },
@@ -116,7 +122,8 @@
         "title": "Kiss"
        },
        "cue": "Right after the kiss",
-       "note": "Last song of the ceremony. Leads into 17:30 cocktails."
+       "note": "Last song of the ceremony. Leads into 17:30 cocktails.",
+       "from": "mark"
       }
      ]
     }
@@ -133,7 +140,7 @@
    "where": "Courtyard",
    "color": "#ff5fa2",
    "playlist": "cocktails",
-   "brief": "Play the playlist in order. Vitamin String Quartet covers. A notch brighter than the welcome set: the ceremony is done, glasses up."
+   "brief": "Play from this list in any order. Vitamin String Quartet covers. A notch brighter than the welcome set: the ceremony is done, glasses up."
   },
   {
    "id": "entrance",
@@ -158,7 +165,8 @@
        "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)",
        "apple": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947",
        "cue": "Play from 0:00",
-       "note": "Don't skip the opening: the dramatic strings melody is the entrance."
+       "note": "Don't skip the opening: the dramatic strings melody is the entrance.",
+       "from": "mark"
       }
      ]
     }
@@ -242,5 +250,15 @@
     "text": "Two moods in one crate. The singalong ballads (Ed Sheeran, Lady Gaga, Joni Mitchell) are for arms-around-each-other moments; the indie side (Joy Division, LCD Soundsystem, The xx, Twin Shadow, Years & Years) is for a cooler, late-night comedown. Pick one lane per slow block rather than mixing them, and come back up out of the indie side, which bridges more easily."
    }
   }
- ]
+ ],
+ "people": {
+  "mark": {
+   "name": "Mark",
+   "mark": "M"
+  },
+  "robert": {
+   "name": "Robert",
+   "mark": "R"
+  }
+ }
 }

@@ -19,6 +19,7 @@ export async function loadModel() {
     ((pls[key] && pls[key].tracks) || []).map((t, i) => ({
       ...t,
       pos: i + 1,
+      from: (pls[key] && pls[key].from) || "mark", // who picked it; notes.json can override
       ...(extras[t.id] || {}),
     }));
 
@@ -47,10 +48,12 @@ export async function loadModel() {
           }
         }
         t.id = songId(t.apple);
+        t.from = t.from || "mark";
         Object.assign(t, extras[t.id] || {});
       }
     }
   }
+  site.people = site.people || { mark: { name: "Mark", mark: "M" }, robert: { name: "Robert", mark: "R" } };
   return { site, syncedAt: playlists && playlists.syncedAt };
 }
 
@@ -86,19 +89,20 @@ export function versionOf(title) {
 // A crate-prep / shopping list. Artist and Title first so it sorts and searches
 // cleanly in a spreadsheet or a store. BPM and Key stay blank unless verified
 // (notes.json bpm/key); never guessed.
+const who = (t) => (t.from === "robert" ? "Robert" : t.from === "mark" ? "Mark" : "");
 const scOnly = (t) => (t.soundcloud && !t.apple && !t.url ? "SoundCloud only: download a local copy." : "");
 
 export function toCsv(model) {
-  const rows = [["Artist", "Title", "Version / mix", "Album", "Length", "BPM", "Key", "Section", "When", "Role", "#", "Stars", "Cue", "Note", "Apple Music", "Spotify", "SoundCloud"]];
+  const rows = [["Artist", "Title", "Version / mix", "Album", "Length", "BPM", "Key", "Section", "When", "Role", "#", "Picked by", "Stars", "Cue", "Note", "Apple Music", "Spotify", "SoundCloud"]];
   const star = (n) => (n >= 2 ? "Must-play" : n === 1 ? "Favourite" : "");
   for (const s of model.site.sections) {
     for (const m of s.moments || []) {
       for (const t of m.tracks) {
-        rows.push([t.artist, t.title, versionOf(t.title), t.album || "", "", t.bpm || "", t.key || "", `${s.no} ${s.en}`, s.when, `Fixed: ${m.no} ${m.en}`, t.tag, star(t.stars), t.cue || "", [t.status, t.note, scOnly(t)].filter(Boolean).join(" "), t.apple || "", t.spotify || "", t.soundcloud || ""]);
+        rows.push([t.artist, t.title, versionOf(t.title), t.album || "", "", t.bpm || "", t.key || "", `${s.no} ${s.en}`, s.when, `Fixed: ${m.no} ${m.en}`, t.tag, who(t), star(t.stars), t.cue || "", [t.status, t.note, scOnly(t)].filter(Boolean).join(" "), t.apple || "", t.spotify || "", t.soundcloud || ""]);
       }
     }
     for (const t of s.tracks || []) {
-      rows.push([t.artist, t.title, versionOf(t.title), t.album || "", mmss(t.durationMs), t.bpm || "", t.key || "", `${s.no} ${s.en}`, s.when, s.kind === "board" ? "Inspiration" : "Fixed: playlist in order", t.pos, star(t.stars), t.cue || "", [t.note, scOnly(t)].filter(Boolean).join(" "), t.url || "", t.spotify || "", t.soundcloud || ""]);
+      rows.push([t.artist, t.title, versionOf(t.title), t.album || "", mmss(t.durationMs), t.bpm || "", t.key || "", `${s.no} ${s.en}`, s.when, s.kind === "board" ? "Inspiration" : "Fixed list: any order", t.pos, who(t), star(t.stars), t.cue || "", [t.note, scOnly(t)].filter(Boolean).join(" "), t.url || "", t.spotify || "", t.soundcloud || ""]);
     }
   }
   const esc = (v) => {

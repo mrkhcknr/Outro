@@ -39,7 +39,7 @@ function trackRow(t, { tag, len, color }) {
   <li class="track${t.stars >= 2 ? " must" : ""}">
     <button class="row" aria-expanded="false" ${embed ? `data-embed="${h(embed)}"` : ""} ${!t.apple && !t.url && t.soundcloud && t.startMs ? `data-start="${t.startMs}"` : ""}>
       <span class="tag">${h(tag)}</span>
-      <span class="ttl"><b>${h(t.title)}</b><small>${h(t.artist || t.resolvedArtist || "")}</small></span>
+      <span class="ttl"><b>${h(t.title)}</b><small>${who(t)}${h(t.artist || t.resolvedArtist || "")}</small></span>
       ${star ? `<span class="star" title="${t.stars >= 2 ? "Must-play" : "Favourite"}">${star}</span>` : ""}
       <span class="len">${h(len || "")}</span>
     </button>
@@ -59,6 +59,10 @@ function trackRow(t, { tag, len, color }) {
 
 // Each section opens with its own poster: one colour field, one motif, condensed
 // signage title, small serif corner text, a vertical bilingual sign.
+// Who picked it: a small letter badge, M or R, readable without colour.
+const who = (t) =>
+  t.from === "robert" ? `<i class="who r" title="Robert's pick">R</i>` : t.from === "mark" ? `<i class="who m" title="Mark's pick">M</i>` : "";
+
 function sectionHead(s) {
   return `
   <header class="poster p-${h(s.id)}">
@@ -68,7 +72,7 @@ function sectionHead(s) {
     <span class="vsign" aria-hidden="true">${h(s.zh)}</span>
     <h2><span class="pno">${h(s.no)}</span>${h(s.nav || s.en)}</h2>
     <div class="corner bl">${h(s.where)}</div>
-    <div class="corner br">${s.kind === "board" ? "Inspiration only" : "Fixed · play as listed"}</div>
+    <div class="corner br">${s.kind === "board" ? "Inspiration only" : s.kind === "playlist" ? "Fixed list · any order" : "Fixed · exact cues"}</div>
   </header>`;
 }
 
@@ -113,11 +117,12 @@ function playlistBlock(s, label) {
 }
 
 function renderPlaylist(s) {
-  return `<p class="brief">${h(s.brief)}</p>${playlistBlock(s, "Play in order")}`;
+  return `<p class="brief">${h(s.brief)}</p>${playlistBlock(s, "Fixed list · any order")}`;
 }
 
 function renderBoard(s) {
-  const artists = [...new Set(s.tracks.map((t) => t.artist).filter(Boolean))];
+  const artistsOf = (p) => [...new Set(s.tracks.filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
+  const markArtists = artistsOf("mark"), robertArtists = artistsOf("robert");
   const must = s.tracks.filter((t) => t.stars >= 2);
   const v = s.vibe;
   const vibe = v
@@ -136,7 +141,10 @@ function renderBoard(s) {
   return `
     ${vibe}
     ${must.length ? `<p class="label">Must-play ★★</p><p class="mustlist">${must.map((t) => `${h(t.title)} <small>${h(t.artist)}</small>`).join(" · ")}</p>` : ""}
-    ${artists.length ? `<p class="label">Artists we love</p><p class="artists">${artists.map(h).join(" · ")}</p>` : ""}
+    <div class="loves">
+      <div><p class="label"><i class="who m">M</i> Artists Mark loves</p><p class="artists">${markArtists.length ? markArtists.map(h).join(" · ") : `<span class="soon">Coming soon.</span>`}</p></div>
+      <div><p class="label"><i class="who r">R</i> Artists Robert loves</p><p class="artists">${robertArtists.length ? robertArtists.map(h).join(" · ") : `<span class="soon">Robert's picks coming soon.</span>`}</p></div>
+    </div>
     ${playlistBlock(s, "Tracks we love · inspiration, not a set list")}`;
 }
 
