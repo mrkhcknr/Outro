@@ -9,49 +9,87 @@
 <style>
   @page { size: A4; margin: 14mm 13mm 16mm; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 400 8.5pt/1.45 "JetBrains Mono", "Noto Sans TC", monospace; color: #111; background: #fff; }
-  .wrap { max-width: 186mm; margin: 0 auto; padding: 8mm 0; }
+  body { margin: 0; font: 400 8.5pt/1.45 "JetBrains Mono", "Noto Sans TC", monospace; color: #111; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .wrap { max-width: 186mm; margin: 0 auto; }
   h1, h2, h3, .t { font-family: "Archivo", "Noto Sans TC", sans-serif; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: .02em; }
-  .top { border-bottom: 3px solid #111; padding-bottom: 8px; margin-bottom: 4px; }
-  .top p { margin: 0; }
-  .kick { font-size: 8pt; letter-spacing: .3em; text-transform: uppercase; color: #666; }
-  h1 { font-size: 28pt; line-height: .95; margin: 4px 0; }
-  .meta { font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
-  .sched { color: #444; }
-  .legend { color: #666; font-size: 8pt; margin: 6px 0 0; }
-  section { margin-top: 14px; break-inside: auto; }
-  .sh { display: flex; align-items: baseline; gap: 8px; border-bottom: 1.5px solid #111; padding-bottom: 2px; break-after: avoid; }
-  .sh .no { font: 900 15pt/1 "Archivo"; font-stretch: 125%; border-left: 6px solid var(--c); padding-left: 6px; }
-  .sh h2 { font-size: 12pt; margin: 0; }
-  .sh .zh { font: 900 10pt "Noto Sans TC"; color: #444; }
-  .sh .w { margin-left: auto; font-size: 8pt; letter-spacing: .1em; text-transform: uppercase; color: #555; white-space: nowrap; }
-  .brief { margin: 5px 0; }
-  h3 { font-size: 9.5pt; margin: 8px 0 2px; break-after: avoid; }
+  p { margin: 0; }
+
+  /* Cover */
+  .cover { min-height: 250mm; display: flex; flex-direction: column; break-after: page; }
+  .cover .band { background: #0b0b0c; color: #fff; padding: 14mm 10mm 10mm; position: relative; overflow: hidden; }
+  .cover .band::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 9mm; background: linear-gradient(#2fd4c4, #ffc9a8, #ff5fa2, #ff6a2b, #b45cff, #3d7bff); }
+  .kick { font-size: 8pt; letter-spacing: .3em; text-transform: uppercase; color: #aaa; }
+  .cover h1 { font-size: 40pt; line-height: .92; margin: 6mm 0 4mm; }
+  .cover .meta { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 10pt; }
+  .cover .zhs { font: 900 11pt "Noto Sans TC"; color: #ccc; margin-top: 2mm; letter-spacing: .2em; }
+  .run { margin: 9mm 0 0; }
+  .run .row { display: grid; grid-template-columns: 6mm 18mm 1fr 14mm 34mm; align-items: baseline; gap: 3mm; padding: 2.4mm 0; border-bottom: .5pt solid #ccc; }
+  .run .row:first-child { border-top: 1.5pt solid #111; }
+  .run .sw { width: 4mm; height: 4mm; background: var(--c); align-self: center; }
+  .run .no { font: 900 10pt "Archivo"; font-stretch: 125%; }
+  .run .en { font: 900 11pt "Archivo"; font-stretch: 125%; text-transform: uppercase; }
+  .run .zh { font: 900 10pt "Noto Sans TC"; color: #555; }
+  .run .w { font-size: 8pt; color: #444; text-align: right; }
+  .key { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4mm 8mm; padding-top: 8mm; }
+  .key div { border-top: 1.5pt solid #111; padding-top: 2mm; }
+  .key b { display: block; font: 900 8pt "Archivo"; font-stretch: 125%; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 1mm; }
+
+  /* Sections: one per page */
+  section { break-before: page; }
+  .sh { display: grid; grid-template-columns: auto 1fr auto; align-items: end; gap: 0 5mm; background: #0b0b0c; color: #fff; padding: 6mm 7mm 5mm; border-left: 9mm solid var(--c); break-after: avoid; margin-bottom: 5mm; }
+  .sh .no { font: 900 26pt/0.9 "Archivo"; font-stretch: 125%; color: var(--c); }
+  .sh h2 { font-size: 17pt; line-height: 1; margin: 0; }
+  .sh .zh { font: 900 15pt/1 "Noto Sans TC"; color: var(--c); letter-spacing: .1em; }
+  .sh .w { grid-column: 2 / 4; margin-top: 2mm; font-size: 8pt; letter-spacing: .12em; text-transform: uppercase; color: #bbb; }
+  .brief { margin: 0 0 3mm; }
+  h3 { font-size: 10pt; margin: 6mm 0 1.5mm; padding-bottom: 1mm; border-bottom: 1.5pt solid #111; break-after: avoid; display: flex; gap: 3mm; align-items: baseline; }
+  h3 .mn { color: #fff; background: #111; padding: 0 2mm; font-size: 8.5pt; }
+  .moment { break-inside: avoid; }
   table { width: 100%; border-collapse: collapse; }
-  td, th { text-align: left; vertical-align: top; padding: 3px 4px; border-bottom: .5pt solid #ccc; }
-  th { font-size: 7pt; letter-spacing: .16em; text-transform: uppercase; color: #666; font-weight: 700; }
+  td, th { text-align: left; vertical-align: top; padding: 2mm 2mm; border-bottom: .5pt solid #ddd; }
+  th { font-size: 7pt; letter-spacing: .16em; text-transform: uppercase; color: #666; font-weight: 700; padding-bottom: 1mm; }
   tr { break-inside: avoid; }
   td.n { width: 9mm; font: 900 8.5pt "Archivo"; font-stretch: 125%; }
-  td.len { width: 11mm; text-align: right; font-variant-numeric: tabular-nums; color: #444; }
-  td.s { width: 8mm; }
   .tt { font-weight: 700; }
-  .ar { color: #444; }
-  .cue { display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: #111; color: #fff; padding: 1px 4px; margin: 1px 0; }
-  .st { display: inline-block; font-size: 7pt; letter-spacing: .1em; text-transform: uppercase; border: .5pt solid #888; color: #555; padding: 0 3px; }
+  .ar { color: #555; }
+  .cue { display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: #111; color: #fff; padding: 1px 5px; margin: 0 0 2px; }
+  .st { display: inline-block; font-size: 7pt; letter-spacing: .1em; text-transform: uppercase; border: .5pt solid #888; color: #555; padding: 0 3px; margin-bottom: 2px; }
   .note { color: #333; }
-  .vibe { border-left: 3px solid var(--c); padding: 2px 0 2px 8px; margin: 6px 0; break-inside: avoid; }
-  .vibe .tags { font: 900 8.5pt "Archivo"; font-stretch: 125%; text-transform: uppercase; letter-spacing: .04em; }
-  .vibe dl { display: grid; grid-template-columns: 18mm 1fr; gap: 1px 6px; margin: 4px 0; }
-  .vibe dt { font-size: 7pt; letter-spacing: .14em; text-transform: uppercase; color: #666; font-weight: 700; padding-top: 1pt; }
+
+  /* Vibe */
+  .vibe { background: color-mix(in srgb, var(--c) 9%, #fff); border-left: 2mm solid var(--c); padding: 4mm 5mm; margin: 0 0 4mm; break-inside: avoid; }
+  .vibe .tags { font: 900 9pt "Archivo"; font-stretch: 125%; text-transform: uppercase; letter-spacing: .04em; }
+  .vibe .line { font-weight: 700; margin-top: 1.5mm; }
+  .vibe dl { display: grid; grid-template-columns: 16mm 1fr; gap: 1.2mm 4mm; margin: 3mm 0 0; }
+  .vibe dt, .lbl { font-size: 7pt; letter-spacing: .16em; text-transform: uppercase; color: #666; font-weight: 700; padding-top: 1pt; }
   .vibe dd { margin: 0; }
-  .vibe p { margin: 3px 0 0; }
-  .lbl { font-size: 7pt; letter-spacing: .18em; text-transform: uppercase; color: #666; font-weight: 700; margin: 6px 0 1px; }
+  .vibe .arc { margin-top: 3mm; }
+  .vibe .arc td { border-bottom: .5pt solid color-mix(in srgb, var(--c) 30%, #fff); padding: 1.3mm 2mm 1.3mm 0; }
+  .vibe .arc td:first-child { width: 34mm; font-weight: 700; }
+  .vibe ul { margin: 3mm 0 0; }
+  .lbl { margin: 5mm 0 1.5mm; padding-bottom: 1mm; border-bottom: .5pt solid #bbb; break-after: avoid; }
   .who { display: inline-block; font: 900 6pt/9pt "Archivo"; font-stretch: 125%; width: 9pt; text-align: center; border: .6pt solid #111; margin-right: 4px; vertical-align: .5pt; }
   .who.m { background: #111; color: #fff; }
-  ol, ul { margin: 2px 0 4px; padding-left: 6mm; } li { margin: 0 0 2px; }
-  .brf { break-after: page; }
-  .foot { margin-top: 16px; color: #666; font-size: 8pt; border-top: .5pt solid #ccc; padding-top: 6px; }
-  @media screen { body { background: #e8e8e4; } .wrap { background: #fff; padding: 14mm 13mm; margin: 16px auto; } }
+  ol, ul { margin: 1mm 0 2mm; padding-left: 5mm; } li { margin: 0 0 1.2mm; }
+  .artists { line-height: 1.6; }
+
+  /* Track lists: two columns, no numbering */
+  .tl { columns: 2; column-gap: 7mm; column-rule: .5pt solid #e2e2e2; }
+  .tl.one { columns: 1; }
+  .tr { break-inside: avoid; display: grid; grid-template-columns: 1fr auto; gap: 0 2mm; padding: 1.4mm 0; border-bottom: .5pt solid #e6e6e6; }
+  .tr .ar { display: block; }
+  .tr .m { text-align: right; color: #555; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tr .note { grid-column: 1 / 3; font-size: 7.5pt; }
+  .must { border: 1.5pt solid #111; padding: 2.5mm 4mm; margin: 0 0 2mm; }
+  .refs li { break-inside: avoid; }
+  .refs small { color: #666; word-break: break-all; }
+
+  /* Briefing */
+  .ht td:first-child { width: 30mm; font-weight: 700; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; }
+
+  .foot { margin-top: 8mm; color: #666; font-size: 7.5pt; border-top: .5pt solid #ccc; padding-top: 2mm; }
+  @media screen { body { background: #e8e8e4; } .wrap { background: #fff; padding: 14mm 13mm; margin: 16px auto; } section { margin-top: 20mm; } }
 </style>
 </head>
 <body>
@@ -63,52 +101,63 @@ const who = (t) => (t.from === "robert" ? `<span class="who">R</span>` : t.from 
 const star = (n) => (n >= 2 ? "★★" : n === 1 ? "★" : "");
 
 function head(s) {
-  return `<div class="sh" style="--c:${s.color}"><span class="no">${h(s.no)}</span><h2>${h(s.en)}</h2><span class="zh">${h(s.zh)}</span><span class="w">${h(s.when)} · ${h(s.where)}</span></div>`;
+  return `<div class="sh" style="--c:${s.color}"><span class="no">${h(s.no)}</span><h2>${h(s.en)}</h2><span class="zh">${h(s.zh)}</span><span class="w">${h(s.when)}${s.where ? ` · ${h(s.where)}` : ""}</span></div>`;
 }
 function fixedRows(tracks) {
-  return `<table><tr><th>#</th><th>Track</th><th>Cue / note</th></tr>${tracks.map((t) => `
+  return `<table><tr><th>#</th><th style="width:48%">Track</th><th>Cue / note</th></tr>${tracks.map((t) => `
     <tr><td class="n">${h(t.tag)}</td>
     <td>${who(t)}<span class="tt">${h(t.title)}</span><br><span class="ar">${h(t.artist)}</span>${t.album ? `<br><span class="ar">${h(t.album)}</span>` : ""}</td>
     <td>${t.cue ? `<span class="cue">${h(t.cue)}</span><br>` : ""}${t.status ? `<span class="st">${h(t.status)}</span><br>` : ""}<span class="note">${h(t.note || "")}</span></td></tr>`).join("")}</table>`;
 }
 function listRows(tracks) {
-  return `<table>${tracks.map((t) => `
-    <tr>
-    <td>${who(t)}<span class="tt">${h(t.title)}</span> <span class="ar">· ${h(t.artist)}</span>${t.cue ? ` <span class="cue">${h(t.cue)}</span>` : ""}${t.note ? `<br><span class="note">${h(t.note)}</span>` : ""}</td>
-    <td class="s">${star(t.stars)}</td><td class="len">${mmss(t.durationMs)}</td></tr>`).join("")}</table>`;
+  return `<div class="tl${tracks.length < 8 ? " one" : ""}">${tracks.map((t) => `
+    <div class="tr"><div>${who(t)}<span class="tt">${h(t.title)}</span>${t.cue ? ` <span class="cue">${h(t.cue)}</span>` : ""}<span class="ar">${h(t.artist)}</span></div>
+    <div class="m">${star(t.stars)} ${mmss(t.durationMs)}</div>${t.note ? `<div class="note">${h(t.note)}</div>` : ""}</div>`).join("")}</div>`;
+}
+function vibeBlock(s) {
+  const v = s.vibe;
+  if (!v) return "";
+  return `<div class="vibe" style="--c:${s.color}"><div class="tags">${v.tags.map(h).join(" · ")}</div>${v.line ? `<p class="line">${h(v.line)}</p>` : ""}
+    <dl>${v.energy ? `<dt>Energy</dt><dd>${h(v.energy)}</dd>` : ""}${v.when ? `<dt>When</dt><dd>${h(v.when)}</dd>` : ""}${v.texture ? `<dt>Sound</dt><dd>${h(v.texture)}</dd>` : ""}${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}</dl>
+    ${v.arc ? `<p class="lbl" style="margin-top:3mm">Flow</p><table class="arc">${v.arc.map(([t, x]) => `<tr><td>${h(t)}</td><td>${h(x)}</td></tr>`).join("")}</table>` : ""}
+    ${v.notes?.length ? `<p class="lbl" style="margin-top:3mm">Notes</p><ul>${v.notes.map((x) => `<li>${h(x)}</li>`).join("")}</ul>` : ""}</div>`;
 }
 
 const model = await loadModel();
 const { site } = model;
-let out = `<div class="top"><p class="kick">Set list · for the DJ</p><h1>${h(site.event.couple)}</h1>
-  <p class="meta">${h(site.event.date)} · ${h(site.event.venue)}</p><p class="sched">${h(site.event.schedule)}</p>
-  <p class="legend">Ceremony and entrance: exact tracks and cues. Cocktail hours: use these songs, in your own sequence, sampled or remixed if you like. Dinner and after party: our taste, your set. ★ Favourite · ★★ Must-play. M = Mark's pick, R = Robert's pick.</p></div>`;
+const ev = site.event;
+let out = `<div class="cover"><div class="band"><p class="kick">Set list · for the DJ</p><h1>${h(ev.couple)}</h1>
+  <p class="meta">${h(ev.date)} · ${h(ev.venue)}</p><p class="zhs">婚禮 · 音樂</p></div>
+  <div class="run">${site.sections.map((s) => `<div class="row" style="--c:${s.color}"><span class="sw"></span><span class="no">${h(s.no)}</span><span class="en">${h(s.en)}</span><span class="zh">${h(s.zh)}</span><span class="w">${h(s.when)}</span></div>`).join("")}</div>
+  <div class="key">
+    <div><b>Ceremony + wedding party entrance</b>Exact tracks and cues.</div>
+    <div><b>Cocktail hours</b>Use these songs, in your own sequence, sampled or remixed if you like.</div>
+    <div><b>Dinner + after party</b>Our taste, your set. Lists are inspiration, not a running order.</div>
+    <div><b>Marks</b>★ Favourite · ★★ Must-play · <span class="who m">M</span>Mark's pick · <span class="who">R</span>Robert's pick</div>
+  </div></div>`;
 const b = site.briefing;
 if (b) {
   out += `<section class="brf">${head({ no: "★", en: b.en, zh: b.zh, when: "Start here", where: "For the DJ and the planner", color: "#ff3d2e" })}
     <p class="brief">${h(b.intro)}</p><p class="brief">${h(b.crowd)}</p>${b.balance ? `<p class="brief"><b>The balance:</b> ${h(b.balance)}</p>` : ""}
-    <p class="lbl">How to read this</p><table>${b.howto.map(([k, v]) => `<tr><td style="width:30mm"><b>${h(k)}</b></td><td>${h(v)}</td></tr>`).join("")}</table>
-    <p class="lbl">What we'd love from you</p><ol>${b.asks.map((a) => `<li>${h(a)}</li>`).join("")}</ol>
-    <p class="lbl">Let's talk through (DJ + planner)</p><ul>${b.talk.map((a) => `<li>${h(a)}</li>`).join("")}</ul></section>`;
+    <p class="lbl">How to read this</p><table class="ht">${b.howto.map(([k, v]) => `<tr><td>${h(k)}</td><td>${h(v)}</td></tr>`).join("")}</table>
+    <div class="two"><div><p class="lbl">What we'd love from you</p><ol>${b.asks.map((a) => `<li>${h(a)}</li>`).join("")}</ol></div>
+    <div><p class="lbl">Let's talk through (DJ + planner)</p><ul>${b.talk.map((a) => `<li>${h(a)}</li>`).join("")}</ul></div></div></section>`;
 }
 for (const s of site.sections) {
-  out += `<section>${head(s)}`;
-  const v = s.vibe;
-  if (v) out += `<div class="vibe" style="--c:${s.color}"><div class="tags">${v.tags.map(h).join(" · ")}</div>${v.line ? `<p><b>${h(v.line)}</b></p>` : ""}
-      <dl>${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}${v.texture ? `<dt>Sound</dt><dd>${h(v.texture)}</dd>` : ""}<dt>Energy</dt><dd>${h(v.energy)}</dd><dt>When</dt><dd>${h(v.when)}</dd></dl>${v.arc ? `<table class="arc">${v.arc.map(([t, x]) => `<tr><td style="width:30mm"><b>${h(t)}</b></td><td>${h(x)}</td></tr>`).join("")}</table>` : ""}${v.notes ? `<ul>${v.notes.map((x) => `<li>${h(x)}</li>`).join("")}</ul>` : ""}</div>`;
+  out += `<section id="${h(s.id)}">${head(s)}${vibeBlock(s)}`;
   if (s.kind === "moments") {
-    for (const m of s.moments) out += `<h3>${h(m.no)} · ${h(m.en)}</h3>${fixedRows(m.tracks)}`;
+    for (const m of s.moments) out += `<div class="moment"><h3><span class="mn">${h(m.no)}</span>${h(m.en)}</h3>${fixedRows(m.tracks)}</div>`;
   } else if (s.kind === "playlist") {
-    out += `<p class="brief">${h(s.brief)}</p>${listRows(s.tracks)}`;
+    out += `${s.brief ? `<p class="brief">${h(s.brief)}</p>` : ""}<p class="lbl">The songs · any order</p>${listRows(s.tracks)}`;
   } else {
-    for (const m of s.moments || []) out += `<h3>Fixed · ${h(m.en)}</h3>${fixedRows(m.tracks)}`;
+    for (const m of s.moments || []) out += `<div class="moment"><h3><span class="mn">Fixed</span>${h(m.en)}</h3>${fixedRows(m.tracks)}</div>`;
     const must = s.tracks.filter((t) => t.stars >= 2);
-    if (must.length) out += `<p class="lbl">Must-play</p><p>${must.map((t) => `${h(t.title)} · ${h(t.artist)}`).join("; ")}</p>`;
+    if (must.length) out += `<p class="lbl">Must-play ★★</p><div class="must">${must.map((t) => `<b>${h(t.title)}</b> · ${h(t.artist)}`).join("<br>")}</div>`;
     for (const [p, name] of (s.id === "up" ? [["robert", "Robert"], ["mark", "Mark"]] : [["mark", "Mark"], ["robert", "Robert"]])) {
       const a = [...new Set([...(s.references || []), ...s.tracks].filter((t) => t.from === p).map((t) => t.artist))];
-      out += `<p class="lbl">Artists ${name} loves</p><p>${a.length ? a.map(h).join(" · ") : "Coming soon."}</p>`;
+      out += `<p class="lbl">Artists ${name} loves</p><p class="artists">${a.length ? a.map(h).join(" · ") : "Coming soon."}</p>`;
     }
-    if (s.references?.length) out += `<p class="lbl">Robert's reference sets (SoundCloud)</p><ol>${s.references.map((r) => `<li>${h(r.artist)} · ${h(r.title)} · ${h(r.cue)}<br><small>${h(r.soundcloud)}</small></li>`).join("")}</ol>`;
+    if (s.references?.length) out += `<p class="lbl">Robert's reference sets (SoundCloud)</p><ul class="refs">${s.references.map((r) => `<li><b>${h(r.artist)}</b> · ${h(r.title)} · ${h(r.cue)}<br><small>${h(r.soundcloud)}</small></li>`).join("")}</ul>`;
     out += `<p class="lbl">Tracks we love · inspiration, not a set list</p>${listRows(s.tracks)}`;
   }
   out += `</section>`;

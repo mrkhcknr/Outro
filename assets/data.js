@@ -38,6 +38,7 @@ export async function loadModel() {
     }
     if (s.ideasPlaylist) {
       s.ideasUrl = (pls[s.ideasPlaylist] || {}).url || null;
+      s.ideasSpotify = (pls[s.ideasPlaylist] || {}).spotify || null;
     }
     for (const m of s.moments || []) {
       for (const t of m.tracks) {

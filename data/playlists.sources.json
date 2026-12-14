@@ -1,26 +1,32 @@
 {
  "welcome": {
   "url": "https://music.apple.com/us/playlist/wedding-welcome-cocktails/pl.u-MDojTe6Nr21",
-  "from": "mark"
+  "from": "mark",
+  "spotify": "https://open.spotify.com/playlist/1Mo5dUEqB9ZKXTbYr56JEY"
  },
  "ceremony": {
   "url": "https://music.apple.com/us/playlist/wedding-ceremony-ideas/pl.u-MDeWFe6Nr21",
-  "from": "mark"
+  "from": "mark",
+  "spotify": "https://open.spotify.com/playlist/6pdzx1Afau4oQFlqDCYlsa"
  },
  "cocktails": {
   "url": "https://music.apple.com/us/playlist/wedding-cocktails-post-ceremony/pl.u-06lWCJK4b2k",
-  "from": "mark"
+  "from": "mark",
+  "spotify": "https://open.spotify.com/playlist/495P137Vop7KIbUeDEVwyz"
  },
  "dinner": {
   "url": "https://music.apple.com/us/playlist/wedding-reception-dinner/pl.u-EdMdCv4Vx9k",
-  "from": "mark"
+  "from": "mark",
+  "spotify": "https://open.spotify.com/playlist/7rNakM7VKxB0zyaB4WWWhN"
  },
  "up": {
   "url": "https://music.apple.com/us/playlist/wedding-after-party-tracks-to-sample/pl.u-Edv4Tv4Vx9k",
-  "from": "mark"
+  "from": "mark",
+  "spotify": "https://open.spotify.com/playlist/6YDxTlzCkBMuSj1RuAl6Ju"
  },
  "down": {
   "url": "https://music.apple.com/us/playlist/wedding-after-party-slow-tracks/pl.u-XkYrTB5XqoM",
-  "from": "mark"
+  "from": "mark",
+  "spotify": "https://open.spotify.com/playlist/4HF1RmtxRxF9aLryp3pIUA"
  }
 }
