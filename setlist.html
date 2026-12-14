@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mark &amp; Robert · Set list for the DJ</title>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;700&family=Squada+One&family=Noto+Sans+TC:wght@500;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 14mm 13mm 16mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 400 9.5pt/1.4 "Raleway", "Noto Sans TC", sans-serif; color: #111; background: #fff; }
+  .wrap { max-width: 186mm; margin: 0 auto; padding: 8mm 0; }
+  h1, h2, h3, .t { font-family: "Squada One", "Noto Sans TC", sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: .02em; }
+  .top { border-bottom: 3px solid #111; padding-bottom: 8px; margin-bottom: 4px; }
+  .top p { margin: 0; }
+  .kick { font-size: 8pt; letter-spacing: .3em; text-transform: uppercase; color: #666; }
+  h1 { font-size: 34pt; line-height: .95; margin: 4px 0; }
+  .meta { font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+  .sched { color: #444; }
+  .legend { color: #666; font-size: 8pt; margin: 6px 0 0; }
+  section { margin-top: 14px; break-inside: auto; }
+  .sh { display: flex; align-items: baseline; gap: 8px; border-bottom: 1.5px solid #111; padding-bottom: 2px; break-after: avoid; }
+  .sh .no { font: 400 18pt/1 "Squada One"; border-left: 6px solid var(--c); padding-left: 6px; }
+  .sh h2 { font-size: 15pt; margin: 0; }
+  .sh .zh { font: 900 10pt "Noto Sans TC"; color: #444; }
+  .sh .w { margin-left: auto; font-size: 8pt; letter-spacing: .1em; text-transform: uppercase; color: #555; white-space: nowrap; }
+  .brief { margin: 5px 0; }
+  h3 { font-size: 11pt; margin: 8px 0 2px; break-after: avoid; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { text-align: left; vertical-align: top; padding: 3px 4px; border-bottom: .5pt solid #ccc; }
+  th { font-size: 7pt; letter-spacing: .16em; text-transform: uppercase; color: #666; font-weight: 700; }
+  tr { break-inside: avoid; }
+  td.n { width: 9mm; font: 400 10pt "Squada One"; }
+  td.len { width: 11mm; text-align: right; font-variant-numeric: tabular-nums; color: #444; }
+  td.s { width: 8mm; }
+  .tt { font-weight: 700; }
+  .ar { color: #444; }
+  .cue { display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: #111; color: #fff; padding: 1px 4px; margin: 1px 0; }
+  .st { display: inline-block; font-size: 7pt; letter-spacing: .1em; text-transform: uppercase; border: .5pt solid #888; color: #555; padding: 0 3px; }
+  .note { color: #333; }
+  .vibe { border-left: 3px solid var(--c); padding: 2px 0 2px 8px; margin: 6px 0; break-inside: avoid; }
+  .vibe .tags { font: 400 10pt "Squada One"; text-transform: uppercase; letter-spacing: .04em; }
+  .vibe dl { display: grid; grid-template-columns: 18mm 1fr; gap: 1px 6px; margin: 4px 0; }
+  .vibe dt { font-size: 7pt; letter-spacing: .14em; text-transform: uppercase; color: #666; font-weight: 700; padding-top: 1pt; }
+  .vibe dd { margin: 0; }
+  .vibe p { margin: 3px 0 0; }
+  .lbl { font-size: 7pt; letter-spacing: .18em; text-transform: uppercase; color: #666; font-weight: 700; margin: 6px 0 1px; }
+  .foot { margin-top: 16px; color: #666; font-size: 8pt; border-top: .5pt solid #ccc; padding-top: 6px; }
+  @media screen { body { background: #e8e8e4; } .wrap { background: #fff; padding: 14mm 13mm; margin: 16px auto; } }
+</style>
+</head>
+<body>
+<div class="wrap" id="root">Loading…</div>
+<script type="module">
+import { loadModel, mmss } from "./assets/data.js";
+const h = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const star = (n) => (n >= 2 ? "★★" : n === 1 ? "★" : "");
+
+function head(s) {
+  return `<div class="sh" style="--c:${s.color === "#f2f2ec" ? "#111" : s.color}"><span class="no">${h(s.no)}</span><h2>${h(s.en)}</h2><span class="zh">${h(s.zh)}</span><span class="w">${h(s.when)} · ${h(s.where)}</span></div>`;
+}
+function fixedRows(tracks) {
+  return `<table><tr><th>#</th><th>Track</th><th>Cue / note</th></tr>${tracks.map((t) => `
+    <tr><td class="n">${h(t.tag)}</td>
+    <td><span class="tt">${h(t.title)}</span><br><span class="ar">${h(t.artist)}</span>${t.album ? `<br><span class="ar">${h(t.album)}</span>` : ""}</td>
+    <td>${t.cue ? `<span class="cue">${h(t.cue)}</span><br>` : ""}${t.status ? `<span class="st">${h(t.status)}</span><br>` : ""}<span class="note">${h(t.note || "")}</span></td></tr>`).join("")}</table>`;
+}
+function listRows(tracks) {
+  return `<table>${tracks.map((t) => `
+    <tr><td class="n">${String(t.pos).padStart(2, "0")}</td>
+    <td><span class="tt">${h(t.title)}</span> <span class="ar">· ${h(t.artist)}</span>${t.cue ? ` <span class="cue">${h(t.cue)}</span>` : ""}${t.note ? `<br><span class="note">${h(t.note)}</span>` : ""}</td>
+    <td class="s">${star(t.stars)}</td><td class="len">${mmss(t.durationMs)}</td></tr>`).join("")}</table>`;
+}
+
+const model = await loadModel();
+const { site } = model;
+let out = `<div class="top"><p class="kick">Set list · for the DJ</p><h1>${h(site.event.couple)}</h1>
+  <p class="meta">${h(site.event.date)} · ${h(site.event.venue)}</p><p class="sched">${h(site.event.schedule)}</p>
+  <p class="legend">Fixed moments: play exactly as listed. Dinner and after party: inspiration only, you build the set. ★ Favourite · ★★ Must-play. Download local copies of everything.</p></div>`;
+for (const s of site.sections) {
+  out += `<section>${head(s)}`;
+  if (s.kind === "moments") {
+    for (const m of s.moments) out += `<h3>${h(m.no)} · ${h(m.en)}</h3>${fixedRows(m.tracks)}`;
+  } else if (s.kind === "playlist") {
+    out += `<p class="brief">${h(s.brief)}</p>${listRows(s.tracks)}`;
+  } else {
+    const v = s.vibe;
+    if (v) out += `<div class="vibe" style="--c:${s.color}"><div class="tags">${v.tags.map(h).join(" · ")}</div>
+      <dl><dt>BPM</dt><dd>${h(v.bpm)}</dd><dt>Texture</dt><dd>${h(v.texture)}</dd><dt>Energy</dt><dd>${h(v.energy)}</dd><dt>When</dt><dd>${h(v.when)}</dd></dl><p>${h(v.text)}</p></div>`;
+    const must = s.tracks.filter((t) => t.stars >= 2);
+    if (must.length) out += `<p class="lbl">Must-play</p><p>${must.map((t) => `${h(t.title)} · ${h(t.artist)}`).join("; ")}</p>`;
+    out += `<p class="lbl">Tracks we love · inspiration, not a set list</p>${listRows(s.tracks)}`;
+  }
+  out += `</section>`;
+}
+const synced = model.syncedAt ? new Date(model.syncedAt).toLocaleString("en-US", { timeZone: "Asia/Taipei", dateStyle: "medium", timeStyle: "short" }) : "";
+out += `<p class="foot">Built from Mark's Apple Music playlists${synced ? `, synced ${h(synced)} Taipei time` : ""}. Full listening guide with players: the site this came from.</p>`;
+document.getElementById("root").innerHTML = out;
+await document.fonts.ready;
+document.body.dataset.ready = "1";
+</script>
+</body>
+</html>

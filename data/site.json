@@ -8,81 +8,238 @@
  },
  "sections": [
   {
-   "id": "welcome", "no": "00", "zh": "迎賓", "en": "Welcome cocktails", "kind": "playlist",
-   "when": "16:30", "where": "Courtyard · Mirror Pool", "color": "#2fd4c4",
+   "id": "welcome",
+   "no": "00",
+   "zh": "迎賓",
+   "en": "Welcome cocktails",
+   "nav": "Welcome",
+   "kind": "playlist",
+   "when": "16:30",
+   "where": "Courtyard · Mirror Pool",
+   "color": "#2fd4c4",
    "playlist": "welcome",
    "brief": "Play the playlist in order. Vitamin String Quartet covers, mostly Radiohead. Background level: guests are arriving and talking."
   },
   {
-   "id": "ceremony", "no": "01–04", "zh": "儀式", "en": "Ceremony", "kind": "moments",
-   "when": "17:00", "where": "Courtyard · Mirror Pool", "color": "#f2f2ec",
+   "id": "ceremony",
+   "no": "01–04",
+   "zh": "儀式",
+   "en": "Ceremony",
+   "nav": "Ceremony",
+   "kind": "moments",
+   "when": "17:00",
+   "where": "Courtyard · Mirror Pool",
+   "color": "#f2f2ec",
    "ideasPlaylist": "ceremony",
    "moments": [
     {
-     "no": "01", "zh": "伴郎伴娘進場", "en": "Groomspeople processional",
+     "no": "01",
+     "zh": "伴郎伴娘進場",
+     "en": "Groomspeople processional",
      "tracks": [
-      {"tag": "PRE", "title": "Motion Picture Soundtrack", "artist": "Vitamin String Quartet (orig. Radiohead)", "album": "Strung Out On Kid A: VSQ Performs Radiohead", "apple": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022", "cue": "Right before the ceremony starts", "note": "Cue for the wedding party to get ready and line up for the processional."},
-      {"tag": "1", "title": "Hoppípolla", "artist": "Vitamin String Quartet (orig. Sigur Rós)", "album": "Vitamin String Quartet Performs Sigur Rós", "apple": "https://music.apple.com/us/album/hopp%C3%ADpolla/628093491?i=628093501", "status": "Under consideration, not final"}
+      {
+       "tag": "PRE",
+       "title": "Motion Picture Soundtrack",
+       "artist": "Vitamin String Quartet (orig. Radiohead)",
+       "album": "Strung Out On Kid A: VSQ Performs Radiohead",
+       "apple": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022",
+       "cue": "Right before the ceremony starts",
+       "note": "Cue for the wedding party to get ready and line up for the processional."
+      },
+      {
+       "tag": "1",
+       "title": "Hoppípolla",
+       "artist": "Vitamin String Quartet (orig. Sigur Rós)",
+       "album": "Vitamin String Quartet Performs Sigur Rós",
+       "apple": "https://music.apple.com/us/album/hopp%C3%ADpolla/628093491?i=628093501",
+       "status": "Under consideration, not final"
+      }
      ]
     },
     {
-     "no": "02", "zh": "Mark 進場", "en": "Mark walks",
+     "no": "02",
+     "zh": "Mark 進場",
+     "en": "Mark walks",
      "tracks": [
-      {"tag": "1", "title": "The Luckiest", "artist": "Vitamin String Quartet (orig. Ben Folds)", "apple": "https://music.apple.com/us/album/the-luckiest/635113396?i=635113785", "note": "Primary."},
-      {"tag": "ALT", "title": "The Luckiest (piano instrumental cover)", "artist": "Benny Martin Piano (orig. Ben Folds)", "apple": "https://music.apple.com/us/album/the-luckiest-piano-instrumental/563692538?i=563692541", "soundcloud": "https://on.soundcloud.com/CIavDQjWs9sQUhefo8", "note": "Backup. Also on SoundCloud: download a local copy, don't stream it on the night."}
+      {
+       "tag": "1",
+       "title": "The Luckiest",
+       "artist": "Vitamin String Quartet (orig. Ben Folds)",
+       "apple": "https://music.apple.com/us/album/the-luckiest/635113396?i=635113785",
+       "note": "Primary. The VSQ version runs 4:51, longer than the walk: fade it out gently once Mark reaches the front."
+      },
+      {
+       "tag": "ALT",
+       "title": "The Luckiest (piano instrumental cover)",
+       "artist": "Benny Martin Piano (orig. Ben Folds)",
+       "apple": "https://music.apple.com/us/album/the-luckiest-piano-instrumental/563692538?i=563692541",
+       "soundcloud": "https://on.soundcloud.com/CIavDQjWs9sQUhefo8",
+       "note": "Backup. Also on SoundCloud: download a local copy, don't stream it on the night."
+      }
      ]
     },
     {
-     "no": "03", "zh": "Robert 進場", "en": "Robert walks",
+     "no": "03",
+     "zh": "Robert 進場",
+     "en": "Robert walks",
      "tracks": [
-      {"tag": "1", "title": "Cello Suite No. 1 in G Major, BWV 1007: I. Prélude", "artist": "Yo-Yo Ma (comp. J.S. Bach)", "album": "Bach: Cello Suites Nos. 1-6, BWV 1007-1012 (2009 Remaster)", "apple": "https://music.apple.com/us/album/cello-suite-no-1-in-g-major-bwv-1007-i-pr%C3%A9lude/381515547?i=381515553", "status": "Candidate 1 (leading), not final"},
-      {"tag": "2", "title": "Orchestral Suite No. 3 in D Major, BWV 1068: II. Air (\"Air on the G String\") (2021 Remaster)", "artist": "J.S. Bach Orchestra & Walter Rinaldi", "album": "Single", "apple": "https://music.apple.com/us/album/bach-orchestral-suite-in-d-major-no-3-bwv-1068-air/1638956427?i=1638956433", "status": "Candidate 2, not final"}
+      {
+       "tag": "1",
+       "title": "Cello Suite No. 1 in G Major, BWV 1007: I. Prélude",
+       "artist": "Yo-Yo Ma (comp. J.S. Bach)",
+       "album": "Bach: Cello Suites Nos. 1-6, BWV 1007-1012 (2009 Remaster)",
+       "apple": "https://music.apple.com/us/album/cello-suite-no-1-in-g-major-bwv-1007-i-pr%C3%A9lude/381515547?i=381515553",
+       "status": "Candidate 1 (leading), not final"
+      },
+      {
+       "tag": "2",
+       "title": "Orchestral Suite No. 3 in D Major, BWV 1068: II. Air (\"Air on the G String\") (2021 Remaster)",
+       "artist": "J.S. Bach Orchestra & Walter Rinaldi",
+       "album": "Single",
+       "apple": "https://music.apple.com/us/album/bach-orchestral-suite-in-d-major-no-3-bwv-1068-air/1638956427?i=1638956433",
+       "status": "Candidate 2, not final"
+      }
      ]
     },
     {
-     "no": "04", "zh": "退場", "en": "Recessional / exit",
+     "no": "04",
+     "zh": "退場",
+     "en": "Recessional / exit",
      "tracks": [
-      {"tag": "1", "title": "Kiss", "artist": "Vitamin String Quartet (orig. Prince)", "appleFromPlaylist": {"playlist": "ceremony", "title": "Kiss"}, "cue": "Right after the kiss", "note": "Last song of the ceremony. Leads into 17:30 cocktails."}
+      {
+       "tag": "1",
+       "title": "Kiss",
+       "artist": "Vitamin String Quartet (orig. Prince)",
+       "appleFromPlaylist": {
+        "playlist": "ceremony",
+        "title": "Kiss"
+       },
+       "cue": "Right after the kiss",
+       "note": "Last song of the ceremony. Leads into 17:30 cocktails."
+      }
      ]
     }
    ]
   },
   {
-   "id": "cocktails", "no": "05", "zh": "雞尾酒", "en": "Cocktails, post-ceremony", "kind": "playlist",
-   "when": "17:30", "where": "Courtyard", "color": "#ff5fa2",
+   "id": "cocktails",
+   "no": "05",
+   "zh": "雞尾酒",
+   "en": "Cocktails, post-ceremony",
+   "nav": "Cocktails",
+   "kind": "playlist",
+   "when": "17:30",
+   "where": "Courtyard",
+   "color": "#ff5fa2",
    "playlist": "cocktails",
    "brief": "Play the playlist in order. Vitamin String Quartet covers. A notch brighter than the welcome set: the ceremony is done, glasses up."
   },
   {
-   "id": "entrance", "no": "06", "zh": "進場", "en": "Wedding party entrance", "kind": "moments",
-   "when": "~18:15", "where": "Dinner · Brick Yard + EXPO", "color": "#ffb000",
+   "id": "entrance",
+   "no": "06",
+   "zh": "進場",
+   "en": "Wedding party entrance",
+   "nav": "Entrance",
+   "kind": "moments",
+   "when": "~18:15",
+   "where": "Dinner · Brick Yard + EXPO",
+   "color": "#ffb000",
    "moments": [
     {
-     "no": "06", "zh": "婚禮派對進場", "en": "Wedding party entrance",
+     "no": "06",
+     "zh": "婚禮派對進場",
+     "en": "Wedding party entrance",
      "tracks": [
-      {"tag": "1", "title": "Tonight, Tonight (Strings Alone Mix)", "artist": "The Smashing Pumpkins", "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)", "apple": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947", "cue": "Play from 0:00", "note": "Don't skip the opening: the dramatic strings melody is the entrance."}
+      {
+       "tag": "1",
+       "title": "Tonight, Tonight (Strings Alone Mix)",
+       "artist": "The Smashing Pumpkins",
+       "album": "Mellon Collie and the Infinite Sadness (Deluxe Edition)",
+       "apple": "https://music.apple.com/us/album/tonight-tonight-strings-alone-mix/1455510683?i=1455510947",
+       "cue": "Play from 0:00",
+       "note": "Don't skip the opening: the dramatic strings melody is the entrance."
+      }
      ]
     }
    ]
   },
   {
-   "id": "dinner", "no": "07", "zh": "晚宴", "en": "Dinner", "kind": "board",
-   "when": "18:00–20:00", "where": "Brick Yard + EXPO", "color": "#ff6a2b",
+   "id": "dinner",
+   "no": "07",
+   "zh": "晚宴",
+   "en": "Dinner",
+   "nav": "Dinner",
+   "kind": "board",
+   "when": "18:00–20:00",
+   "where": "Brick Yard + EXPO",
+   "color": "#ff6a2b",
    "playlist": "dinner",
-   "vibe": null
+   "vibe": {
+    "tags": [
+     "Indie pop",
+     "Synth-pop",
+     "80s revival",
+     "Strings"
+    ],
+    "bpm": "Roughly 90–120 (approx., check in your library)",
+    "texture": "String swells, glossy 80s synths, chorused guitars, big gated drums kept low, warm male vocals.",
+    "energy": "3 of 10, easing up to 5 by dessert. Vocals sit under conversation, never on top of it.",
+    "when": "18:00–20:00, through dinner and the 19:00–19:40 speeches (drop right down under speeches).",
+    "text": "Cinematic but relaxed. The entrance hands over straight from the Smashing Pumpkins' Strings Alone Mix, so the room is already in a widescreen mood: stay in that lane with Twin Shadow's late-night 80s gloss and Years & Years' hushed synth-ballad side. Only five tracks here, so treat them as the colour swatch and build out the two hours from your own crate in the same palette. Tonight, Tonight is the entrance cue: don't replay it during dinner."
+   }
   },
   {
-   "id": "up", "no": "08", "zh": "派對", "en": "After party · up", "kind": "board",
-   "when": "20:00–23:30", "where": "Bravo + courtyard", "color": "#b45cff",
+   "id": "up",
+   "no": "08",
+   "zh": "派對",
+   "en": "After party · up",
+   "nav": "Party up",
+   "kind": "board",
+   "when": "20:00–23:30",
+   "where": "Bravo + courtyard",
+   "color": "#b45cff",
    "playlist": "up",
    "direction": "Melodic · Afro · spiritual · soul (starting direction)",
-   "vibe": null
+   "vibe": {
+    "tags": [
+     "Indie dance",
+     "Electronic pop",
+     "Jamie xx / The xx remix world",
+     "Pop-house edits",
+     "Queer dance-floor anthems",
+     "J-pop club"
+    ],
+    "bpm": "Roughly 110–128 (approx., check in your library)",
+    "texture": "Big sung hooks over clean four-on-the-floor, sample-collage percussion and vocal chops (Jamie xx, Four Tet, John Talabot remixes), 80s synth stabs, a few euphoric diva moments.",
+    "energy": "Builds from 6 to a 9 peak, with room for a breath before the slow block.",
+    "when": "20:00–23:30 in Bravo, courtyard open. Cake at 21:00 is a natural reset point.",
+    "text": "This board is the couple's taste in one crate: the Jamie xx and The xx remix universe as the spine, Barry Can't Swim and Bearcubs for the warm opening hour, then the singalong peak (Robyn, Whitney, Madonna, Rain On Me, I Love It, Porsche) for a mixed US and Taiwan crowd that will know the words. Hikaru Utada, including the Yaeji remix of Mine or Yours, is the thread that ties both families together. These are tracks to sample and edit, not to play end to end: chop the hooks into your own melodic and Afro-leaning grooves."
+   }
   },
   {
-   "id": "down", "no": "09", "zh": "慢歌", "en": "After party · down / slow", "kind": "board",
-   "when": "Late", "where": "Bravo", "color": "#3d7bff",
+   "id": "down",
+   "no": "09",
+   "zh": "慢歌",
+   "en": "After party · down / slow",
+   "nav": "Slow",
+   "kind": "board",
+   "when": "Late",
+   "where": "Bravo",
+   "color": "#3d7bff",
    "playlist": "down",
-   "vibe": null
+   "vibe": {
+    "tags": [
+     "Slow dance",
+     "Ballads",
+     "Post-punk / indie slow-burn",
+     "Soft-focus synth"
+    ],
+    "bpm": "Mostly under 100, with a few slow-burners that sit higher (approx., check in your library)",
+    "texture": "Piano and acoustic guitar, big singable choruses, then cooler indie tones: Joy Division's drone, LCD Soundsystem's slow build, The xx's sparse guitar.",
+    "energy": "2 to 4. A pause in the party, not the end of it.",
+    "when": "Late in the after party, as a short slow block or to close the night before the 23:30 shuttles.",
+    "text": "Two moods in one crate. The singalong ballads (Ed Sheeran, Lady Gaga, Joni Mitchell) are for arms-around-each-other moments; the indie side (Joy Division, LCD Soundsystem, The xx, Twin Shadow, Years & Years) is for a cooler, late-night comedown. Pick one lane per slow block rather than mixing them, and come back up out of the indie side, which bridges more easily."
+   }
   }
  ]
 }

@@ -1,0 +1,200 @@
+import { loadModel, embedUrl, mmss, stars } from "./data.js";
+
+const h = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// SoundCloud's official widget. Free uploads play in full; SoundCloud Go+ catalogue
+// tracks play a 30-second preview only. No start-time URL parameter exists, so a
+// start point (startMs) is applied with the Widget API's seekTo on first play.
+function scEmbed(url, color) {
+  if (!url || !/^https:\/\/(www\.|m\.)?soundcloud\.com\//.test(url)) return null;
+  const c = encodeURIComponent(color || "#ff5500");
+  return `https://w.soundcloud.com/player/?url=${encodeURIComponent(url)}&color=${c}&auto_play=false&hide_related=true&show_comments=false&show_reposts=false&visual=false`;
+}
+
+let scApi;
+function seekOnFirstPlay(iframe, ms) {
+  scApi ||= new Promise((res, rej) => {
+    const js = document.createElement("script");
+    js.src = "https://w.soundcloud.com/player/api.js";
+    js.onload = () => res(window.SC);
+    js.onerror = rej;
+    document.head.appendChild(js);
+  });
+  scApi.then((SC) => {
+    const w = SC.Widget(iframe);
+    const go = () => { w.seekTo(Number(ms)); w.unbind(SC.Widget.Events.PLAY); };
+    w.bind(SC.Widget.Events.READY, () => w.bind(SC.Widget.Events.PLAY, go));
+  }).catch(() => {});
+}
+
+function trackRow(t, { tag, len, color }) {
+  const embed = embedUrl(t.apple || t.url) || scEmbed(t.soundcloud, color);
+  const chips = [
+    t.cue ? `<span class="cue">LISTEN FOR · ${h(t.cue)}</span>` : "",
+    t.status ? `<span class="status">${h(t.status)}</span>` : "",
+  ].join("");
+  const star = stars(t.stars);
+  return `
+  <li class="track${t.stars >= 2 ? " must" : ""}">
+    <button class="row" aria-expanded="false" ${embed ? `data-embed="${h(embed)}"` : ""} ${!t.apple && !t.url && t.soundcloud && t.startMs ? `data-start="${t.startMs}"` : ""}>
+      <span class="tag">${h(tag)}</span>
+      <span class="ttl"><b>${h(t.title)}</b><small>${h(t.artist || t.resolvedArtist || "")}</small></span>
+      ${star ? `<span class="star" title="${t.stars >= 2 ? "Must-play" : "Favourite"}">${star}</span>` : ""}
+      <span class="len">${h(len || "")}</span>
+    </button>
+    <div class="detail" hidden>
+      ${chips ? `<div class="chipline">${chips}</div>` : ""}
+      ${t.album ? `<p class="album">${h(t.album)}</p>` : ""}
+      ${t.note ? `<p class="note">${h(t.note)}</p>` : ""}
+      <div class="player"></div>
+      <p class="links">
+        ${t.apple || t.url ? `<a href="${h(t.apple || t.url)}" target="_blank" rel="noopener">Open in Apple Music ↗</a>` : t.soundcloud ? "" : `<span class="warn">No streaming link yet</span>`}
+        ${t.spotify ? ` · <a href="${h(t.spotify)}" target="_blank" rel="noopener">Spotify ↗</a>` : ""}
+        ${t.soundcloud ? `${t.apple || t.url ? " · " : ""}<a href="${h(t.soundcloud)}" target="_blank" rel="noopener">SoundCloud ↗</a>${!t.apple && !t.url ? ` <span class="warn">SoundCloud only: download a local copy, it can vanish</span>` : ""}` : ""}
+      </p>
+    </div>
+  </li>`;
+}
+
+function sectionHead(s) {
+  return `
+  <div class="shead">
+    <span class="zh" aria-hidden="true">${h(s.zh)}</span>
+    <div>
+      <p class="no">${h(s.no)}</p>
+      <h2>${h(s.en)} <span class="zh-inline">${h(s.zh)}</span></h2>
+      <p class="where">${h(s.when)} · ${h(s.where)}</p>
+    </div>
+  </div>`;
+}
+
+function renderMoments(s) {
+  const moments = s.moments
+    .map(
+      (m) => `
+    <article class="moment">
+      <h3><span class="mno">${h(m.no)}</span> ${h(m.en)} <span class="zh-inline">${h(m.zh)}</span></h3>
+      <ol class="tracks">${m.tracks.map((t) => trackRow(t, { tag: t.tag, color: s.color })).join("")}</ol>
+    </article>`
+    )
+    .join("");
+  const ideas = s.ideasUrl
+    ? `<p class="aside">Still choosing? <a href="${h(s.ideasUrl)}" target="_blank" rel="noopener">Mark's ceremony ideas playlist ↗</a></p>`
+    : "";
+  return moments + ideas;
+}
+
+function playlistBlock(s, label) {
+  const list = s.tracks.length
+    ? `<ol class="tracks">${s.tracks.map((t) => trackRow(t, { tag: String(t.pos).padStart(2, "0"), len: mmss(t.durationMs), color: s.color })).join("")}</ol>`
+    : `<p class="empty">Track list not synced yet. <a href="${h(s.playlistUrl)}" target="_blank" rel="noopener">Open the playlist ↗</a></p>`;
+  const err = s.playlistError && s.tracks.length ? `<p class="warn">Last sync couldn't read this playlist; showing the previous copy.</p>` : "";
+  return `
+    <div class="plhead">
+      <p class="label">${h(label)} · ${s.tracks.length || "?"} tracks</p>
+      <span class="pls">${s.playlistUrl ? `<a class="pl" href="${h(s.playlistUrl)}" target="_blank" rel="noopener">Apple Music ↗</a>` : ""}${s.spotifyUrl ? ` <a class="pl" href="${h(s.spotifyUrl)}" target="_blank" rel="noopener">Spotify ↗</a>` : ""}${s.soundcloudUrl ? ` <a class="pl" href="${h(s.soundcloudUrl)}" target="_blank" rel="noopener">SoundCloud ↗</a>` : ""}</span>
+    </div>
+    ${err}${list}`;
+}
+
+function renderPlaylist(s) {
+  return `<p class="brief">${h(s.brief)}</p>${playlistBlock(s, "Play in order")}`;
+}
+
+function renderBoard(s) {
+  const artists = [...new Set(s.tracks.map((t) => t.artist).filter(Boolean))];
+  const must = s.tracks.filter((t) => t.stars >= 2);
+  const v = s.vibe;
+  const vibe = v
+    ? `<div class="vibe">
+        <p class="label">Mood &amp; style</p>
+        ${v.tags ? `<p class="tags">${v.tags.map((x) => `<span>${h(x)}</span>`).join("")}</p>` : ""}
+        <dl>
+          ${v.bpm ? `<dt>BPM</dt><dd>${h(v.bpm)}</dd>` : ""}
+          ${v.texture ? `<dt>Texture</dt><dd>${h(v.texture)}</dd>` : ""}
+          ${v.energy ? `<dt>Energy</dt><dd>${h(v.energy)}</dd>` : ""}
+          ${v.when ? `<dt>When</dt><dd>${h(v.when)}</dd>` : ""}
+        </dl>
+        ${v.text ? `<p class="vtext">${h(v.text)}</p>` : ""}
+      </div>`
+    : `<div class="vibe pending"><p class="label">Mood &amp; style</p><p>${h(s.direction || "Vibe brief coming once the tracks are in.")}</p></div>`;
+  return `
+    ${vibe}
+    ${must.length ? `<p class="label">Must-play ★★</p><p class="mustlist">${must.map((t) => `${h(t.title)} <small>${h(t.artist)}</small>`).join(" · ")}</p>` : ""}
+    ${artists.length ? `<p class="label">Artists we love</p><p class="artists">${artists.map(h).join(" · ")}</p>` : ""}
+    ${playlistBlock(s, "Tracks we love · inspiration, not a set list")}`;
+}
+
+function render(model) {
+  const { site } = model;
+  document.getElementById("couple").textContent = site.event.couple;
+  document.getElementById("meta").textContent = `${site.event.date} · ${site.event.venue}`;
+  document.getElementById("schedule").textContent = site.event.schedule;
+
+  document.getElementById("nav").innerHTML = site.sections
+    .map((s) => `<a href="#${s.id}" style="--c:${s.color}"><span>${h(s.no)}</span> ${h(s.nav || s.en)}</a>`)
+    .join("");
+
+  document.getElementById("main").innerHTML = site.sections
+    .map((s) => {
+      const body = s.kind === "moments" ? renderMoments(s) : s.kind === "board" ? renderBoard(s) : renderPlaylist(s);
+      return `<section id="${s.id}" class="sec ${s.kind}" style="--c:${s.color}">${sectionHead(s)}<div class="sbody">${body}</div></section>`;
+    })
+    .join("");
+
+  if (model.syncedAt) {
+    const d = new Date(model.syncedAt);
+    document.getElementById("synced").textContent = `Playlists synced ${d.toLocaleString("en-US", { timeZone: "Asia/Taipei", dateStyle: "medium", timeStyle: "short" })} Taipei time.`;
+  }
+
+
+  // Tap a track: open its detail and load the player only then (no autoplay, no 50 iframes).
+  document.getElementById("main").addEventListener("click", (e) => {
+    const row = e.target.closest("button.row");
+    if (!row) return;
+    const detail = row.nextElementSibling;
+    const open = row.getAttribute("aria-expanded") === "true";
+    row.setAttribute("aria-expanded", String(!open));
+    detail.hidden = open;
+    const slot = detail.querySelector(".player");
+    if (!open && row.dataset.embed && !slot.firstChild) {
+      const f = document.createElement("iframe");
+      f.src = row.dataset.embed;
+      f.allow = "autoplay *; encrypted-media *; clipboard-write";
+      f.sandbox = "allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation";
+      f.loading = "lazy";
+      const sc = row.dataset.embed.startsWith("https://w.soundcloud.com/");
+      f.height = sc ? 166 : 175;
+      f.title = sc ? "SoundCloud player" : "Apple Music player";
+      slot.appendChild(f);
+      if (sc && row.dataset.start) seekOnFirstPlay(f, row.dataset.start);
+    }
+  });
+
+  // Highlight the current section's chip.
+  const chips = [...document.querySelectorAll("#nav a")];
+  const io = new IntersectionObserver(
+    (es) => es.forEach((en) => {
+      if (!en.isIntersecting) return;
+      chips.forEach((c) => c.classList.toggle("on", c.getAttribute("href") === `#${en.target.id}`));
+      const on = chips.find((c) => c.classList.contains("on"));
+      on && on.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+    }),
+    { rootMargin: "-45% 0px -50% 0px" }
+  );
+  document.querySelectorAll("section.sec").forEach((s) => io.observe(s));
+
+  // Content arrives after load, so honour a #section link once it exists.
+  if (location.hash) {
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    target && target.scrollIntoView({ behavior: "instant" });
+  }
+}
+
+loadModel()
+  .then(render)
+  .catch((err) => {
+    document.getElementById("main").innerHTML = `<p class="loading">Couldn't load the set list. Refresh to try again.</p>`;
+    console.error(err);
+  });
