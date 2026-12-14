@@ -127,9 +127,9 @@ main { max-width: none; }
   background: #0b0b0c; color: #ffb000; font: 900 38px/1 var(--title); padding: 8px 0; letter-spacing: -.01em;
 }
 /* 07 Dinner: warm sunset field */
-/* 06 Dinner: warm sunset with one thin ring, a plate seen from above (Kanso). */
+/* 06 Dinner: Taiwanese red brick (紅磚) in running bond, one warm brick lit, like a window at dinner time. */
 .p-dinner { background: linear-gradient(180deg, #ffcf3a 0%, #ff8a2b 42%, #ff3d2e 78%, #b8122a 100%); }
-.p-dinner .plate { position: absolute; left: 50%; top: 40%; width: 62%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; box-shadow: inset 0 0 0 2px rgba(11,11,12,.55), 0 0 0 14px rgba(255,236,190,.18); }
+.p-dinner .bricks { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* 07 After party: club dark, violet laser fan rising from below the floor. */
 .p-up { background: radial-gradient(120% 60% at 50% 110%, #5a1fd1 0%, #22093f 45%, #07050d 75%); color: #f1efe8; }
 .p-up .lasers { position: absolute; inset: 0;

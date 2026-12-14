@@ -84,7 +84,15 @@ function motif(s) {
     case "ceremony": return `<span class="sun"></span><span class="water"></span>`;
     case "entrance": return `<span class="diag">${(word + " 進場 ").repeat(6)}</span>`;
     case "up": return `<span class="lasers"></span>`;
-    case "dinner": return `<span class="plate"></span>`;
+    // Taiwanese red brick (紅磚), the venue's namesake: running bond, one brick lit.
+    case "dinner": return `<svg class="bricks" viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><pattern id="rb" width="48" height="32" patternUnits="userSpaceOnUse">
+        <rect x="1.5" y="1.5" width="45" height="13" fill="#b8122a" opacity=".38"/>
+        <rect x="-22.5" y="17.5" width="45" height="13" fill="#b8122a" opacity=".38"/><rect x="25.5" y="17.5" width="45" height="13" fill="#b8122a" opacity=".38"/>
+      </pattern></defs>
+      <rect x="0" y="48" width="240" height="144" fill="url(#rb)"/>
+      <rect x="145.5" y="129.5" width="45" height="13" fill="#ffe08a"/>
+    </svg>`;
     // Taiwan's old iron window grilles (鐵窗花): a quiet line lattice with a few lit cells.
     case "cocktails": return `<svg class="grille" viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
