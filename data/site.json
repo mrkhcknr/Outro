@@ -377,6 +377,9 @@
    "where": "Bravo",
    "color": "#3d7bff",
    "playlist": "down",
+   "listLabel": "Tracks to sample or play longer",
+   "listNote": "Sample them, or let them run longer.",
+   "csvRole": "Inspiration · sample or play longer",
    "vibe": {
     "tags": [
      "Pop ballads",
