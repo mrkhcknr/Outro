@@ -155,6 +155,27 @@ def read_playlist(url):
     return (html.unescape(m.group(1)) if m else None), tracks
 
 
+def add_previews(playlists):
+    """Fill missing preview clips from Apple's public iTunes Lookup API (no key)."""
+    ids = sorted({t["id"] for p in playlists.values() for t in p["tracks"] if not t.get("preview")})
+    found = {}
+    for i in range(0, len(ids), 150):
+        url = "https://itunes.apple.com/lookup?country=us&entity=song&id=" + ",".join(ids[i:i + 150])
+        try:
+            data = json.loads(fetch(url))
+        except Exception as e:
+            print("preview lookup failed:", e)
+            continue
+        for r in data.get("results", []):
+            if r.get("previewUrl") and r.get("trackId"):
+                found[str(r["trackId"])] = r["previewUrl"]
+    for p in playlists.values():
+        for t in p["tracks"]:
+            if not t.get("preview") and t["id"] in found:
+                t["preview"] = found[t["id"]]
+    print(f"previews: {len(found)} of {len(ids)} looked up")
+
+
 def main():
     sources = json.loads(SOURCES.read_text())
     previous = json.loads(OUT.read_text()) if OUT.exists() else {"playlists": {}}
@@ -174,6 +195,7 @@ def main():
             entry["readAt"] = prev.get("readAt")
         out["playlists"][key] = entry
         print(f"{key}: {len(entry['tracks'])} tracks" + (f"  ERROR {entry['error']}" if entry["error"] else ""))
+    add_previews(out["playlists"])
     # Only bump the file when the track data changed, so the schedule doesn't spam commits.
     strip = lambda d: {k: {kk: vv for kk, vv in v.items() if kk != "readAt"} for k, v in d.get("playlists", {}).items()}
     if strip(out) != strip(previous):
