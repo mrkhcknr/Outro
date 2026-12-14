@@ -51,6 +51,18 @@ def walk(node):
             yield from walk(v)
 
 
+PREVIEW_RE = re.compile(r"^https://audio-ssl\.itunes\.apple\.com/\S+\.m4a$")
+
+
+def find_preview(node):
+    """Apple's public 30-second preview clip, if the page includes one for this track."""
+    for d in walk(node):
+        for v in d.values():
+            if isinstance(v, str) and PREVIEW_RE.match(v):
+                return v
+    return None
+
+
 def song_id(url):
     m = SONG_ID_RE.search(url or "")
     return (m.group(1) or m.group(2)) if m else None
@@ -91,6 +103,7 @@ def from_server_data(blobs):
                 "album": album,
                 "durationMs": d.get("duration"),
                 "url": url or None,
+                "preview": find_preview(d),
             })
     return tracks
 
@@ -121,6 +134,7 @@ def from_json_ld(blobs):
                     "album": album.get("name") if isinstance(album, dict) else None,
                     "durationMs": iso_to_ms(t.get("duration")),
                     "url": t.get("url"),
+                    "preview": find_preview(t),
                 })
     return tracks
 
