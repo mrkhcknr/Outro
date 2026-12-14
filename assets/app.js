@@ -38,8 +38,8 @@ function trackRow(t, { tag, len, color }) {
   return `
   <li class="track${t.stars >= 2 ? " must" : ""}">
     ${t.preview ? `<button class="play" data-src="${h(t.preview)}" aria-label="Play 30-second preview of ${h(t.title)}"><span class="ico"></span><span class="bar"></span></button>` : `<span class="play none" aria-hidden="true"></span>`}
-    <button class="row" aria-expanded="false" ${embed ? `data-embed="${h(embed)}"` : ""} ${!t.apple && !t.url && t.soundcloud && t.startMs ? `data-start="${t.startMs}"` : ""}>
-      <span class="tag">${h(tag)}</span>
+    <button class="row${tag ? "" : " notag"}" aria-expanded="false" ${embed ? `data-embed="${h(embed)}"` : ""} ${!t.apple && !t.url && t.soundcloud && t.startMs ? `data-start="${t.startMs}"` : ""}>
+      ${tag ? `<span class="tag">${h(tag)}</span>` : ""}
       <span class="ttl"><b>${h(t.title)}</b><small>${who(t)}${h(t.artist || t.resolvedArtist || "")}</small></span>
       ${star ? `<span class="star" title="${t.stars >= 2 ? "Must-play" : "Favourite"}">${star}</span>` : ""}
       <span class="len">${h(len || "")}</span>
@@ -122,7 +122,7 @@ function renderMoments(s) {
 
 function playlistBlock(s, label) {
   const list = s.tracks.length
-    ? `<ol class="tracks">${s.tracks.map((t) => trackRow(t, { tag: String(t.pos).padStart(2, "0"), len: mmss(t.durationMs), color: s.color })).join("")}</ol>`
+    ? `<ol class="tracks">${s.tracks.map((t) => trackRow(t, { tag: "", len: mmss(t.durationMs), color: s.color })).join("")}</ol>`
     : `<p class="empty">Track list not synced yet. <a href="${h(s.playlistUrl)}" target="_blank" rel="noopener">Open the playlist ↗</a></p>`;
   const err = s.playlistError && s.tracks.length ? `<p class="warn">Last sync couldn't read this playlist; showing the previous copy.</p>` : "";
   return `
@@ -180,7 +180,7 @@ function renderBoard(s) {
     <div class="loves">
       ${(s.id === "up" ? [ROBERT, MARK] : [MARK, ROBERT]).join("")}
     </div></details>
-    ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: String(i + 1).padStart(2, "0"), len: t.cue, color: s.color })).join("")}</ol>` : ""}
+    ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: "", len: t.cue, color: s.color })).join("")}</ol>` : ""}
     ${playlistBlock(s, "Tracks we love")}`;
 }
 

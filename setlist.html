@@ -73,7 +73,7 @@ function fixedRows(tracks) {
 }
 function listRows(tracks) {
   return `<table>${tracks.map((t) => `
-    <tr><td class="n">${String(t.pos).padStart(2, "0")}</td>
+    <tr>
     <td>${who(t)}<span class="tt">${h(t.title)}</span> <span class="ar">· ${h(t.artist)}</span>${t.cue ? ` <span class="cue">${h(t.cue)}</span>` : ""}${t.note ? `<br><span class="note">${h(t.note)}</span>` : ""}</td>
     <td class="s">${star(t.stars)}</td><td class="len">${mmss(t.durationMs)}</td></tr>`).join("")}</table>`;
 }
