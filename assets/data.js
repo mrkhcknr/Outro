@@ -95,7 +95,7 @@ export function versionOf(title) {
 // cleanly in a spreadsheet or a store. BPM and Key stay blank unless verified
 // (notes.json bpm/key); never guessed.
 const who = (t) => (t.from === "robert" ? "Robert" : t.from === "mark" ? "Mark" : "");
-const scOnly = (t) => (t.soundcloud && !t.apple && !t.url ? "SoundCloud only, so a local copy is safest." : "");
+const scOnly = (t) => (t.soundcloud && !t.apple && !t.url ? "" : "");
 
 export function toCsv(model) {
   const rows = [["Artist", "Title", "Version / mix", "Album", "Length", "BPM", "Key", "Section", "When", "Role", "#", "Picked by", "Stars", "Cue", "Note", "Apple Music", "Spotify", "SoundCloud"]];
