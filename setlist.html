@@ -138,7 +138,7 @@ let out = `<div class="cover"><div class="band"><p class="kick">Set list · for 
 const b = site.briefing;
 if (b) {
   out += `<section class="brf">${head({ no: "★", en: b.en, zh: b.zh, when: "Start here", where: "For the DJ and the planner", color: "#ff3d2e" })}
-    <p class="brief">${h(b.intro)}</p><p class="brief">${h(b.crowd)}</p>${b.balance ? `<p class="brief"><b>The balance:</b> ${h(b.balance)}</p>` : ""}
+    <p class="brief">${h(b.intro)}</p>${b.theme ? `<p class="brief"><b>The thread:</b> ${h(b.theme)}</p>` : ""}<p class="brief">${h(b.crowd)}</p>${b.balance ? `<p class="brief"><b>The balance:</b> ${h(b.balance)}</p>` : ""}
     <p class="lbl">How to read this</p><table class="ht">${b.howto.map(([k, v]) => `<tr><td>${h(k)}</td><td>${h(v)}</td></tr>`).join("")}</table>
     <p class="lbl">What we'd love from you</p><ol>${b.asks.map((a) => `<li>${h(a)}</li>`).join("")}</ol></section>`;
 }
