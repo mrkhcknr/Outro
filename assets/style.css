@@ -130,6 +130,22 @@ main { max-width: none; }
 }
 .p-down .vsign { background: #f1efe8; color: #0d1b6b; }
 
+/* ★ Brief: black ink on paper, a plain signboard poster */
+.p-brief { background: #f1efe8; }
+.p-brief::before { content: ""; position: absolute; left: 0; right: 0; top: 46%; height: 10px; background: #ff3d2e; }
+.p-brief .vsign { background: #ff3d2e; color: #0b0b0c; }
+.lineup a.lu-brief { background: #0b0b0c; color: var(--ink); padding: 6px 10px 8px; margin-bottom: 6px; }
+.lineup a.lu-brief small { color: rgba(241,239,232,.7); margin-top: 0; }
+.lead { font-size: 17px; font-weight: 500; }
+.howto { display: grid; grid-template-columns: 1fr; gap: 2px 16px; margin: 0; }
+.howto dt { font: 900 13px/1.2 var(--title); font-stretch: 125%; text-transform: uppercase; margin-top: 12px; }
+.howto dd { margin: 2px 0 0; color: #cfcdc6; }
+@media (min-width: 760px) { .howto { grid-template-columns: 180px 1fr; } .howto dt, .howto dd { margin-top: 12px; } }
+.asks, .talk { margin: 0; padding-left: 22px; }
+.asks li, .talk li { margin: 0 0 10px; padding-left: 4px; }
+.asks li::marker { font: 900 13px var(--title); color: var(--c); }
+.talk li::marker { color: #ff3d2e; }
+
 /* ---------- Section body on black ---------- */
 .sbody { max-width: 760px; margin: 0 auto; padding: 0 20px; }
 .label { font: 700 11px/1 var(--body); letter-spacing: .28em; text-transform: uppercase; color: var(--c); margin: 26px 0 10px; }

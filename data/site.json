@@ -4,8 +4,7 @@
   "couple": "Mark & Robert",
   "date": "Sat Jan 02 2027",
   "venue": "Brickyard 33 · Taipei",
-  "schedule": "16:30 Welcome cocktails · 17:00 Ceremony · 17:30 Cocktails · 18:00 Dinner · 20:00–23:30 After party",
-  "djAsk": "Please keep history recording on in your DJ software on the night and send us the export afterwards (text or CSV). We'll share the set with our guests."
+  "schedule": "16:30 Welcome cocktails · 17:00 Ceremony · 17:30 Cocktails · 18:00 Dinner · 20:00–23:30 After party"
  },
  "sections": [
   {
@@ -260,5 +259,53 @@
    "name": "Robert",
    "mark": "R"
   }
+ },
+ "briefing": {
+  "zh": "簡報",
+  "en": "Read me first",
+  "color": "#f1efe8",
+  "intro": "Hey, thanks for playing for us. This site is the brief: a few moments we've locked down, and a lot of room for you everywhere else. Read it, play with it, then let's talk.",
+  "crowd": "A mixed room: most guests fly in from the US, plus family and friends from Taiwan. All ages, lots of people who know the words and want a proper dance floor by the end.",
+  "howto": [
+   [
+    "Fixed · exact cues",
+    "00 to 06. Ceremony and entrance tracks are set, down to the version and where to start. Cocktail hours are fixed lists you can play in any order."
+   ],
+   [
+    "Inspiration only",
+    "07 to 09. Dinner and the after party are yours to build. Each board has a mood brief, artists we love and tracks we love. It's a starting point, not a set list."
+   ],
+   [
+    "★ / ★★",
+    "Favourite / must-play. We keep must-plays to a handful, so they're the only songs we're asking for by name."
+   ],
+   [
+    "M / R",
+    "Mark's pick / Robert's pick."
+   ],
+   [
+    "Cue chips",
+    "What to listen for or when to start, e.g. PLAY FROM 0:00."
+   ],
+   [
+    "Tap a track",
+    "Opens a player so you can hear it. Use the PDF and CSV for prep."
+   ]
+  ],
+  "asks": [
+   "Build dinner and the after party your way. The arc we picture: warm and cinematic at dinner, a long build to a real peak in Bravo, then a short slow block before the shuttles.",
+   "Direction for the floor: melodic, Afro, spiritual, soul, with our favourite hooks cut into your grooves.",
+   "Get local copies of everything you plan to play. Nothing streamed on the night, and anything SoundCloud-only especially.",
+   "Keep history recording on in your DJ software and send us the export afterwards (text or CSV). We'll share the set with our guests.",
+   "Push back. If something won't work on the floor or in the room, tell us and suggest what would."
+  ],
+  "talk": [
+   "Ceremony playback in the courtyard: who runs it, and who gives the cue for the processional and for Kiss right after the kiss?",
+   "Entrance around 18:15: six pairs walk in to Tonight, Tonight. How do you time the handover into dinner?",
+   "Speeches 19:00–19:40 (to be confirmed): mics, and music under or between them?",
+   "The move to Bravo, 19:50–20:15: what plays while people walk over, and when does the after party properly start?",
+   "Cake at 21:00: a moment to mark, or keep the floor going?",
+   "Shuttles board at 23:30: what's the last song, and how do we end the night?"
+  ]
  }
 }

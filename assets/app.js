@@ -148,21 +148,47 @@ function renderBoard(s) {
     ${playlistBlock(s, "Tracks we love · inspiration, not a set list")}`;
 }
 
+// Top-level brief for the DJ (and the planner): how to read the site, what's
+// fixed vs open, what we ask, and the questions to talk through together.
+function renderBriefing(b) {
+  if (!b) return "";
+  const s = { id: "brief", no: "★", zh: b.zh, en: b.en, nav: "Brief", when: "Start here", where: "For the DJ and the planner", kind: "brief" };
+  return `<section id="brief" class="sec brief" style="--c:${b.color}">
+    <header class="poster p-brief">
+      <div class="corner tl">★ · ${h(b.zh)}<br>${h(b.en)}</div>
+      <div class="corner tr">Start here</div>
+      <span class="vsign" aria-hidden="true">${h(b.zh)}</span>
+      <h2><span class="pno">For the DJ</span>Read me first</h2>
+      <div class="corner bl">For the DJ and the planner</div>
+      <div class="corner br">5 minute read</div>
+    </header>
+    <div class="sbody">
+      <p class="brief lead">${h(b.intro)}</p>
+      <p class="label">The room</p><p class="brief">${h(b.crowd)}</p>
+      <p class="label">How to read this site</p>
+      <dl class="howto">${b.howto.map(([k, v]) => `<dt>${h(k)}</dt><dd>${h(v)}</dd>`).join("")}</dl>
+      <p class="label">What we'd love from you</p>
+      <ol class="asks">${b.asks.map((a) => `<li>${h(a)}</li>`).join("")}</ol>
+      <p class="label">Let's talk through (DJ + planner)</p>
+      <ul class="talk">${b.talk.map((a) => `<li>${h(a)}</li>`).join("")}</ul>
+    </div>
+  </section>`;
+}
+
 function render(model) {
   const { site } = model;
   document.getElementById("couple").textContent = site.event.couple;
   document.getElementById("h-date").innerHTML = h(site.event.date).replace(" ", "<br>");
   document.getElementById("h-venue").textContent = site.event.venue;
-  if (site.event.djAsk) document.getElementById("djask").textContent = `One ask: ${site.event.djAsk}`;
-  document.getElementById("lineup").innerHTML = site.sections
+  document.getElementById("lineup").innerHTML = (site.briefing ? `<a href="#brief" class="lu-brief"><small>Start here</small>Read me first</a>` : "") + site.sections
     .map((s) => `<a href="#${s.id}" style="--c:${s.color}"><small>${h(s.when)}</small>${h(s.en)}</a>`)
     .join("");
 
-  document.getElementById("nav").innerHTML = site.sections
+  document.getElementById("nav").innerHTML = (site.briefing ? `<a href="#brief" style="--c:#f1efe8"><span>★</span> Brief</a>` : "") + site.sections
     .map((s) => `<a href="#${s.id}" style="--c:${s.color}"><span>${h(s.no)}</span> ${h(s.nav || s.en)}</a>`)
     .join("");
 
-  document.getElementById("main").innerHTML = site.sections
+  document.getElementById("main").innerHTML = renderBriefing(site.briefing) + site.sections
     .map((s) => {
       const body = s.kind === "moments" ? renderMoments(s) : s.kind === "board" ? renderBoard(s) : renderPlaylist(s);
       return `<section id="${s.id}" class="sec ${s.kind}" style="--c:${s.color}">${sectionHead(s)}<div class="sbody">${body}</div></section>`;
