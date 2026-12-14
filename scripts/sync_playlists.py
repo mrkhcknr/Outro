@@ -183,6 +183,8 @@ def read_spotify_playlist(url):
         artist = d.get("subtitle")
         if not artist and isinstance(d.get("artists"), list):
             artist = ", ".join(a.get("name", "") for a in d["artists"] if isinstance(a, dict))
+        if isinstance(artist, str):
+            artist = re.sub(r"\s*,\s*", ", ", artist.replace("\xa0", " ")).strip()
         prev = d.get("audioPreview") or {}
         tracks.append({
             "id": "sp:" + tid,

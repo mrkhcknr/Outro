@@ -211,7 +211,7 @@
      "key": "mandopop",
      "en": "Mandopop",
      "zh": "華語流行",
-     "label": "Robert's Mandopop picks",
+     "label": "Robert's picks · Mandopop + J-pop",
      "note": "Some of these could work in the after party too. Your call."
     }
    ],
@@ -225,9 +225,10 @@
      "Most accessible",
      "Film scores",
      "Cinematic synth-pop",
-     "Post-punk classics"
+     "Post-punk classics",
+     "Mandopop + J-pop"
     ],
-    "texture": "Film-score strings and piano, widescreen synths (M83), 80s post-punk (New Order, Joy Division), singalong pop",
+    "texture": "Film-score strings and piano, widescreen synths (M83), 80s post-punk (New Order, Joy Division), singalong pop, Mandopop and J-pop (Robert's picks)",
     "energy": "3 → 5 / 10, under conversation",
     "when": "18:00–20:00",
     "line": "The friendliest stretch of the night, for every table from grandparents to kids, still sounding like our party.",
@@ -255,6 +256,7 @@
     ],
     "notes": [
      "Family favourites to lean on: Landslide, Castle on the Hill, Shallow, Cherish",
+     "Robert's picks: Jay Chou, Leehom Wang, Mayday, Jolin, Stefanie Sun, David Tao, plus Utada",
      "Still sounds like our party, not background music",
      "Tonight, Tonight is for the entrance only"
     ]
