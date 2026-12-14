@@ -190,7 +190,7 @@ main { max-width: none; }
 .play:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .fullhint { margin: 8px 0 6px; font-size: 12px; color: var(--dim); }
 .row {
-  width: 100%; display: grid; grid-template-columns: 34px 1fr auto auto; gap: 8px; align-items: center;
+  width: 100%; display: grid; grid-template-columns: 34px 1fr auto auto 14px; gap: 8px; align-items: center;
   background: none; border: 0; color: inherit; font: inherit; text-align: left; padding: 13px 0; cursor: pointer;
 }
 .row:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
@@ -228,11 +228,13 @@ main { max-width: none; }
 details.more { margin-top: 14px; }
 details.more > summary {
   cursor: pointer; list-style: none; font: 900 12px/1 var(--title); font-stretch: 125%; text-transform: uppercase;
-  color: var(--c); padding: 8px 0;
+  color: var(--c); padding: 9px 12px; display: inline-flex; align-items: center; gap: 8px;
+  border: 1.5px solid var(--c); border-radius: 999px;
 }
+details.more > summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); transition: transform .2s; }
+details.more[open] > summary::after { transform: rotate(-135deg) translateY(-2px); }
 details.more > summary::-webkit-details-marker { display: none; }
-details.more > summary::before { content: "+ "; }
-details.more[open] > summary::before { content: "– "; }
+
 details.more[open] > summary { margin-bottom: 8px; }
 .room b { font-weight: 700; color: var(--c); }
 .vibe.pending p:last-child { color: var(--dim); margin: 0; }
@@ -297,4 +299,7 @@ body.np-on footer { padding-bottom: 80px; }
 
 .fixed-in-board .zh-inline { display: block; margin: 6px 0 0; vertical-align: 0; }
 @media (min-width: 760px) and (max-width: 1100px) { .poster .corner { font-size: 13px; } .poster .corner.bl, .poster .corner.br { max-width: 44%; } }
-.row.notag { grid-template-columns: 1fr auto auto; }
+.row.notag { grid-template-columns: 1fr auto auto 14px; }
+/* Tap affordance: a chevron on every track row, flips when open. */
+.row .chev { width: 8px; height: 8px; border-right: 2px solid var(--dim); border-bottom: 2px solid var(--dim); transform: rotate(45deg); margin-top: -4px; transition: transform .2s, border-color .2s; }
+.row[aria-expanded="true"] .chev { transform: rotate(-135deg); margin-top: 4px; border-color: var(--c); }

@@ -43,6 +43,7 @@ function trackRow(t, { tag, len, color }) {
       <span class="ttl"><b>${h(t.title)}</b><small>${who(t)}${h(t.artist || t.resolvedArtist || "")}</small></span>
       ${star ? `<span class="star" title="${t.stars >= 2 ? "Must-play" : "Favourite"}">${star}</span>` : ""}
       <span class="len">${h(len || "")}</span>
+      <span class="chev" aria-hidden="true"></span>
     </button>
     <div class="detail" hidden>
       ${chips ? `<div class="chipline">${chips}</div>` : ""}
