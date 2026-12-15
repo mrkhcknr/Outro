@@ -38,7 +38,7 @@
   },
   {
    "id": "ceremony",
-   "no": "01–04",
+   "no": "01–05",
    "zh": "儀式",
    "en": "Ceremony",
    "nav": "Ceremony",
@@ -50,11 +50,11 @@
    "moments": [
     {
      "no": "01",
-     "zh": "序曲 · 伴郎伴娘進場",
-     "en": "Preludes + processional",
+     "zh": "序曲",
+     "en": "Preludes",
      "tracks": [
       {
-       "tag": "PRE",
+       "tag": "1",
        "title": "Motion Picture Soundtrack",
        "artist": "Vitamin String Quartet (orig. Radiohead)",
        "album": "Strung Out On Kid A: VSQ Performs Radiohead",
@@ -64,14 +64,21 @@
        "from": "mark"
       },
       {
-       "tag": "PRE",
+       "tag": "2",
        "title": "Starálfur",
        "artist": "Vitamin String Quartet (orig. Sigur Rós)",
        "album": "Vitamin String Quartet Performs Sigur Rós",
        "apple": "https://music.apple.com/us/album/star%C3%A1lfur/628093491?i=628093502",
        "note": "Play in full.",
        "from": "mark"
-      },
+      }
+     ]
+    },
+    {
+     "no": "02",
+     "zh": "伴郎伴娘進場",
+     "en": "Wedding party processional",
+     "tracks": [
       {
        "tag": "1",
        "title": "Hoppípolla",
@@ -85,7 +92,7 @@
      ]
     },
     {
-     "no": "02",
+     "no": "03",
      "zh": "Mark 進場",
      "en": "Mark walks",
      "tracks": [
@@ -109,7 +116,7 @@
      ]
     },
     {
-     "no": "03",
+     "no": "04",
      "zh": "Robert 進場",
      "en": "Robert walks",
      "tracks": [
@@ -124,7 +131,7 @@
      ]
     },
     {
-     "no": "04",
+     "no": "05",
      "zh": "退場",
      "en": "Recessional / exit",
      "tracks": [
@@ -182,7 +189,7 @@
   },
   {
    "id": "cocktails",
-   "no": "05",
+   "no": "06",
    "zh": "雞尾酒",
    "en": "Cocktails, post-ceremony",
    "nav": "Cocktails",
@@ -211,7 +218,7 @@
   },
   {
    "id": "dinner",
-   "no": "06",
+   "no": "07",
    "zh": "晚宴",
    "en": "Dinner reception",
    "nav": "Dinner reception",
@@ -264,7 +271,7 @@
   },
   {
    "id": "up",
-   "no": "07",
+   "no": "08",
    "zh": "派對",
    "en": "After party",
    "nav": "After party",
@@ -379,7 +386,7 @@
   },
   {
    "id": "down",
-   "no": "08",
+   "no": "09",
    "zh": "慢歌",
    "en": "After party · slow",
    "nav": "Slow",
@@ -435,7 +442,7 @@
   "howto": [
    [
     "Fixed",
-    "00–05 and the dinner entrance: exact tracks and cues."
+    "00–06 and the dinner entrance: exact tracks and cues."
    ],
    [
     "Inspiration",
