@@ -32,7 +32,7 @@
     "when": "16:30–17:00",
     "texture": "Chamber-string arrangements of 90s alt rock, art rock, Kid A-era electronica and glitch (Idioteque, 15 Step), plus acoustic ballads (True Love Waits)",
     "notes": [
-     "Motion Picture Soundtrack is held for the line-up cue"
+     "Motion Picture Soundtrack and Starálfur are held for the ceremony preludes"
     ]
    }
   },
@@ -50,8 +50,8 @@
    "moments": [
     {
      "no": "01",
-     "zh": "伴郎伴娘進場",
-     "en": "Wedding party processional",
+     "zh": "序曲 · 伴郎伴娘進場",
+     "en": "Preludes + processional",
      "tracks": [
       {
        "tag": "PRE",
@@ -59,8 +59,17 @@
        "artist": "Vitamin String Quartet (orig. Radiohead)",
        "album": "Strung Out On Kid A: VSQ Performs Radiohead",
        "apple": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022",
-       "cue": "Right before the ceremony starts",
-       "note": "Wedding party lines up.",
+       "cue": "Right after Ruby announces the ceremony is about to begin",
+       "note": "Play in full.",
+       "from": "mark"
+      },
+      {
+       "tag": "PRE",
+       "title": "Starálfur",
+       "artist": "Vitamin String Quartet (orig. Sigur Rós)",
+       "album": "Vitamin String Quartet Performs Sigur Rós",
+       "apple": "https://music.apple.com/us/album/star%C3%A1lfur/628093491?i=628093502",
+       "note": "Play in full.",
        "from": "mark"
       },
       {
@@ -145,6 +154,10 @@
     "when": "17:00–17:30, sunset",
     "texture": "String quartet (Sigur Rós, Ben Folds covers), Bach solo cello",
     "arc": [
+     [
+      "Preludes",
+      "Motion Picture Soundtrack, then Starálfur, in full"
+     ],
      [
       "Processional",
       "Hoppípolla: the wedding party walks in"
