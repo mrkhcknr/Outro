@@ -28,6 +28,13 @@ function seekOnFirstPlay(iframe, ms) {
   }).catch(() => {});
 }
 
+// SoundCloud sets open in SoundCloud itself, at Robert's start point, after a confirm.
+const SC_LOGO = `<svg viewBox="0 0 32 16" width="26" height="13" aria-hidden="true"><g fill="currentColor"><rect x="0" y="9" width="1.6" height="6" rx=".8"/><rect x="3" y="7" width="1.6" height="8" rx=".8"/><rect x="6" y="5" width="1.6" height="10" rx=".8"/><rect x="9" y="4" width="1.6" height="11" rx=".8"/><rect x="12" y="2.5" width="1.6" height="12.5" rx=".8"/><path d="M15 2.2A7 7 0 0 1 25.6 7.1 4 4 0 1 1 27.9 15H15z"/></g></svg>`;
+const scAt = (url, ms) => {
+  const s = Math.floor(Number(ms || 0) / 1000);
+  return s ? `${url}#t=${Math.floor(s / 3600)}h${Math.floor((s % 3600) / 60)}m${s % 60}s` : url;
+};
+
 function trackRow(t, { tag, len, color }) {
   const spOnly = !t.apple && !t.url && t.spotify;
   const embed = embedUrl(t.apple || t.url) || (spOnly ? embedUrl(t.spotify) : null) || scEmbed(t.soundcloud, color);
@@ -38,7 +45,7 @@ function trackRow(t, { tag, len, color }) {
   const star = stars(t.stars);
   return `
   <li class="track${t.stars >= 2 ? " must" : ""}">
-    ${t.preview ? `<button class="play" data-src="${h(t.preview)}" aria-label="Play 30-second preview of ${h(t.title)}"><span class="ico"></span><span class="bar"></span></button>` : `<span class="play none" aria-hidden="true"></span>`}
+    ${!t.preview && t.ref && t.soundcloud ? `<a class="play sc" href="${h(scAt(t.soundcloud, t.startMs))}" target="_blank" rel="noopener" data-title="${h(t.title)}" data-cue="${h(t.cue || "")}" aria-label="Open ${h(t.title)} on SoundCloud">${SC_LOGO}</a>` : t.preview ? `<button class="play" data-src="${h(t.preview)}" aria-label="Play 30-second preview of ${h(t.title)}"><span class="ico"></span><span class="bar"></span></button>` : `<span class="play none" aria-hidden="true"></span>`}
     <button class="row${tag ? "" : " notag"}" aria-expanded="false" ${embed ? `data-embed="${h(embed)}"` : ""} ${!t.apple && !t.url && t.soundcloud && t.startMs ? `data-start="${t.startMs}"` : ""}>
       ${tag ? `<span class="tag">${h(tag)}</span>` : ""}
       <span class="ttl"><b>${h(t.title)}</b><small>${who(t)}${h(t.artist || t.resolvedArtist || "")}</small></span>
@@ -304,6 +311,15 @@ function render(model) {
     if (!npTarget) return;
     const top = npTarget.getBoundingClientRect().top + window.scrollY - (document.getElementById("nav").offsetHeight + 12);
     window.scrollTo({ top, behavior: "smooth" });
+  });
+
+  document.getElementById("main").addEventListener("click", (e) => {
+    const a = e.target.closest("a.play.sc");
+    if (!a) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const at = a.dataset.cue ? ` (${a.dataset.cue})` : "";
+    if (window.confirm(`Open "${a.dataset.title}" on SoundCloud${at}?`)) window.open(a.href, "_blank", "noopener");
   });
 
   // Tap a track: open its detail and load the player only then (no autoplay, no 50 iframes).

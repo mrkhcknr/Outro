@@ -1,4 +1,57 @@
 {
  "_about": "Per-track extras keyed by Apple Music song id. stars: 1 = Favourite, 2 = Must-play (keep must-plays to about 3). cue: a short 'listen for' chip. note: anything the DJ should know. Mark asks for changes in Claude; they are not edited on the page. from: 'mark' or 'robert' overrides who picked a track (default: the playlist's owner).",
- "tracks": {}
+ "tracks": {
+  "1525506990": {
+   "stars": 1
+  },
+  "1504978883": {
+   "stars": 1
+  },
+  "1525506452": {
+   "stars": 1
+  },
+  "1641743700": {
+   "stars": 1
+  },
+  "439807774": {
+   "stars": 1
+  },
+  "1851230278": {
+   "stars": 1
+  },
+  "1851230272": {
+   "stars": 1
+  },
+  "971262282": {
+   "stars": 1
+  },
+  "1442949238": {
+   "stars": 2
+  },
+  "840431935": {
+   "stars": 2
+  },
+  "74769301": {
+   "stars": 1
+  },
+  "1258823631": {
+   "stars": 1
+  },
+  "1247685004": {
+   "stars": 1
+  },
+  "165274273": {
+   "stars": 2,
+   "from": "robert"
+  },
+  "1434005924": {
+   "stars": 1
+  },
+  "1476727670": {
+   "stars": 1
+  },
+  "1792667005": {
+   "stars": 1
+  }
+ }
 }
