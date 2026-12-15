@@ -183,6 +183,7 @@ main { max-width: none; }
   position: relative; width: 36px; height: 36px; margin-top: 11px; border: 0; padding: 0; cursor: pointer;
   background: var(--c); color: #0b0b0c; display: grid; place-items: center; overflow: hidden;
 }
+.play.sc { background: #ff5500; color: #fff; text-decoration: none; }
 .play.none { background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
 .play .ico { width: 0; height: 0; border-left: 11px solid currentColor; border-top: 7px solid transparent; border-bottom: 7px solid transparent; margin-left: 3px; }
 .play.on .ico { width: 10px; height: 12px; border: 0; margin: 0; background: linear-gradient(90deg, currentColor 0 35%, transparent 35% 65%, currentColor 65%); }
