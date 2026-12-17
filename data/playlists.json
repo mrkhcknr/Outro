@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-15T08:36:07Z",
+ "syncedAt": "2026-12-17T09:14:24Z",
  "playlists": {
   "welcome": {
    "url": "https://music.apple.com/us/playlist/wedding-welcome-cocktails/pl.u-MDojTe6Nr21",
@@ -172,7 +172,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-15T08:36:07Z"
+   "readAt": "2026-12-17T09:14:24Z"
   },
   "ceremony": {
    "url": "https://music.apple.com/us/playlist/wedding-ceremony-ideas/pl.u-MDeWFe6Nr21",
@@ -189,6 +189,15 @@
      "durationMs": 179653,
      "url": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/e2/72/bee272a9-eb2d-eddb-d4d5-93e10052172c/mzaf_17132327554722254804.plus.aac.p.m4a"
+    },
+    {
+     "id": "1368090483",
+     "title": "On The Nature Of Daylight",
+     "artist": "Max Richter, Louisa Fuller, Natalia Bonner, John Metcalfe, Philip Sheppard & Chris Worsey",
+     "album": "The Blue Notebooks (15 Years)",
+     "durationMs": 371747,
+     "url": "https://music.apple.com/us/album/on-the-nature-of-daylight/1368089903?i=1368090483",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/ec/31/85ec3121-880e-8d05-70ee-a3f5cad67d29/mzaf_13875593167782602175.plus.aac.p.m4a"
     },
     {
      "id": "628093502",
@@ -237,7 +246,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-15T08:36:07Z"
+   "readAt": "2026-12-17T09:14:24Z"
   },
   "cocktails": {
    "url": "https://music.apple.com/us/playlist/wedding-cocktails-post-ceremony/pl.u-06lWCJK4b2k",
@@ -374,7 +383,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-15T08:36:07Z"
+   "readAt": "2026-12-17T09:14:24Z"
   },
   "dinner": {
    "url": "https://music.apple.com/us/playlist/wedding-reception-dinner/pl.u-EdMdCv4Vx9k",
@@ -709,7 +718,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-15T08:36:07Z"
+   "readAt": "2026-12-17T09:14:24Z"
   },
   "up": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-tracks-to-sample/pl.u-Edv4Tv4Vx9k",
@@ -978,10 +987,19 @@
      "durationMs": 371533,
      "url": "https://music.apple.com/us/album/on-hold-jamie-xx-remix/1851305193?i=1851305194",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/11/e3/f811e394-d8af-5c3a-0ef9-4fbfbab23fc2/mzaf_1014245806939443479.plus.aac.p.m4a"
+    },
+    {
+     "id": "1551184356",
+     "title": "Run",
+     "artist": "Tourist",
+     "album": "U",
+     "durationMs": 359785,
+     "url": "https://music.apple.com/us/album/run/1551184041?i=1551184356",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/cc/2f/b8cc2f6f-b034-4941-b4d2-41a847eb57c8/mzaf_16786730523749188294.plus.aac.p.m4a"
     }
    ],
    "error": null,
-   "readAt": "2026-12-15T08:36:07Z"
+   "readAt": "2026-12-17T09:14:24Z"
   },
   "down": {
    "url": "https://music.apple.com/us/playlist/wedding-after-party-slow-tracks/pl.u-XkYrTB5XqoM",
@@ -1118,7 +1136,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-15T08:36:07Z"
+   "readAt": "2026-12-17T09:14:24Z"
   },
   "mandopop": {
    "url": "https://music.apple.com/us/playlist/wedding-dinner-music/pl.u-yZ7ltB8bxDL",
@@ -1597,7 +1615,7 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-15T08:36:07Z"
+   "readAt": "2026-12-17T09:14:24Z"
   },
   "upRobert": {
    "url": "https://music.apple.com/us/playlist/wedding-party-music/pl.u-XkJEFB5XqoM",
@@ -1905,16 +1923,668 @@
     }
    ],
    "error": null,
-   "readAt": "2026-12-15T08:36:07Z"
+   "readAt": "2026-12-17T09:14:24Z"
+  },
+  "zzCmpDinner": {
+   "url": null,
+   "spotify": "https://open.spotify.com/playlist/7rNakM7VKxB0zyaB4WWWhN",
+   "soundcloud": null,
+   "from": "mark",
+   "name": "Wedding Reception Dinner",
+   "tracks": [
+    {
+     "id": "sp:2RV7txGGF5WqFYz9epbmMu",
+     "title": "Tonight, Tonight - Strings Alone Mix",
+     "artist": "The Smashing Pumpkins",
+     "album": null,
+     "durationMs": 161007,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/2RV7txGGF5WqFYz9epbmMu",
+     "preview": "https://p.scdn.co/mp3-preview/e979e29d69904c56e88f4f2bc7e9f98eb8c06188"
+    },
+    {
+     "id": "sp:5R96PHcqOGjgj23D98F6mf",
+     "title": "Brace (feat. Rainsford)",
+     "artist": "Twin Shadow, Rainsford",
+     "album": null,
+     "durationMs": 206561,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/5R96PHcqOGjgj23D98F6mf",
+     "preview": "https://p.scdn.co/mp3-preview/88f0b88d6a696707e9844079d60b0dfa2d056f54"
+    },
+    {
+     "id": "sp:5Tgg3YgkGLnT9dxR2Qpqy1",
+     "title": "Dominoes",
+     "artist": "Twin Shadow",
+     "album": null,
+     "durationMs": 213543,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/5Tgg3YgkGLnT9dxR2Qpqy1",
+     "preview": "https://p.scdn.co/mp3-preview/8e2942a1c3fcc935e6e155015891700850105efa"
+    },
+    {
+     "id": "sp:7K1nLD1WjZaisq0IDNcgL8",
+     "title": "Awkward Backward",
+     "artist": "Twin Shadow",
+     "album": null,
+     "durationMs": 267755,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/7K1nLD1WjZaisq0IDNcgL8",
+     "preview": "https://p.scdn.co/mp3-preview/cf343034e0dff80572658a4195dd5bac8261ec61"
+    },
+    {
+     "id": "sp:2xzzSkFGtf0w5ZATRYa1Tg",
+     "title": "Eyes Shut",
+     "artist": "Olly Alexander (Years & Years)",
+     "album": null,
+     "durationMs": 198226,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/2xzzSkFGtf0w5ZATRYa1Tg",
+     "preview": "https://p.scdn.co/mp3-preview/df9db5898c28e80ff2042bf321a33f1df22c45c5"
+    },
+    {
+     "id": "sp:2QVmiA93GVhWNTWQctyY1K",
+     "title": "Outro",
+     "artist": "M83",
+     "album": null,
+     "durationMs": 247026,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/2QVmiA93GVhWNTWQctyY1K",
+     "preview": "https://p.scdn.co/mp3-preview/a402294a1e2b88463f0a1bc1174e427097a07c73"
+    },
+    {
+     "id": "sp:6XDFFeinPXgy3auyC7huoC",
+     "title": "Intro",
+     "artist": "M83",
+     "album": null,
+     "durationMs": 322760,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/6XDFFeinPXgy3auyC7huoC",
+     "preview": "https://p.scdn.co/mp3-preview/f713c63794da2f1404a2e7a652cd5632615ad1ab"
+    },
+    {
+     "id": "sp:6GyFP1nfCDB8lbD2bG0Hq9",
+     "title": "Midnight City",
+     "artist": "M83",
+     "album": null,
+     "durationMs": 243960,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/6GyFP1nfCDB8lbD2bG0Hq9",
+     "preview": "https://p.scdn.co/mp3-preview/7390c5b0499fa45b3c1e11e99075849b798675dd"
+    },
+    {
+     "id": "sp:6T0dHDN1lPn5jamdHlWypt",
+     "title": "Kim & Jessie",
+     "artist": "M83",
+     "album": null,
+     "durationMs": 323373,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/6T0dHDN1lPn5jamdHlWypt",
+     "preview": "https://p.scdn.co/mp3-preview/f5637bad557f3040dcf56da30c8cb3731c783504"
+    },
+    {
+     "id": "sp:4iG2gAwKXsOcijVaVXzRPW",
+     "title": "Time to Pretend",
+     "artist": "MGMT",
+     "album": null,
+     "durationMs": 261000,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4iG2gAwKXsOcijVaVXzRPW",
+     "preview": "https://p.scdn.co/mp3-preview/432d9ef677367b9a13269d62392ceb8a833a9636"
+    },
+    {
+     "id": "sp:7xELyh74BAno0c57cfpnRZ",
+     "title": "Kids",
+     "artist": "MGMT",
+     "album": null,
+     "durationMs": 302840,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/7xELyh74BAno0c57cfpnRZ",
+     "preview": "https://p.scdn.co/mp3-preview/b076470606eaa3c458201fc207afcae6b71dede7"
+    },
+    {
+     "id": "sp:0jHuggE1BEu6e278g8JxbL",
+     "title": "Us - 2005 Remaster",
+     "artist": "Regina Spektor",
+     "album": null,
+     "durationMs": 288773,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/0jHuggE1BEu6e278g8JxbL",
+     "preview": "https://p.scdn.co/mp3-preview/7816cf80d2638f6a892b3cae6a6b5dd7780c315c"
+    },
+    {
+     "id": "sp:01hVNS0lbMUy4X5iZn9Dp2",
+     "title": "Landslide",
+     "artist": "Fleetwood Mac",
+     "album": null,
+     "durationMs": 198822,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/01hVNS0lbMUy4X5iZn9Dp2",
+     "preview": "https://p.scdn.co/mp3-preview/c56024c487393715da130f026ba98a4a529a46e0"
+    },
+    {
+     "id": "sp:6DaKMsQDmHMJbKYyU7AUFA",
+     "title": "One Last Kiss",
+     "artist": "Hikaru Utada",
+     "album": null,
+     "durationMs": 249903,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/6DaKMsQDmHMJbKYyU7AUFA",
+     "preview": "https://p.scdn.co/mp3-preview/707c0538c1a66f5c324db702bf657df034702a3d"
+    },
+    {
+     "id": "sp:5HLnHfVreT57ESXAU0szPC",
+     "title": "Cherish",
+     "artist": "Madonna",
+     "album": null,
+     "durationMs": 229600,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/5HLnHfVreT57ESXAU0szPC",
+     "preview": "https://p.scdn.co/mp3-preview/dadc3d503e08a3ecf49e72947d35f9798c531585"
+    },
+    {
+     "id": "sp:2wXhdaTnmkkFSOidKfnOxA",
+     "title": "Want You Back",
+     "artist": "HAIM",
+     "album": null,
+     "durationMs": 232120,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/2wXhdaTnmkkFSOidKfnOxA",
+     "preview": "https://p.scdn.co/mp3-preview/88bcc94c67081cf22c14cf247ef91a5f68ddfdcb"
+    },
+    {
+     "id": "sp:3e4AMdlD1b3dKdC12WBnSd",
+     "title": "Remember When",
+     "artist": "Blue Hawaii",
+     "album": null,
+     "durationMs": 198850,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/3e4AMdlD1b3dKdC12WBnSd",
+     "preview": "https://p.scdn.co/mp3-preview/ce2097abccd52c5a7e23846fba9aa299029c5924"
+    },
+    {
+     "id": "sp:4U6GYrZi0xvNkUmFitCDED",
+     "title": "Tilted",
+     "artist": "Christine and the Queens",
+     "album": null,
+     "durationMs": 233247,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4U6GYrZi0xvNkUmFitCDED",
+     "preview": "https://p.scdn.co/mp3-preview/be09b354d2937eba752a05b8e3819656b39549b2"
+    },
+    {
+     "id": "sp:2jpKZFnBk98Ud3EoZiBOTf",
+     "title": "Here With Me",
+     "artist": "Marshmello, CHVRCHES",
+     "album": null,
+     "durationMs": 156313,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/2jpKZFnBk98Ud3EoZiBOTf",
+     "preview": "https://p.scdn.co/mp3-preview/bc4e0af118b5960c03c2e4b9501617bd0a266027"
+    },
+    {
+     "id": "sp:4mYALNxs9ADHj99ecfpnlj",
+     "title": "Bury It",
+     "artist": "CHVRCHES, Hayley Williams",
+     "album": null,
+     "durationMs": 188214,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4mYALNxs9ADHj99ecfpnlj",
+     "preview": "https://p.scdn.co/mp3-preview/dd1ea51ceb84e4eba9d8e5d8b3fe5e69f0d48cd1"
+    },
+    {
+     "id": "sp:1xUFe31j76vgEII0liAQQY",
+     "title": "Clearest Blue",
+     "artist": "CHVRCHES",
+     "album": null,
+     "durationMs": 233769,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/1xUFe31j76vgEII0liAQQY",
+     "preview": "https://p.scdn.co/mp3-preview/a23da6827adee74413703fef2ff920c05d6a4bf3"
+    },
+    {
+     "id": "sp:6PCUP3dWmTjcTtXY02oFdT",
+     "title": "Castle on the Hill",
+     "artist": "Ed Sheeran",
+     "album": null,
+     "durationMs": 261153,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/6PCUP3dWmTjcTtXY02oFdT",
+     "preview": "https://p.scdn.co/mp3-preview/f3cb6f2e07da189bbace23509fd9c03d63949292"
+    },
+    {
+     "id": "sp:4nYtqZDscX8TLvR4p0ON1s",
+     "title": "道",
+     "artist": "Hikaru Utada",
+     "album": null,
+     "durationMs": 216013,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4nYtqZDscX8TLvR4p0ON1s",
+     "preview": "https://p.scdn.co/mp3-preview/301245c04ae6524a7f887d9d8c8b55f0c92d61cf"
+    },
+    {
+     "id": "sp:61E8w4M1XI9PSYjWNXIRkA",
+     "title": "Ceremony - 2011 Total Version",
+     "artist": "New Order",
+     "album": null,
+     "durationMs": 277813,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/61E8w4M1XI9PSYjWNXIRkA",
+     "preview": "https://p.scdn.co/mp3-preview/35a7eb5452400867d5aa104eb16f55ce64247d4c"
+    },
+    {
+     "id": "sp:4N42ow0h4JoK68OQwOzsQn",
+     "title": "Love Will Tear Us Apart",
+     "artist": "Joy Division",
+     "album": null,
+     "durationMs": 206226,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4N42ow0h4JoK68OQwOzsQn",
+     "preview": "https://p.scdn.co/mp3-preview/b8ff978d203c24942b15daa64413b96541f2e684"
+    },
+    {
+     "id": "sp:345bkgXOneUbSi9qETPLUE",
+     "title": "Atmosphere",
+     "artist": "Joy Division",
+     "album": null,
+     "durationMs": 251866,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/345bkgXOneUbSi9qETPLUE",
+     "preview": "https://p.scdn.co/mp3-preview/2a90047a94fe3608c10fe39fd0128a65da614125"
+    },
+    {
+     "id": "sp:4vdbv3h39aApvT5Z4CR1E4",
+     "title": "Regret - 2011 Total Version",
+     "artist": "New Order",
+     "album": null,
+     "durationMs": 250773,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4vdbv3h39aApvT5Z4CR1E4",
+     "preview": "https://p.scdn.co/mp3-preview/764c5ed491c360a16626aed1e40b86cc15a7158c"
+    },
+    {
+     "id": "sp:1wdPwN9fNrSs4V9T7bJyUB",
+     "title": "When the Lights Turn Out",
+     "artist": "Twin Shadow",
+     "album": null,
+     "durationMs": 210373,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/1wdPwN9fNrSs4V9T7bJyUB",
+     "preview": "https://p.scdn.co/mp3-preview/14277b4c17bc98d0da71d664484523234b1f4951"
+    },
+    {
+     "id": "sp:5dwMQwZvaPo9QzPqRF3aaR",
+     "title": "Tilted",
+     "artist": "Christine and the Queens",
+     "album": null,
+     "durationMs": 233247,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/5dwMQwZvaPo9QzPqRF3aaR",
+     "preview": "https://p.scdn.co/mp3-preview/5682138a47b4c1dfe4a4b5ab68760a62e9ba37e3"
+    },
+    {
+     "id": "sp:4BuEeCFGckIuwd15jvgQ2J",
+     "title": "Taking Me Higher",
+     "artist": "ILLENIUM",
+     "album": null,
+     "durationMs": 164888,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4BuEeCFGckIuwd15jvgQ2J",
+     "preview": "https://p.scdn.co/mp3-preview/12108458b78f4ac793e909e7254901322c8fa7f8"
+    },
+    {
+     "id": "sp:5QtyKicaRI50MirnefUL5c",
+     "title": "Shallow",
+     "artist": "Lady Gaga, Bradley Cooper",
+     "album": null,
+     "durationMs": 215733,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/5QtyKicaRI50MirnefUL5c",
+     "preview": "https://p.scdn.co/mp3-preview/b54b873194a538cd4e6c6a7aedda9df900f1d1d5"
+    },
+    {
+     "id": "sp:1TFv0KXyFvC7eCP2ury0KV",
+     "title": "スパークル - movie ver.",
+     "artist": "RADWIMPS",
+     "album": null,
+     "durationMs": 537653,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/1TFv0KXyFvC7eCP2ury0KV",
+     "preview": "https://p.scdn.co/mp3-preview/22791373ba67894ab0dda90271cdfabadbf2587f"
+    },
+    {
+     "id": "sp:09ygbOTwthL32QTTv7TgZS",
+     "title": "Prelude: The Atlas March",
+     "artist": "Tom Tykwer, Johnny Klimek, Reinhold Heil",
+     "album": null,
+     "durationMs": 74992,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/09ygbOTwthL32QTTv7TgZS",
+     "preview": "https://p.scdn.co/mp3-preview/eaaa52ce9cc8fe7268642133385f382314a36454"
+    },
+    {
+     "id": "sp:56oReVXIfUO9xkX7pHmEU0",
+     "title": "On the Nature of Daylight",
+     "artist": "Max Richter, Louisa Fuller, Natalia Bonner, John Metcalfe, Philip Sheppard, Chris Worsey",
+     "album": null,
+     "durationMs": 371746,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/56oReVXIfUO9xkX7pHmEU0",
+     "preview": "https://p.scdn.co/mp3-preview/7419dd055105573f6b5fe08bdfe0ae9243a70a7b"
+    }
+   ],
+   "error": null,
+   "readAt": "2026-12-17T09:14:24Z"
+  },
+  "zzCmpUp": {
+   "url": null,
+   "spotify": "https://open.spotify.com/playlist/6YDxTlzCkBMuSj1RuAl6Ju",
+   "soundcloud": null,
+   "from": "mark",
+   "name": "Wedding After Party - Tracks to Sample",
+   "tracks": [
+    {
+     "id": "sp:3FV0YFGD7tTqhMbwm3oTgM",
+     "title": "Mine or Yours (Yaeji Remix)",
+     "artist": "Hikaru Utada, Yaeji",
+     "album": null,
+     "durationMs": 255582,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/3FV0YFGD7tTqhMbwm3oTgM",
+     "preview": "https://p.scdn.co/mp3-preview/644da59e2078fff07af7c853eba1f6a7b3279dae"
+    },
+    {
+     "id": "sp:1mGfp3EfyHWFFEEBje0diy",
+     "title": "Dotsanddashes",
+     "artist": "Bearcubs",
+     "album": null,
+     "durationMs": 213103,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/1mGfp3EfyHWFFEEBje0diy",
+     "preview": "https://p.scdn.co/mp3-preview/5706cc33bea166b44c7739e5b67268f81230c39a"
+    },
+    {
+     "id": "sp:3Rc2ajBMInxeNGVkMPC92Y",
+     "title": "Dancing On My Own",
+     "artist": "Robyn",
+     "album": null,
+     "durationMs": 285973,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/3Rc2ajBMInxeNGVkMPC92Y",
+     "preview": "https://p.scdn.co/mp3-preview/7d025c444ac68bb2f20e48dd0259d68af79a5198"
+    },
+    {
+     "id": "sp:7ju97lgwC2rKQ6wwsf9no9",
+     "title": "Rain On Me (with Ariana Grande)",
+     "artist": "Lady Gaga, Ariana Grande",
+     "album": null,
+     "durationMs": 182200,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/7ju97lgwC2rKQ6wwsf9no9",
+     "preview": "https://p.scdn.co/mp3-preview/0e1f4d14825f1a67b816669d4fd15131c097f056"
+    },
+    {
+     "id": "sp:0FPxUQoBxCSY8Cze1BW0vs",
+     "title": "Different",
+     "artist": "Barry Can't Swim",
+     "album": null,
+     "durationMs": 206693,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/0FPxUQoBxCSY8Cze1BW0vs",
+     "preview": "https://p.scdn.co/mp3-preview/53d1b75afa72ff47c8c50000f0d6df692544e0d2"
+    },
+    {
+     "id": "sp:4Cna7QxOOTNnylVHLtShCi",
+     "title": "Human Nature",
+     "artist": "Madonna",
+     "album": null,
+     "durationMs": 293933,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4Cna7QxOOTNnylVHLtShCi",
+     "preview": "https://p.scdn.co/mp3-preview/5357322966e8267bc7003d65cff59c5923b1711f"
+    },
+    {
+     "id": "sp:6HZ9VeI5IRFCNQLXhpF4bq",
+     "title": "I Love It (feat. Charli XCX)",
+     "artist": "Icona Pop, Charli xcx",
+     "album": null,
+     "durationMs": 157152,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/6HZ9VeI5IRFCNQLXhpF4bq",
+     "preview": "https://p.scdn.co/mp3-preview/708b8104ff0f157b4682c0c94c15d1cc46e434d5"
+    },
+    {
+     "id": "sp:1jy7SkRcmBCTcv4ZMtwz29",
+     "title": "Loud Places",
+     "artist": "Jamie xx, Romy",
+     "album": null,
+     "durationMs": 283066,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/1jy7SkRcmBCTcv4ZMtwz29",
+     "preview": "https://p.scdn.co/mp3-preview/d3d6b602bf899fcd18d25b6b9ae76fb833bfb83e"
+    },
+    {
+     "id": "sp:0pMj03SiaZ9bkFlXQWNhtZ",
+     "title": "Life",
+     "artist": "Jamie xx, Robyn",
+     "album": null,
+     "durationMs": 202648,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/0pMj03SiaZ9bkFlXQWNhtZ",
+     "preview": "https://p.scdn.co/mp3-preview/371a8cf06d1849ae2a82569ca558026ba3cae6f7"
+    },
+    {
+     "id": "sp:3NmIAJuV5atSrsbrl567HY",
+     "title": "Idontknow",
+     "artist": "Jamie xx",
+     "album": null,
+     "durationMs": 321502,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/3NmIAJuV5atSrsbrl567HY",
+     "preview": "https://p.scdn.co/mp3-preview/4a80f45f9f48a7a2e671eda721a9345e325be42b"
+    },
+    {
+     "id": "sp:4mlZurguzNJior9siewA8C",
+     "title": "Gosh",
+     "artist": "Jamie xx, MC Moose",
+     "album": null,
+     "durationMs": 291018,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4mlZurguzNJior9siewA8C",
+     "preview": "https://p.scdn.co/mp3-preview/fe5862dc16fd69524033d8f02067884e4c62cabe"
+    },
+    {
+     "id": "sp:79gWc6dZ1dXH7rC67DTunz",
+     "title": "Baddy On The Floor",
+     "artist": "Jamie xx, Honey Dijon",
+     "album": null,
+     "durationMs": 222315,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/79gWc6dZ1dXH7rC67DTunz",
+     "preview": "https://p.scdn.co/mp3-preview/1f2490633622bd28e4f84c24be241b854d3d112a"
+    },
+    {
+     "id": "sp:4gBniy3TwR9o2JDBx48TlD",
+     "title": "Waited All Night",
+     "artist": "Jamie xx, Romy, Oliver Sim, The xx",
+     "album": null,
+     "durationMs": 208334,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4gBniy3TwR9o2JDBx48TlD",
+     "preview": "https://p.scdn.co/mp3-preview/297794933a2e5e3d12d358348ff5c6e05c0a8e9c"
+    },
+    {
+     "id": "sp:2DewmibGFWxakcxvVyf2Tv",
+     "title": "Dream Night",
+     "artist": "Jamie xx",
+     "album": null,
+     "durationMs": 267693,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/2DewmibGFWxakcxvVyf2Tv",
+     "preview": "https://p.scdn.co/mp3-preview/b8906ab9f8c75ddc4933fb5ef88f6e1e4cfc66d5"
+    },
+    {
+     "id": "sp:5CE0k1VmTXgCtaa5L288LP",
+     "title": "KILL DEM",
+     "artist": "Jamie xx",
+     "album": null,
+     "durationMs": 223536,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/5CE0k1VmTXgCtaa5L288LP",
+     "preview": "https://p.scdn.co/mp3-preview/ce1c6440cbd58c751a6b94c625ff31a3b8b3c025"
+    },
+    {
+     "id": "sp:2QCVm12mjsncDq1GsJdX9a",
+     "title": "LET'S DO IT AGAIN",
+     "artist": "Jamie xx",
+     "album": null,
+     "durationMs": 439441,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/2QCVm12mjsncDq1GsJdX9a",
+     "preview": "https://p.scdn.co/mp3-preview/299e83c22d528f8abbf8554f423704f6a72aafd7"
+    },
+    {
+     "id": "sp:61E8w4M1XI9PSYjWNXIRkA",
+     "title": "Ceremony - 2011 Total Version",
+     "artist": "New Order",
+     "album": null,
+     "durationMs": 277813,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/61E8w4M1XI9PSYjWNXIRkA",
+     "preview": "https://p.scdn.co/mp3-preview/35a7eb5452400867d5aa104eb16f55ce64247d4c"
+    },
+    {
+     "id": "sp:6TnrqViAwq4gtQEXrnHi17",
+     "title": "Porsche (feat. MØ)",
+     "artist": "Charli xcx, MØ",
+     "album": null,
+     "durationMs": 206786,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/6TnrqViAwq4gtQEXrnHi17",
+     "preview": "https://p.scdn.co/mp3-preview/8cf7542162c45b71592fafa6add9f1e0d5ddb804"
+    },
+    {
+     "id": "sp:1kKYjjfNYxE0YYgLa7vgVY",
+     "title": "Higher Love",
+     "artist": "Kygo, Whitney Houston",
+     "album": null,
+     "durationMs": 228267,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/1kKYjjfNYxE0YYgLa7vgVY",
+     "preview": "https://p.scdn.co/mp3-preview/6737d20b6eba8e6bc5b9270d884b04022f38d713"
+    },
+    {
+     "id": "sp:5sIx4BlfYGuZeSLF40N9GH",
+     "title": "Remind Me to Forget",
+     "artist": "Kygo, Miguel",
+     "album": null,
+     "durationMs": 217286,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/5sIx4BlfYGuZeSLF40N9GH",
+     "preview": "https://p.scdn.co/mp3-preview/f6d965f7396c2e888fc7f0230f597e13ae3f3f20"
+    },
+    {
+     "id": "sp:5AFbc8LHppmNeqx6nF3VlC",
+     "title": "Cabin Fever",
+     "artist": "La Roux",
+     "album": null,
+     "durationMs": 209854,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/5AFbc8LHppmNeqx6nF3VlC",
+     "preview": "https://p.scdn.co/mp3-preview/8790e0ba6e98860d8d3da029709a1842376f7664"
+    },
+    {
+     "id": "sp:2tUBqZG2AbRi7Q0BIrVrEj",
+     "title": "I Wanna Dance with Somebody (Who Loves Me)",
+     "artist": "Whitney Houston",
+     "album": null,
+     "durationMs": 292875,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/2tUBqZG2AbRi7Q0BIrVrEj",
+     "preview": "https://p.scdn.co/mp3-preview/6d13b049b24af1bef77aa4d366c088c316ca1b65"
+    },
+    {
+     "id": "sp:5qjych2Ckn8Y1AMfsdgSUg",
+     "title": "I Wanna Dance with Somebody (Who Loves Me) - David Solomon Remix",
+     "artist": "Whitney Houston, David Solomon",
+     "album": null,
+     "durationMs": 201711,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/5qjych2Ckn8Y1AMfsdgSUg",
+     "preview": "https://p.scdn.co/mp3-preview/24ffdb726d0ed629ddcb52779487f0dd2bb87ee8"
+    },
+    {
+     "id": "sp:0Z2zNMZV5kuRIQzf9cOgZc",
+     "title": "South Side",
+     "artist": "Moby",
+     "album": null,
+     "durationMs": 229733,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/0Z2zNMZV5kuRIQzf9cOgZc",
+     "preview": "https://p.scdn.co/mp3-preview/b2d6b3cdb1345d90cbfbf8bea8980f4940f93dc1"
+    },
+    {
+     "id": "sp:4BuEeCFGckIuwd15jvgQ2J",
+     "title": "Taking Me Higher",
+     "artist": "ILLENIUM",
+     "album": null,
+     "durationMs": 164888,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/4BuEeCFGckIuwd15jvgQ2J",
+     "preview": "https://p.scdn.co/mp3-preview/12108458b78f4ac793e909e7254901322c8fa7f8"
+    },
+    {
+     "id": "sp:3AQ464qEQOiZ8idFMIXLH0",
+     "title": "Lost You",
+     "artist": "Zeds Dead, Twin Shadow, D' Angelo Lacy",
+     "album": null,
+     "durationMs": 218312,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/3AQ464qEQOiZ8idFMIXLH0",
+     "preview": "https://p.scdn.co/mp3-preview/9cb458cc4ba8d56b356b46c275dd71de354f4b85"
+    },
+    {
+     "id": "sp:0okHuyc8c5qvehRgjvKsQi",
+     "title": "VCR - Four Tet Remix",
+     "artist": "The xx, Four Tet",
+     "album": null,
+     "durationMs": 520919,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/0okHuyc8c5qvehRgjvKsQi",
+     "preview": "https://p.scdn.co/mp3-preview/14bdca9a052bdbb121e3848c8c75e939d09cb25c"
+    },
+    {
+     "id": "sp:7tJyL4ZaIPSUekgJnuw742",
+     "title": "Shelter - John Talabot Feel It Too Remix",
+     "artist": "The xx, John Talabot",
+     "album": null,
+     "durationMs": 409840,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/7tJyL4ZaIPSUekgJnuw742",
+     "preview": "https://p.scdn.co/mp3-preview/c0c24c756fa8625b3622a7f018cc8238b3742dd6"
+    },
+    {
+     "id": "sp:513Ndbo32DnhMfZdiUKnQW",
+     "title": "On Hold - Jamie xx Remix",
+     "artist": "The xx, Jamie xx",
+     "album": null,
+     "durationMs": 371533,
+     "url": null,
+     "spotify": "https://open.spotify.com/track/513Ndbo32DnhMfZdiUKnQW",
+     "preview": "https://p.scdn.co/mp3-preview/8f0ffcce427321688fe41357f844787296c0c275"
+    }
+   ],
+   "error": null,
+   "readAt": "2026-12-17T09:14:24Z"
   }
  },
  "previews": {
-  "1455510947": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/72/fe/a572fe5c-ff52-118b-aa7c-38420995e132/mzaf_770525153220062015.plus.aac.p.m4a",
-  "988084022": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/e2/72/bee272a9-eb2d-eddb-d4d5-93e10052172c/mzaf_17132327554722254804.plus.aac.p.m4a",
-  "628093502": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/a3/ac/93a3ac7f-cd8a-b793-c486-72db8e476c8d/mzaf_8878658609425181170.plus.aac.p.m4a",
-  "628093501": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/21/20/96212010-2fd8-f478-0f22-b45a81bcdb69/mzaf_8144608079540587771.plus.aac.p.m4a",
   "381515553": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/5e/0a/925e0a0d-f33d-a493-f50a-2fa9bcbdd746/mzaf_352011344661116690.plus.aac.p.m4a",
   "563692541": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/50/49/855049dc-0439-9ec9-e2ca-1b16a455555d/mzaf_13042352118122449301.plus.aac.p.m4a",
-  "635113785": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/07/a1/b207a1df-62df-3258-9fd7-3fd9f8b67b19/mzaf_5593728652865244852.plus.aac.p.m4a"
+  "628093501": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/21/20/96212010-2fd8-f478-0f22-b45a81bcdb69/mzaf_8144608079540587771.plus.aac.p.m4a",
+  "988084022": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/e2/72/bee272a9-eb2d-eddb-d4d5-93e10052172c/mzaf_17132327554722254804.plus.aac.p.m4a",
+  "635113785": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/07/a1/b207a1df-62df-3258-9fd7-3fd9f8b67b19/mzaf_5593728652865244852.plus.aac.p.m4a",
+  "1455510947": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/72/fe/a572fe5c-ff52-118b-aa7c-38420995e132/mzaf_770525153220062015.plus.aac.p.m4a",
+  "628093502": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/a3/ac/93a3ac7f-cd8a-b793-c486-72db8e476c8d/mzaf_8878658609425181170.plus.aac.p.m4a"
  }
 }
