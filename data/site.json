@@ -60,7 +60,7 @@
        "album": "Strung Out On Kid A: VSQ Performs Radiohead",
        "apple": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022",
        "cue": "Right after Ruby announces the ceremony is about to begin",
-       "note": "Play in full.",
+       "note": "From the top, in full.",
        "from": "mark"
       },
       {
@@ -69,7 +69,7 @@
        "artist": "Vitamin String Quartet (orig. Sigur Rós)",
        "album": "Vitamin String Quartet Performs Sigur Rós",
        "apple": "https://music.apple.com/us/album/star%C3%A1lfur/628093491?i=628093502",
-       "note": "Play in full.",
+       "note": "From the top, in full.",
        "from": "mark"
       }
      ]
@@ -87,7 +87,7 @@
        "apple": "https://music.apple.com/us/album/hopp%C3%ADpolla/628093491?i=628093501",
        "from": "mark",
        "cue": "Wedding party starts walking",
-       "note": "Wedding party walks in."
+       "note": "From the top. Wedding party walks in."
       }
      ]
     },
@@ -101,7 +101,7 @@
        "title": "The Luckiest",
        "artist": "Vitamin String Quartet (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest/635113396?i=635113785",
-       "note": "Runs 4:51, longer than the walk.",
+       "note": "From the top. Runs 4:51, longer than the walk.",
        "from": "mark"
       },
       {
@@ -110,7 +110,7 @@
        "artist": "Benny Martin Piano (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest-piano-instrumental/563692538?i=563692541",
        "soundcloud": "https://on.soundcloud.com/CIavDQjWs9sQUhefo8",
-       "note": "Backup.",
+       "note": "From the top. Backup.",
        "from": "mark"
       }
      ]
@@ -126,7 +126,8 @@
        "artist": "Yo-Yo Ma (comp. J.S. Bach)",
        "album": "Bach: Cello Suites Nos. 1-6, BWV 1007-1012 (2009 Remaster)",
        "apple": "https://music.apple.com/us/album/cello-suite-no-1-in-g-major-bwv-1007-i-pr%C3%A9lude/381515547?i=381515553",
-       "from": "robert"
+       "from": "robert",
+       "note": "From the top."
       },
       {
        "tag": "2",
@@ -134,7 +135,8 @@
        "artist": "Yo-Yo Ma (comp. J.S. Bach)",
        "album": "Bach: Cello Suites Nos. 1-6, BWV 1007-1012 (2009 Remaster)",
        "apple": "https://music.apple.com/us/album/cello-suite-no-1-in-g-major-bwv-1007-ii-allemande/381515547?i=381515588",
-       "from": "robert"
+       "from": "robert",
+       "note": "From the top."
       }
      ]
     },
@@ -191,9 +193,11 @@
      ]
     ],
     "notes": [
-     "Gentle fades, no hard stops"
+     "Every track from the top",
+     "Fade into the next moment's track as each moment ends"
     ]
-   }
+   },
+   "rule": "Every track starts from the top. When a moment ends, fade into the next moment's track (e.g. Mark's walk into Robert's)."
   },
   {
    "id": "cocktails",

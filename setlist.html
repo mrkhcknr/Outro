@@ -145,6 +145,7 @@ if (b) {
 for (const s of site.sections) {
   out += `<section id="${h(s.id)}">${head(s)}${vibeBlock(s)}`;
   if (s.kind === "moments") {
+    if (s.rule) out += `<p class="brief"><b>${h(s.rule)}</b></p>`;
     for (const m of s.moments) out += `<div class="moment"><h3><span class="mn">${h(m.no)}</span>${h(m.en)}</h3>${fixedRows(m.tracks)}</div>`;
   } else if (s.kind === "playlist") {
     out += `${s.brief ? `<p class="brief">${h(s.brief)}</p>` : ""}<p class="lbl">The songs · any order</p>${listRows(s.tracks)}`;
