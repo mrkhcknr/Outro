@@ -23,14 +23,13 @@
     "tags": [
      "String quartet",
      "Chamber pop",
-     "Alt rock",
      "Art rock",
      "Electronica"
     ],
-    "line": "Familiar in disguise: Radiohead's alt rock and Kid A-era electronica, recast for string quartet.",
+    "line": "Familiar in disguise: Radiohead's alt rock and electronica, recast for string quartet.",
     "energy": "2 / 10",
     "when": "16:30–17:00",
-    "texture": "Chamber-string arrangements of 90s alt rock, art rock, Kid A-era electronica and glitch (Idioteque, 15 Step), plus acoustic ballads (True Love Waits)",
+    "texture": "Hushed, melancholic, quietly lush: brooding art rock turned chamber music, a little eerie, warm underneath.",
     "notes": [
      "Motion Picture Soundtrack and Starálfur are held for the ceremony preludes"
     ]
@@ -60,7 +59,7 @@
        "album": "Strung Out On Kid A: VSQ Performs Radiohead",
        "apple": "https://music.apple.com/us/album/motion-picture-soundtrack/988084012?i=988084022",
        "cue": "Right after Ruby announces the ceremony is about to begin",
-       "note": "Play in full.",
+       "note": "From the top, in full.",
        "from": "mark"
       },
       {
@@ -69,7 +68,7 @@
        "artist": "Vitamin String Quartet (orig. Sigur Rós)",
        "album": "Vitamin String Quartet Performs Sigur Rós",
        "apple": "https://music.apple.com/us/album/star%C3%A1lfur/628093491?i=628093502",
-       "note": "Play in full.",
+       "note": "From the top, in full.",
        "from": "mark"
       }
      ]
@@ -87,7 +86,7 @@
        "apple": "https://music.apple.com/us/album/hopp%C3%ADpolla/628093491?i=628093501",
        "from": "mark",
        "cue": "Wedding party starts walking",
-       "note": "Wedding party walks in."
+       "note": "From the top. Wedding party walks in."
       }
      ]
     },
@@ -101,7 +100,7 @@
        "title": "The Luckiest",
        "artist": "Vitamin String Quartet (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest/635113396?i=635113785",
-       "note": "Runs 4:51, longer than the walk.",
+       "note": "From the top. Runs 4:51, longer than the walk.",
        "from": "mark"
       },
       {
@@ -110,7 +109,7 @@
        "artist": "Benny Martin Piano (orig. Ben Folds)",
        "apple": "https://music.apple.com/us/album/the-luckiest-piano-instrumental/563692538?i=563692541",
        "soundcloud": "https://on.soundcloud.com/CIavDQjWs9sQUhefo8",
-       "note": "Backup.",
+       "note": "From the top. Backup.",
        "from": "mark"
       }
      ]
@@ -126,7 +125,17 @@
        "artist": "Yo-Yo Ma (comp. J.S. Bach)",
        "album": "Bach: Cello Suites Nos. 1-6, BWV 1007-1012 (2009 Remaster)",
        "apple": "https://music.apple.com/us/album/cello-suite-no-1-in-g-major-bwv-1007-i-pr%C3%A9lude/381515547?i=381515553",
-       "from": "robert"
+       "from": "robert",
+       "note": "From the top."
+      },
+      {
+       "tag": "2",
+       "title": "Cello Suite No. 1 in G Major, BWV 1007: II. Allemande",
+       "artist": "Yo-Yo Ma (comp. J.S. Bach)",
+       "album": "Bach: Cello Suites Nos. 1-6, BWV 1007-1012 (2009 Remaster)",
+       "apple": "https://music.apple.com/us/album/cello-suite-no-1-in-g-major-bwv-1007-ii-allemande/381515547?i=381515588",
+       "from": "robert",
+       "note": "From the top."
       }
      ]
     },
@@ -153,13 +162,15 @@
    "vibe": {
     "tags": [
      "String quartet",
-     "Baroque cello",
-     "Post-rock covers"
+     "Solo cello",
+     "Post-rock",
+     "Baroque",
+     "Chamber pop"
     ],
     "line": "Still and intimate: familiar songs in strings, every track a cue.",
     "energy": "1–3 / 10",
     "when": "17:00–17:30, sunset",
-    "texture": "String quartet (Sigur Rós, Ben Folds covers), Bach solo cello",
+    "texture": "Luminous and still: swelling post-rock strings, bare Baroque cello, then a bright funk lift for the exit.",
     "arc": [
      [
       "Preludes",
@@ -175,7 +186,7 @@
      ],
      [
       "Robert",
-      "Bach Cello Prelude, his pick"
+      "Bach Cello Suite No. 1: Prélude, then Allemande"
      ],
      [
       "After the kiss",
@@ -183,9 +194,11 @@
      ]
     ],
     "notes": [
-     "Gentle fades, no hard stops"
+     "Every track from the top",
+     "Fade into the next moment's track as each moment ends"
     ]
-   }
+   },
+   "rule": "Every track starts from the top. When a moment ends, fade into the next moment's track (e.g. Mark's walk into Robert's)."
   },
   {
    "id": "cocktails",
@@ -203,17 +216,14 @@
     "tags": [
      "String quartet",
      "Funk",
-     "80s dance-pop",
+     "Dance-pop",
      "New wave",
      "Indie folk"
     ],
-    "line": "Still in disguise, brighter: Prince's funk-pop, 80s dance-pop, indie folk and new wave, all in strings.",
+    "line": "Still in disguise, but brighter: funk, dance-pop, new wave and indie folk, all in strings.",
     "energy": "3–4 / 10",
     "when": "17:30–18:15",
-    "texture": "Quartet arrangements with pizzicato grooves: Prince's funk and synth-funk, power ballads (Purple Rain, Nothing Compares 2 U), 80s dance-pop (Madonna, MJ), new wave (The Cure, New Order), indie folk (Bon Iver)",
-    "notes": [
-     "Biggest singalongs last, maybe: Purple Rain, Like a Prayer"
-    ]
+    "texture": "Sun-warmed and buoyant: plucked funk grooves and glossy pop hooks, recast as chamber music."
    }
   },
   {
@@ -290,14 +300,14 @@
      "Electropop",
      "Dance-pop samples"
     ],
-    "line": "Familiar pop disguised in electro: Zero Chill and Honcho-style electro and techno, cut with dance-pop samples.",
+    "line": "Familiar pop and Mandopop disguised in electro: Zero Chill and Honcho-style electro and techno, cut with pop and Mandopop samples.",
     "energy": "6 → 9 / 10",
     "when": "20:00–23:30",
-    "texture": "Electro, techno, house, UK garage, electropop",
+    "texture": "Opens playful, Mandopop and pop cut into electro, then sinks deeper into electro, house and techno as the night goes on.",
     "arc": [
      [
       "20:00",
-      "House, electropop, pop edits"
+      "Mandopop and pop cut into electro"
      ],
      [
       "21:00",
@@ -313,9 +323,10 @@
      ]
     ],
     "notes": [
+     "Family and kids are still around early on, so we'd love the volume a touch lower to start.",
      "Early: house and UK garage (Jamie xx, Four Tet), electropop (Robyn, Charli xcx), synth-pop (La Roux), Utada × Yaeji",
      "Late: electro and techno (Zero Chill, Honcho, Public Records, Signal)",
-     "Pop to sample: 2000s dance-pop and R&B (Gaga, Britney, Beyoncé, Rihanna)",
+     "Pop to sample: dance-pop and R&B (Gaga, Britney, Beyoncé, Rihanna)",
      "2–3 slow-dance breaks (Slow board)"
     ]
    },
@@ -466,6 +477,6 @@
    "If something won't work, tell us."
   ],
   "balance": "Club feel, still a wedding. Relaxed dinner, deeper as the night goes, a few slow dances.",
-  "theme": "Familiar sounds in disguise: Radiohead and Prince in string quartet, pop hits cut into electro."
+  "theme": "Familiar sounds in disguise: Radiohead and Prince in string quartet, pop hits and Mandopop cut into electro."
  }
 }
