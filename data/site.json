@@ -229,7 +229,7 @@
      "en": "Mandopop",
      "zh": "華語流行",
      "label": "Robert's picks · Mandopop + J-pop",
-     "note": "Some could work in the after party too."
+     "note": "For dinner and the after party."
     }
    ],
    "kind": "board",
@@ -383,6 +383,14 @@
      "zh": "取樣",
      "label": "Robert's sampling picks",
      "note": "Familiar pop to disguise in electro."
+    }
+   ],
+   "seeAlso": [
+    {
+     "from": "robert",
+     "text": "Robert's Mandopop + J-pop picks work here too (listed under Dinner reception)",
+     "href": "#x-mandopop",
+     "print": "Robert's Mandopop + J-pop picks work here too: see the list under Dinner reception."
     }
    ]
   },

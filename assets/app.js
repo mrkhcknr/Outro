@@ -197,7 +197,7 @@ function renderBoard(s) {
   const refs = s.references || [];
   const artistsOf = (p) => [...new Set([...refs, ...s.tracks, ...(s.extras || []).flatMap((x) => x.tracks)].filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
   const markArtists = artistsOf("mark"), robertArtists = artistsOf("robert");
-  const must = s.tracks.filter((t) => t.stars >= 2);
+  const must = s.must || s.tracks.filter((t) => t.stars >= 2);
   // After party leads with Robert's artists; other boards lead with Mark's.
   const MARK = `<div><p class="label"><i class="who m">M</i> Artists Mark loves</p><p class="artists">${markArtists.length ? markArtists.map(h).join(" · ") : `<span class="soon">Coming soon.</span>`}</p></div>`;
   const ROBERT = `<div><p class="label"><i class="who r">R</i> Artists Robert loves</p><p class="artists">${robertArtists.length ? robertArtists.map(h).join(" · ") : `<span class="soon">Robert's picks coming soon.</span>`}</p></div>`;
@@ -219,7 +219,8 @@ function renderBoard(s) {
     </div></details>
     ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: "", len: t.cue, color: s.color })).join("")}</ol>` : ""}
     ${playlistBlock(s, h(s.listLabel || "Tracks we love"), s.listNote)}
-    ${(s.extras || []).map((x) => `<div class="extra">${playlistBlock(x, `${x.from === "robert" ? `<i class="who r">R</i>` : `<i class="who m">M</i>`} ${h(x.label || x.en)}`, x.note)}</div>`).join("")}`;
+    ${(s.seeAlso || []).map((x) => `<p class="xnote seealso">${x.from === "robert" ? `<i class="who r">R</i> ` : ""}<a href="${h(x.href)}">${h(x.text)} ↑</a></p>`).join("")}
+    ${(s.extras || []).map((x) => `<div class="extra" id="x-${h(x.key)}">${playlistBlock(x, `${x.from === "robert" ? `<i class="who r">R</i>` : `<i class="who m">M</i>`} ${h(x.label || x.en)}`, x.note)}</div>`).join("")}`;
 }
 
 // Top-level brief for the DJ (and the planner): how to read the site, what's

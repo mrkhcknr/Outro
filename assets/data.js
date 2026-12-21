@@ -64,6 +64,17 @@ export async function loadModel() {
       }
     }
   }
+  // Must-plays per board: from its own list and its extra lists. A track can be
+  // moved to another board with notes.json "in" (e.g. Fairy Tale: in "up").
+  const seen = new Set();
+  const boards = site.sections.filter((s) => s.kind === "board");
+  for (const s of boards) s.must = [];
+  for (const s of boards)
+    for (const t of [...(s.tracks || []), ...(s.extras || []).flatMap((x) => x.tracks)]) {
+      if (!(t.stars >= 2) || seen.has(t.id)) continue;
+      seen.add(t.id);
+      (boards.find((b) => b.id === t.in) || s).must.push(t);
+    }
   site.people = site.people || { mark: { name: "Mark", mark: "M" }, robert: { name: "Robert", mark: "R" } };
   return { site, syncedAt: playlists && playlists.syncedAt };
 }
