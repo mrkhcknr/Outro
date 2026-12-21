@@ -2,19 +2,10 @@ name: Sync playlists and rebuild set list
 
 # 1. Pulls the six public Apple Music playlists into data/playlists.json.
 # 2. Rebuilds setlist.pdf and setlist.csv from the same data.
-# Runs every 6 hours, on demand ("sync"), and whenever the data or templates change.
+# Runs only on demand ("sync"), when Mark asks. No schedule, no push trigger.
 # Commits made here use GITHUB_TOKEN, so they don't retrigger this workflow.
 on:
-  schedule:
-    - cron: "17 */6 * * *"
   workflow_dispatch:
-  push:
-    paths:
-      - "data/**"
-      - "setlist.html"
-      - "assets/data.js"
-      - "scripts/**"
-      - ".github/workflows/sync.yml"
 
 permissions:
   contents: write
