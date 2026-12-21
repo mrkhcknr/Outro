@@ -388,9 +388,11 @@
    "seeAlso": [
     {
      "from": "robert",
-     "text": "Robert's Mandopop + J-pop picks work here too (listed under Dinner reception)",
+     "title": "Robert's Mandopop + J-pop",
+     "text": "These work in the after party too. The full list sits under Dinner reception.",
+     "cta": "Go to the list",
      "href": "#x-mandopop",
-     "print": "Robert's Mandopop + J-pop picks work here too: see the list under Dinner reception."
+     "print": "Robert's Mandopop + J-pop picks work in the after party too: see the list under Dinner reception."
     }
    ]
   },

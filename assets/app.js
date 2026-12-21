@@ -213,13 +213,13 @@ function renderBoard(s) {
       <ol class="tracks">${m.tracks.map((t) => trackRow(t, { tag: t.tag, color: s.color })).join("")}</ol>
     </article>`).join("")}
     ${must.length ? `<p class="label">Must-play ★★</p><p class="mustlist">${must.map((t) => `${h(t.title)} <small>${h(t.artist)}</small>`).join(" · ")}</p>` : ""}
+    ${(s.seeAlso || []).map((x) => `<div class="seealso"><p class="label">${x.from === "robert" ? `<i class="who r">R</i> ` : ""}${h(x.title)}</p><p>${h(x.text)}</p><a class="go" href="${h(x.href)}">${h(x.cta || "Go to the list")} ↑</a></div>`).join("")}
     <details class="more"><summary>Artists we love</summary>
     <div class="loves">
       ${(s.id === "up" ? [ROBERT, MARK] : [MARK, ROBERT]).join("")}
     </div></details>
     ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: "", len: t.cue, color: s.color })).join("")}</ol>` : ""}
     ${playlistBlock(s, h(s.listLabel || "Tracks we love"), s.listNote)}
-    ${(s.seeAlso || []).map((x) => `<p class="xnote seealso">${x.from === "robert" ? `<i class="who r">R</i> ` : ""}<a href="${h(x.href)}">${h(x.text)} ↑</a></p>`).join("")}
     ${(s.extras || []).map((x) => `<div class="extra" id="x-${h(x.key)}">${playlistBlock(x, `${x.from === "robert" ? `<i class="who r">R</i>` : `<i class="who m">M</i>`} ${h(x.label || x.en)}`, x.note)}</div>`).join("")}`;
 }
 
