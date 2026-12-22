@@ -1,7 +1,8 @@
 // Loads the three data files and joins them into one model the page, the print
 // set list and the CSV all read from.
 export async function loadModel() {
-  const get = (p) => fetch(p, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const stamp = Date.now(); // unique address per load, so no cache along the way can answer with an older copy
+  const get = (p) => fetch(`${p}?t=${stamp}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const [site, playlists, notes] = await Promise.all([
     get("data/site.json"),
     get("data/playlists.json"),
