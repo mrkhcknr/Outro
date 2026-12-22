@@ -210,6 +210,7 @@ function renderBoard(s) {
     ${(s.moments || []).map((m) => `
     <article class="moment fixed-in-board">
       <h3><span class="mno">${h(m.no)}</span> ${h(m.en)} <span class="zh-inline">${h(m.zh)}</span></h3>
+      ${m.note ? `<p class="mnote">${h(m.note)}</p>` : ""}
       <ol class="tracks">${m.tracks.map((t) => trackRow(t, { tag: t.tag, color: s.color })).join("")}</ol>
     </article>`).join("")}
     ${must.length ? `<p class="label">Must-play ★★</p><p class="mustlist">${must.map((t) => `${h(t.title)} <small>${h(t.artist)}</small>`).join(" · ")}</p>` : ""}

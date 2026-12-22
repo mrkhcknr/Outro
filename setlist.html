@@ -150,7 +150,7 @@ for (const s of site.sections) {
   } else if (s.kind === "playlist") {
     out += `${s.brief ? `<p class="brief">${h(s.brief)}</p>` : ""}<p class="lbl">The songs · any order</p>${listRows(s.tracks)}`;
   } else {
-    for (const m of s.moments || []) out += `<div class="moment"><h3><span class="mn">Fixed</span>${h(m.en)}</h3>${fixedRows(m.tracks)}</div>`;
+    for (const m of s.moments || []) out += `<div class="moment"><h3><span class="mn">Fixed</span>${h(m.en)}</h3>${m.note ? `<p class="brief"><b>${h(m.note)}</b></p>` : ""}${fixedRows(m.tracks)}</div>`;
     const must = s.must || s.tracks.filter((t) => t.stars >= 2);
     if (must.length) out += `<p class="lbl">Must-play ★★</p><div class="must">${must.map((t) => `<b>${h(t.title)}</b> · ${h(t.artist)}`).join("<br>")}</div>`;
     for (const [p, name] of (s.id === "up" ? [["robert", "Robert"], ["mark", "Mark"]] : [["mark", "Mark"], ["robert", "Robert"]])) {

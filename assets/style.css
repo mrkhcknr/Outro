@@ -313,3 +313,4 @@ body.np-on footer { padding-bottom: 80px; }
 .seealso .label { margin-top: 0; }
 .seealso p:not(.label) { margin: 0 0 14px; font-size: 15px; line-height: 1.45; }
 .seealso .go { display: inline-block; font: 900 13px/1 var(--title); text-transform: uppercase; letter-spacing: .02em; text-decoration: none; color: #0b0b0c; background: var(--c); padding: 11px 14px; }
+.mnote { margin: 0 0 12px; font-size: 15px; line-height: 1.45; color: #f1efe8; }
