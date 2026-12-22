@@ -420,7 +420,17 @@ function render(model) {
   // is told not to restore an old scroll position. A hand-made #section link
   // (#dinner etc.) still opens at that section.
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-  if (location.hash) goTo(decodeURIComponent(location.hash.slice(1)), false);
+  if (location.hash) {
+    // Jump now, then again once fonts and images have settled: on phones the
+    // page above the target can grow after the first jump and push it under the nav.
+    const id = decodeURIComponent(location.hash.slice(1));
+    goTo(id, false);
+    let moved = false;
+    addEventListener("scroll", () => { if (!jumping) moved = true; }, { passive: true, once: false });
+    const again = () => { if (!moved) goTo(id, false); };
+    document.fonts && document.fonts.ready.then(again);
+    addEventListener("load", again, { once: true });
+  }
   else window.scrollTo(0, 0);
 }
 
