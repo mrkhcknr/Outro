@@ -197,7 +197,7 @@ function renderBoard(s) {
   const refs = s.references || [];
   const artistsOf = (p) => [...new Set([...refs, ...s.tracks, ...(s.extras || []).flatMap((x) => x.tracks)].filter((t) => t.from === p).map((t) => t.artist).filter(Boolean))];
   const markArtists = artistsOf("mark"), robertArtists = artistsOf("robert");
-  const must = s.tracks.filter((t) => t.stars >= 2);
+  const must = s.must || s.tracks.filter((t) => t.stars >= 2);
   // After party leads with Robert's artists; other boards lead with Mark's.
   const MARK = `<div><p class="label"><i class="who m">M</i> Artists Mark loves</p><p class="artists">${markArtists.length ? markArtists.map(h).join(" · ") : `<span class="soon">Coming soon.</span>`}</p></div>`;
   const ROBERT = `<div><p class="label"><i class="who r">R</i> Artists Robert loves</p><p class="artists">${robertArtists.length ? robertArtists.map(h).join(" · ") : `<span class="soon">Robert's picks coming soon.</span>`}</p></div>`;
@@ -210,16 +210,18 @@ function renderBoard(s) {
     ${(s.moments || []).map((m) => `
     <article class="moment fixed-in-board">
       <h3><span class="mno">${h(m.no)}</span> ${h(m.en)} <span class="zh-inline">${h(m.zh)}</span></h3>
+      ${m.note ? `<p class="mnote">${h(m.note)}</p>` : ""}
       <ol class="tracks">${m.tracks.map((t) => trackRow(t, { tag: t.tag, color: s.color })).join("")}</ol>
     </article>`).join("")}
     ${must.length ? `<p class="label">Must-play ★★</p><p class="mustlist">${must.map((t) => `${h(t.title)} <small>${h(t.artist)}</small>`).join(" · ")}</p>` : ""}
+    ${(s.seeAlso || []).map((x) => `<div class="seealso"><p class="label">${x.from === "robert" ? `<i class="who r">R</i> ` : ""}${h(x.title)}</p><p>${h(x.text)}</p><a class="go" href="${h(x.href)}">${h(x.cta || "Go to the list")} ↑</a></div>`).join("")}
     <details class="more"><summary>Artists we love</summary>
     <div class="loves">
       ${(s.id === "up" ? [ROBERT, MARK] : [MARK, ROBERT]).join("")}
     </div></details>
     ${refs.length ? `<p class="label"><i class="who r">R</i> Robert's reference sets</p><ol class="tracks refs">${refs.map((t, i) => trackRow(t, { tag: "", len: t.cue, color: s.color })).join("")}</ol>` : ""}
     ${playlistBlock(s, h(s.listLabel || "Tracks we love"), s.listNote)}
-    ${(s.extras || []).map((x) => `<div class="extra">${playlistBlock(x, `${x.from === "robert" ? `<i class="who r">R</i>` : `<i class="who m">M</i>`} ${h(x.label || x.en)}`, x.note)}</div>`).join("")}`;
+    ${(s.extras || []).map((x) => `<div class="extra" id="x-${h(x.key)}">${playlistBlock(x, `${x.from === "robert" ? `<i class="who r">R</i>` : `<i class="who m">M</i>`} ${h(x.label || x.en)}`, x.note)}</div>`).join("")}`;
 }
 
 // Top-level brief for the DJ (and the planner): how to read the site, what's
@@ -418,7 +420,17 @@ function render(model) {
   // is told not to restore an old scroll position. A hand-made #section link
   // (#dinner etc.) still opens at that section.
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-  if (location.hash) goTo(decodeURIComponent(location.hash.slice(1)), false);
+  if (location.hash) {
+    // Jump now, then again once fonts and images have settled: on phones the
+    // page above the target can grow after the first jump and push it under the nav.
+    const id = decodeURIComponent(location.hash.slice(1));
+    goTo(id, false);
+    let moved = false;
+    addEventListener("scroll", () => { if (!jumping) moved = true; }, { passive: true, once: false });
+    const again = () => { if (!moved) goTo(id, false); };
+    document.fonts && document.fonts.ready.then(again);
+    addEventListener("load", again, { once: true });
+  }
   else window.scrollTo(0, 0);
 }
 

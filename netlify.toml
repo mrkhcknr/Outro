@@ -12,3 +12,25 @@
   for = "/setlist.*"
   [headers.values]
     Cache-Control = "no-cache"
+
+# Always fetch the current deploy: no browser or proxy copies of the page,
+# its scripts or its data (the DJ must never see an older version).
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-store, max-age=0"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-store, max-age=0"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "no-store, max-age=0"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "no-store, max-age=0"
